@@ -1,7 +1,7 @@
 {
     "id": "lockUsers",
     "version": 1,
-    "status": "proposed",
+    "status": "live",
     "name": "Lock Users",
     "ephemeral": false,
     "attributes": {
@@ -84,7 +84,8 @@
                                     "enum": [
                                         "adminMember",
                                         "controlOnlyMember",
-                                        "guest"
+                                        "guest",
+                                        "programmingUser"
                                     ]
                                 },
                                 "userName": {
@@ -126,7 +127,8 @@
                         "enum": [
                             "adminMember",
                             "controlOnlyMember",
-                            "guest"
+                            "guest",
+                            "programmingUser"
                         ]
                     }
                 }
@@ -180,7 +182,8 @@
                         "enum": [
                             "adminMember",
                             "controlOnlyMember",
-                            "guest"
+                            "guest",
+                            "programmingUser"
                         ]
                     }
                 }
