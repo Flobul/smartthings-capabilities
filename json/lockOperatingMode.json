@@ -1,0 +1,85 @@
+{
+    "id": "lockOperatingMode",
+    "version": 1,
+    "status": "proposed",
+    "name": "Lock Operating Mode",
+    "ephemeral": false,
+    "attributes": {
+        "supportedLockOperatingModes": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "LockOperatingMode",
+                            "type": "string",
+                            "enum": [
+                                "normal",
+                                "vacation",
+                                "privacy",
+                                "noRemoteLockUnlock",
+                                "passage",
+                                "securityLockedOut"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "lockOperatingMode": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "LockOperatingMode",
+                        "type": "string",
+                        "enum": [
+                            "normal",
+                            "vacation",
+                            "privacy",
+                            "noRemoteLockUnlock",
+                            "passage",
+                            "securityLockedOut"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setLockOperatingMode",
+            "enumCommands": []
+        }
+    },
+    "commands": {
+        "setLockOperatingMode": {
+            "name": "setLockOperatingMode",
+            "arguments": [
+                {
+                    "name": "lockOperatingMode",
+                    "optional": false,
+                    "schema": {
+                        "title": "LockOperatingMode",
+                        "type": "string",
+                        "enum": [
+                            "normal",
+                            "vacation",
+                            "privacy",
+                            "noRemoteLockUnlock",
+                            "passage",
+                            "securityLockedOut"
+                        ]
+                    }
+                }
+            ],
+            "sensitive": false
+        }
+    }
+}
