@@ -1,0 +1,86 @@
+{
+    "tag": "en",
+    "label": "Lock UWB approach settings",
+    "description": "Allows configuring the approach direction combination used for UWB-based unlocking on a lock.",
+    "attributes": {
+        "supportedApproachDirections": {
+            "label": "Supported approach directions",
+            "description": "Approach direction combinations supported by the lock for UWB unlocking.",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "frontRight": {
+                        "label": "Front + Right"
+                    },
+                    "frontLeftRight": {
+                        "label": "Front + Left + Right"
+                    },
+                    "frontLeft": {
+                        "label": "Front + Left"
+                    },
+                    "front": {
+                        "label": "Front"
+                    }
+                }
+            }
+        },
+        "approachDirection": {
+            "label": "Approach direction",
+            "description": "The currently configured approach direction combination where the lock looks for a UWB digital key.",
+            "displayTemplate": "{{device.label}} {{attribute}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "frontRight": {
+                        "label": "Front + Right"
+                    },
+                    "frontLeftRight": {
+                        "label": "Front + Left + Right"
+                    },
+                    "frontLeft": {
+                        "label": "Front + Left"
+                    },
+                    "front": {
+                        "label": "Front"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setApproachDirection": {
+            "label": "Set approach direction",
+            "description": "Configure the approach direction combination used for UWB-based unlocking.",
+            "arguments": {
+                "approachDirection": {
+                    "i18n": {
+                        "frontRight": {
+                            "label": "Front + Right"
+                        },
+                        "frontleft description": {
+                            "label": "Detect approach from the front and left side of the lock."
+                        },
+                        "frontLeftRight": {
+                            "label": "Front + Left + Right"
+                        },
+                        "frontleftright description": {
+                            "label": "Detect approach from the front, left, and right sides of the lock."
+                        },
+                        "front description": {
+                            "label": "Detect approach from the front of the lock."
+                        },
+                        "frontLeft": {
+                            "label": "Front + Left"
+                        },
+                        "frontright description": {
+                            "label": "Detect approach from the front and right side of the lock."
+                        },
+                        "front": {
+                            "label": "Front"
+                        }
+                    },
+                    "description": "The approach direction combination where the lock should look for a UWB digital key."
+                }
+            }
+        }
+    }
+}

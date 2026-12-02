@@ -1,20 +1,24 @@
 {
     "tag": "en",
     "label": "Batch Gas Consumption Report",
+    "description": "Allows reporting hourly gas consumption 24 hours a day in batches",
     "attributes": {
         "hourlyGasConsumptions": {
-            "label": "hourlyGasConsumptions",
-            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "label": "Hourly Gas consumptions",
+            "description": "Array values containing hourly usage values for a specific day of 24 hours. \"start\" should be based on UTC. \"deltaUsage\" is gas consumption for each hour period. \"usageSaved\" is the usage value saved by a particular feature. it's optional.",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
             "i18n": {}
         },
         "hourlyUsageViewAvailable": {
-            "label": "hourlyUsageViewAvailable",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Hourly Usage View Available",
+            "description": "Whether hourly usage view is available. There is a device that divides daily usage into 24 hours. For this case, hourly usage view isn't available.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {}
         },
         "todayUsageViewAvailable": {
-            "label": "todayUsageViewAvailable",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Today Usage View Available",
+            "description": "Whether today usage view is available. If the device  If the device update usage that has been delayed for more than a day, Today usage view isn't available.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {}
         }
     },

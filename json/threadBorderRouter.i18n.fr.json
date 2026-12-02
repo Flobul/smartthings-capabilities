@@ -1,27 +1,31 @@
 {
     "tag": "en",
     "label": "Thread Border Router",
+    "description": "Thread Border Router information of this device",
     "attributes": {
         "threadVersion": {
-            "label": "threadVersion",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Thread Version",
+            "description": "The Thread version available on the Thread Border Router",
+            "displayTemplate": "{{device.label}} {{attribute}} is {{value}}",
             "i18n": {}
         },
         "borderRouterName": {
-            "label": "borderRouterName",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Border Router Name",
+            "description": "The name of the Thread Border Router",
+            "displayTemplate": "{{device.label}} {{attribute}} is {{value}}",
             "i18n": {}
         },
         "threadInterfaceState": {
-            "label": "threadInterfaceState",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Thread Interface State",
+            "description": "The state of the Thread interface on the Thread Border Router",
+            "displayTemplate": "{{device.label}} {{attribute}} is {{value}}",
             "i18n": {
                 "value": {
                     "disabled": {
-                        "label": "disabled"
+                        "label": "Disabled"
                     },
                     "enabled": {
-                        "label": "enabled"
+                        "label": "Enabled"
                     }
                 }
             }

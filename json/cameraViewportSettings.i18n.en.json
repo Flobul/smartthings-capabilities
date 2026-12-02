@@ -1,27 +1,37 @@
 {
     "tag": "en",
     "label": "Camera Viewport Settings",
+    "description": "Control settings for defining camera viewports",
     "attributes": {
         "defaultViewport": {
-            "label": "defaultViewport",
-            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "label": "Default viewport",
+            "description": "This is the default viewport to be used for the camera. This will define the initial\nviewport that is used by each camera stream. This can be further modified per stream\nin cases where digital pan, tilt, and zoom are supported using the per-stream\nsetting in the videoStreamSettings capability. This must be within the bounds specified\nby the minViewportResolution and the videoSensorParameters attributes.\n\nWhen this value changes, the viewports for all streams on the camera will be updated\nto match this new default viewport, overriding any existing per-stream viewport\nsettings.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
             "i18n": {}
         },
         "minViewportResolution": {
-            "label": "minViewportResolution",
-            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "label": "Minimum viewport resolution",
+            "description": "The minimum resolution for the camera viewport. This minimum is meant to act as a way\nto maintain good image quality on cameras by reducing distortion that may come with\nusing smaller viewports.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
             "i18n": {}
         },
         "videoSensorParameters": {
-            "label": "videoSensorParameters",
-            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "label": "Video sensor parameters",
+            "description": "Includes parameters relevant to the camera's video sensor, including the\nresolution of the camera sensor. This defines the total area viewable by the\ncamera. For example, a 5MP camera sensor may have a sensor resolution of 2592 x 1944p.\nThis defines the outer bounds of the viewport available for the camera device.\nThe maxFPS field should indicate the maximum frames per second that the video sensor\ncan handle.\n\nIf zones are supported for this device via the zoneManagement capability, those zones\nare also bound by the width and height of the sensor.\n",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
             "i18n": {}
         }
     },
     "commands": {
         "setDefaultViewport": {
             "label": "setDefaultViewport",
-            "arguments": {}
+            "description": "Set the default viewport",
+            "arguments": {
+                "viewport": {
+                    "i18n": {},
+                    "description": "The coordinates of the default viewport. This should be defined as the upper left\nand bottom right vertices of the rectange representing the viewport on the\ncanvas defined by the camera sensor.\n"
+                }
+            }
         }
     }
 }

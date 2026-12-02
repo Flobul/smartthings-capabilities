@@ -9,6 +9,9 @@
             "displayTemplate": "{{device.label}} {{attribute}} was updated",
             "i18n": {
                 "value": {
+                    "prop_description": {
+                        "label": "The requested load reduction duration in minutes"
+                    },
                     "prop": {
                         "label": "prop"
                     }
@@ -45,6 +48,12 @@
                         },
                         "1": {
                             "label": "1"
+                        },
+                        "1 description": {
+                            "label": "Temporary Appliance Load Reduction"
+                        },
+                        "0 description": {
+                            "label": "Delay Appliance Load"
                         }
                     },
                     "description": "Type of load reduction request. One of the following:"

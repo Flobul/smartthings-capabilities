@@ -1,25 +1,28 @@
 {
     "tag": "en",
     "label": "AlarmSensor",
+    "description": "Sets and maintains the state of a device sensor and alarm",
     "attributes": {
         "supportedAlarmSensorStates": {
-            "label": "supportedAlarmSensorStates",
-            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "label": "Supported Alarm Sensor States",
+            "description": "Supported states for this sensor.",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
             "i18n": {}
         },
         "alarmSensorState": {
-            "label": "alarmSensorState",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Alarm Sensor State",
+            "description": "The current state of the alarm and sensor",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
             "i18n": {
                 "value": {
                     "suppressed": {
-                        "label": "suppressed"
+                        "label": "Suppressed"
                     },
                     "off": {
-                        "label": "off"
+                        "label": "Off"
                     },
                     "enabled": {
-                        "label": "enabled"
+                        "label": "Enabled"
                     }
                 }
             }
@@ -28,6 +31,7 @@
     "commands": {
         "setAlarmSensorState": {
             "label": "setAlarmSensorState",
+            "description": "Sets the state of the alarm and sensor",
             "arguments": {}
         }
     }

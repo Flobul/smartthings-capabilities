@@ -1,14 +1,17 @@
 {
     "tag": "en",
     "label": "Power Consumption Report",
-    "description": "Allows periodically reporting the energy and power consumption",
+    "description": "Allows devices to report energy and power consumption for SmartThings Energy. This Capability does not include a user-facing Device Presentation. \n\nThis Capability is included in the default Device Profile for Matter devices that support energy and power consumption reporting. Energy usage calculations are automatically handled by the default Matter Edge Drivers, based on energy reports submitted by the device. \n\nIf using a Schema Connector or custom Edge Driver, energy usage calculations must be integrated into your Edge Driver or Schema Connector.\n",
     "attributes": {
         "powerConsumption": {
             "label": "power consumption",
-            "description": "energy and power consumption during specific time period",
+            "description": "Energy and power consumption over a given time period. Devices must report energy consumption data every 15 minutes for SmartThings Energy support.",
             "displayTemplate": "{{device.label}} {{attribute}} was updated",
             "i18n": {
                 "value": {
+                    "prop_description": {
+                        "label": "The instant power and accumulated energy consumed during specific time period"
+                    },
                     "prop": {
                         "label": "prop"
                     }

@@ -49,6 +49,18 @@
                         "auto": {
                             "label": "Automatique"
                         },
+                        "followschedule description": {
+                            "label": "The fan is set to follow a predefined schedule"
+                        },
+                        "on description": {
+                            "label": "The fan is on"
+                        },
+                        "circulate description": {
+                            "label": "Periodically turn the fan on to circulate air"
+                        },
+                        "auto description": {
+                            "label": "Automatically detect when the fan should be on"
+                        },
                         "circulate": {
                             "label": "Circulation"
                         },

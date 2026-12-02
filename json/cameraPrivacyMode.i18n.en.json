@@ -1,68 +1,100 @@
 {
     "tag": "en",
     "label": "Camera Privacy Mode",
+    "description": "Allows for setting camera privacy modes.",
     "attributes": {
         "softLivestreamPrivacyMode": {
-            "label": "softLivestreamPrivacyMode",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Software Controlled Livestream Privacy Mode",
+            "description": "Indicates if software controlled livestream privacy mode is enabled.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {
                 "value": {
                     "disabled": {
-                        "label": "disabled"
+                        "label": "Disabled"
                     },
                     "enabled": {
-                        "label": "enabled"
+                        "label": "Enabled"
                     }
                 }
             }
         },
         "softRecordingPrivacyMode": {
-            "label": "softRecordingPrivacyMode",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Software Controlled Recording Privacy Mode",
+            "description": "Indicates if software controlled recording privacy mode is enabled.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {
                 "value": {
                     "disabled": {
-                        "label": "disabled"
+                        "label": "Disabled"
                     },
                     "enabled": {
-                        "label": "enabled"
+                        "label": "Enabled"
                     }
                 }
             }
         },
         "supportedCommands": {
-            "label": "supportedCommands",
-            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "label": "Supported camera privacy mode commands",
+            "description": "If set, determines which camera privacy mode commands are supported.",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
             "i18n": {}
         },
         "hardPrivacyMode": {
-            "label": "hardPrivacyMode",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Hardware Controlled Privacy Mode",
+            "description": "Indicates if hardware enforced privacy mode is enabled.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {
                 "value": {
                     "disabled": {
-                        "label": "disabled"
+                        "label": "Disabled"
                     },
                     "enabled": {
-                        "label": "enabled"
+                        "label": "Enabled"
                     }
                 }
             }
         },
         "supportedAttributes": {
-            "label": "supportedAttributes",
-            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "label": "Supported camera privacy mode attributes",
+            "description": "If set, determines which camera privacy modes are supported.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {}
         }
     },
     "commands": {
         "setSoftLivestreamPrivacyMode": {
-            "label": "setSoftLivestreamPrivacyMode",
-            "arguments": {}
+            "label": "Set Software Controlled Livestream Privacy Mode",
+            "description": "Set software controlled livestream privacy mode.",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "Disabled"
+                        },
+                        "enabled": {
+                            "label": "Enabled"
+                        }
+                    },
+                    "description": "Set to enabled to turn on software controlled livestream privacy mode, or disabled to turn it off."
+                }
+            }
         },
         "setSoftRecordingPrivacyMode": {
-            "label": "setSoftRecordingPrivacyMode",
-            "arguments": {}
+            "label": "Set Software Controlled Recording Privacy Mode",
+            "description": "Set software controlled recording privacy mode.",
+            "arguments": {
+                "state": {
+                    "i18n": {
+                        "disabled": {
+                            "label": "Disabled"
+                        },
+                        "enabled": {
+                            "label": "Enabled"
+                        }
+                    },
+                    "description": "Set to enabled to turn on software controlled recording privacy mode, or disabled to turn it off."
+                }
+            }
         }
     }
 }

@@ -1,15 +1,18 @@
 {
     "tag": "en",
     "label": "Image Control",
+    "description": "Allows for controlling image transforms.",
     "attributes": {
         "imageRotation": {
-            "label": "imageRotation",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Image Rotation",
+            "description": "Indicates the amount of clockwise rotation in degrees an image is subjected to.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {}
         },
         "imageFlipVertical": {
-            "label": "imageFlipVertical",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Image Flip Vertical",
+            "description": "Indicates if image is flipped vertically.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {
                 "value": {
                     "disabled": {
@@ -22,8 +25,9 @@
             }
         },
         "imageFlipHorizontal": {
-            "label": "imageFlipHorizontal",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Image Flip Horizontal",
+            "description": "Indicates if image is flipped horizontally.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {
                 "value": {
                     "disabled": {
@@ -36,23 +40,42 @@
             }
         },
         "supportedAttributes": {
-            "label": "supportedAttributes",
-            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "label": "Supported image control attributes",
+            "description": "If set, determines which image transform attributes are supported.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {}
         }
     },
     "commands": {
         "setImageFlipVertical": {
-            "label": "setImageFlipVertical",
-            "arguments": {}
+            "label": "Set Image Flip Vertical",
+            "description": "Flip image vertically.",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set to enabled to flip image vertically."
+                }
+            }
         },
         "setImageRotation": {
-            "label": "setImageRotation",
-            "arguments": {}
+            "label": "Set Image Rotation",
+            "description": "Rotate image clockwise.",
+            "arguments": {
+                "rotation": {
+                    "i18n": {},
+                    "description": "The degrees to rotate the image clockwise."
+                }
+            }
         },
         "setImageFlipHorizontal": {
-            "label": "setImageFlipHorizontal",
-            "arguments": {}
+            "label": "Set Image Flip Horizontal",
+            "description": "Flip image horizontally.",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Set to enabled to flip image horizontally."
+                }
+            }
         }
     }
 }

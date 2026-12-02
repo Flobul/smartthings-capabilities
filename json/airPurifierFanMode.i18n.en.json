@@ -50,29 +50,53 @@
             "arguments": {
                 "airPurifierFanMode": {
                     "i18n": {
-                        "sleep": {
-                            "label": "Sleep"
-                        },
-                        "high": {
-                            "label": "High"
-                        },
                         "auto": {
                             "label": "Auto"
                         },
                         "windFree": {
                             "label": "Wind free"
                         },
-                        "low": {
-                            "label": "Low"
+                        "windfree description": {
+                            "label": "The fan is on wind free mode to reduce the feeling of cold air"
                         },
                         "medium": {
                             "label": "Medium"
                         },
-                        "quiet": {
-                            "label": "Quiet"
+                        "off description": {
+                            "label": "The fan is off"
                         },
                         "off": {
                             "label": "Off"
+                        },
+                        "auto description": {
+                            "label": "The fan is on auto"
+                        },
+                        "sleep": {
+                            "label": "Sleep"
+                        },
+                        "high": {
+                            "label": "High"
+                        },
+                        "low": {
+                            "label": "Low"
+                        },
+                        "sleep description": {
+                            "label": "The fan is in sleep mode to reduce noise"
+                        },
+                        "quiet": {
+                            "label": "Quiet"
+                        },
+                        "low description": {
+                            "label": "The fan is on low"
+                        },
+                        "quiet description": {
+                            "label": "The fan is on quiet mode to reduce noise"
+                        },
+                        "medium description": {
+                            "label": "The fan is on medium"
+                        },
+                        "high description": {
+                            "label": "The fan is on high"
                         }
                     },
                     "description": "The air purifier fan mode"

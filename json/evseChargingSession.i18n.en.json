@@ -1,40 +1,48 @@
 {
     "tag": "en",
     "label": "EVSE charging readiness state",
+    "description": "Allows a client to enable and disable the EVSE to charge an EV.",
     "attributes": {
         "targetEndTime": {
             "label": "End time",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "description": "The expiry time when charging will be automatically disabled.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {}
         },
         "maxCurrent": {
             "label": "Max current",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "description": "The maximum current that can be delivered by the EVSE to the EV.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}A",
             "i18n": {}
         },
         "supportedChargingCommands": {
-            "label": "supportedChargingCommands",
-            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "label": "supported charging commands",
+            "description": "The supported charging commands by EVSE",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
             "i18n": {}
         },
         "energyDelivered": {
             "label": "Energy Delivered",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "description": "The total amount of energy transferred from the EVSE to the EV during the session.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}mWh",
             "i18n": {}
         },
         "sessionTime": {
             "label": "Connection time",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "description": "The total duration of the session, from the start of the session when the EV was plugged in, until it was unplugged.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}s",
             "i18n": {}
         },
         "minCurrent": {
             "label": "Min current",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "description": "The minimum current that can be delivered by the EVSE to the EV.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}A",
             "i18n": {}
         },
         "chargingState": {
             "label": "EVSE charging readiness state",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "description": "The current status of the charging operation",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {
                 "value": {
                     "stopped": {
@@ -53,23 +61,56 @@
     "commands": {
         "setMinCurrent": {
             "label": "setMinCurrent",
-            "arguments": {}
+            "description": "Set the minimum current",
+            "arguments": {
+                "minCurrent": {
+                    "i18n": {},
+                    "description": "The minimum current which the EVSE is set to"
+                }
+            }
         },
         "setTargetEndTime": {
             "label": "setTargetEndTime",
-            "arguments": {}
+            "description": "Set the target end time",
+            "arguments": {
+                "time": {
+                    "i18n": {},
+                    "description": "The expiry charging time which the EVSE is set to"
+                }
+            }
         },
         "enableCharging": {
             "label": "Enable charging readiness",
-            "arguments": {}
+            "description": "Allows a client to enable the EVSE to charge an EV.",
+            "arguments": {
+                "maxCurrent": {
+                    "i18n": {},
+                    "description": "The maximum current which the EVSE is set to"
+                },
+                "time": {
+                    "i18n": {},
+                    "description": "The expiry charging time which the EVSE is set to"
+                },
+                "minCurrent": {
+                    "i18n": {},
+                    "description": "The minimum current which the EVSE is set to"
+                }
+            }
         },
         "disableCharging": {
             "label": "Disable charging readiness",
+            "description": "Allows a client to disable the EVSE from charging.",
             "arguments": {}
         },
         "setMaxCurrent": {
             "label": "setMaxCurrent",
-            "arguments": {}
+            "description": "Set the maximum current",
+            "arguments": {
+                "maxCurrent": {
+                    "i18n": {},
+                    "description": "The maximum current which the EVSE is set to"
+                }
+            }
         }
     }
 }

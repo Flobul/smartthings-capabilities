@@ -1,10 +1,12 @@
 {
     "tag": "en",
     "label": "Audio Recording",
+    "description": "Allows for enabling/disabling audio recording.",
     "attributes": {
         "audioRecording": {
-            "label": "audioRecording",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Audio Recording",
+            "description": "Indicates if audio recording is enabled.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {
                 "value": {
                     "disabled": {
@@ -19,8 +21,14 @@
     },
     "commands": {
         "setAudioRecording": {
-            "label": "setAudioRecording",
-            "arguments": {}
+            "label": "Set Audio Recording",
+            "description": "Enable/disable audio recording.",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Enabled state of audio recording."
+                }
+            }
         }
     }
 }

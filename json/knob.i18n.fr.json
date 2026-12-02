@@ -1,20 +1,24 @@
 {
     "tag": "en",
     "label": "Knob",
+    "description": "A device with a knob that can be rotated",
     "attributes": {
         "rotateAmount": {
-            "label": "rotateAmount",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "rotate amount",
+            "description": "The amount the knob was rotated",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {}
         },
         "supportedAttributes": {
-            "label": "supportedAttributes",
-            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "label": "supported knob values",
+            "description": "If set, determines which knob attributes are supported.",
+            "displayTemplate": "{{device.label}} {{attribute}} is {{value}}",
             "i18n": {}
         },
         "heldRotateAmount": {
-            "label": "heldRotateAmount",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "held and rotate amount",
+            "description": "The amount the knob was rotated while being held",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {}
         }
     },
