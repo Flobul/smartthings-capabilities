@@ -15,6 +15,7 @@
                             "type": "string",
                             "enum": [
                                 "stop",
+                                "cancel",
                                 "auto",
                                 "manual",
                                 "spot",
@@ -24,9 +25,26 @@
                                 "pet",
                                 "uncleanedObject",
                                 "patternMap",
-                                "creatingMap"
+                                "creatingMap",
+                                "updateMap"
                             ]
                         }
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "supportSpotSuctionPowerControl": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "boolean",
+                        "default": false
                     }
                 },
                 "additionalProperties": false,
@@ -74,6 +92,7 @@
                         "type": "string",
                         "enum": [
                             "stop",
+                            "cancel",
                             "auto",
                             "manual",
                             "spot",
@@ -83,7 +102,8 @@
                             "pet",
                             "uncleanedObject",
                             "patternMap",
-                            "creatingMap"
+                            "creatingMap",
+                            "updateMap"
                         ]
                     }
                 },
@@ -107,6 +127,7 @@
                         "type": "string",
                         "enum": [
                             "stop",
+                            "cancel",
                             "auto",
                             "manual",
                             "spot",
@@ -116,8 +137,57 @@
                             "pet",
                             "uncleanedObject",
                             "patternMap",
-                            "creatingMap"
+                            "creatingMap",
+                            "updateMap"
                         ]
+                    }
+                },
+                {
+                    "name": "extraData",
+                    "optional": true,
+                    "schema": {
+                        "type": "object",
+                        "additionalProperties": true,
+                        "properties": {
+                            "mapId": {
+                                "type": "string"
+                            },
+                            "areaIds": {
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                }
+                            },
+                            "objectIds": {
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                }
+                            },
+                            "spots": {
+                                "type": "array",
+                                "items": {
+                                    "type": "object",
+                                    "properties": {
+                                        "id": {
+                                            "type": "string"
+                                        },
+                                        "topLeftX": {
+                                            "type": "integer"
+                                        },
+                                        "topLeftY": {
+                                            "type": "integer"
+                                        },
+                                        "bottomRightX": {
+                                            "type": "integer"
+                                        },
+                                        "bottomRightY": {
+                                            "type": "integer"
+                                        }
+                                    }
+                                }
+                            }
+                        }
                     }
                 }
             ],
