@@ -10,12 +10,65 @@
                 "type": "object",
                 "properties": {
                     "value": {
-                        "type": "number"
+                        "title": "RadonLevelValue",
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 37000
                     },
                     "unit": {
                         "type": "string",
                         "enum": [
-                            "pCi/L"
+                            "pCi/L",
+                            "Bq/m^3"
+                        ],
+                        "default": "pCi/L"
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value",
+                    "unit"
+                ]
+            },
+            "enumCommands": []
+        },
+        "radonLevelRange": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                            "minimum": {
+                                "title": "RadonLevelValue",
+                                "type": "number",
+                                "minimum": 0,
+                                "maximum": 37000
+                            },
+                            "maximum": {
+                                "title": "RadonLevelValue",
+                                "type": "number",
+                                "minimum": 0,
+                                "maximum": 37000
+                            },
+                            "step": {
+                                "title": "RadonLevelValue",
+                                "type": "number",
+                                "minimum": 0,
+                                "maximum": 37000
+                            }
+                        },
+                        "required": [
+                            "minimum",
+                            "maximum"
+                        ]
+                    },
+                    "unit": {
+                        "type": "string",
+                        "enum": [
+                            "pCi/L",
+                            "Bq/m^3"
                         ],
                         "default": "pCi/L"
                     }
