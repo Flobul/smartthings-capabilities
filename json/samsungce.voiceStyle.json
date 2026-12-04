@@ -1,0 +1,43 @@
+{
+  "id": "samsungce.voiceStyle",
+  "version": 1,
+  "status": "proposed",
+  "name": "Voice Style",
+  "ephemeral": false,
+  "attributes": {
+    "supportedVoiceStyles": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "value": { "type": "array", "items": { "type": "string" } }
+        },
+        "additionalProperties": false,
+        "required": ["value"]
+      },
+      "enumCommands": []
+    },
+    "voiceStyle": {
+      "schema": {
+        "type": "object",
+        "properties": { "value": { "type": "string" } },
+        "additionalProperties": false,
+        "required": ["value"]
+      },
+      "setter": "setVoiceStyle",
+      "enumCommands": []
+    }
+  },
+  "commands": {
+    "setVoiceStyle": {
+      "name": "setVoiceStyle",
+      "arguments": [
+        {
+          "name": "voiceStyle",
+          "optional": false,
+          "schema": { "type": "string" }
+        }
+      ],
+      "sensitive": false
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "orangebrook39927.hueAlerts",
+  "version": 1,
+  "status": "proposed",
+  "name": "Hue Alerts",
+  "ephemeral": false,
+  "attributes": {
+    "supportedAlerts": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "value": { "type": "array", "items": { "type": "string" } }
+        },
+        "additionalProperties": false,
+        "required": []
+      },
+      "enumCommands": []
+    }
+  },
+  "commands": {
+    "apply": {
+      "name": "apply",
+      "arguments": [
+        { "name": "alert", "optional": false, "schema": { "type": "string" } }
+      ],
+      "sensitive": false
+    }
+  }
+}

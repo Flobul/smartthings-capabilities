@@ -1,5 +1,5 @@
 ## SmartThings Capabilities
-#### Last Update: 2026-05-22
+#### Last Update: 2026-12-04
 #### Edited by Flobul for Jeedom solution
 
 * [SmartThings Reference](https://smartthings.developer.samsung.com/docs/api-ref/capabilities.html)
@@ -8,6 +8,7 @@
 * [Create Personal Access Token](https://account.smartthings.com/tokens)
 * [Plugin Documentation](https://flobul-domotique.fr/documentation-du-plugin-smartthings-pour-jeedom/)
 * [Plugin Jeedom Market](https://market.jeedom.com/index.php?v=d&p=market_display&id=4099)
+* [Capacités constructeur et découverte complémentaire](./docs/CAPABILITY_DISCOVERY.md)
 
 
 | Capability | Version | Status | Capability Presentation | Translation i18n |
@@ -561,4 +562,482 @@
 | [Wireless Operating Mode](./json/wirelessOperatingMode.json) | 1 | proposed | [json](./json/wirelessOperatingModePresentation.json) | [json](./json/wirelessOperatingMode.i18n.fr.json) |
 | [Zone Management](./json/zoneManagement.json) | 1 | proposed |  | [json](./json/zoneManagement.i18n.fr.json) |
 | [Zw Multichannel](./json/zwMultichannel.json) | 1 | deprecated |  | [json](./json/zwMultichannel.i18n.fr.json) |
+| [Stateless Audio Mute](./json/abateachieve62503.statelessAudioMute.json) | 1 | proposed |  |  |
+| [Stateless Audio Volume Down](./json/abateachieve62503.statelessAudioVolumeDown.json) | 1 | proposed |  |  |
+| [Stateless Audio Volume Up](./json/abateachieve62503.statelessAudioVolumeUp.json) | 1 | proposed |  |  |
+| [Stateless Channel Down](./json/abateachieve62503.statelessChannelDown.json) | 1 | proposed |  |  |
+| [Stateless Channel Up](./json/abateachieve62503.statelessChannelUp.json) | 1 | proposed |  |  |
+| [Language Support](./json/absoluteweather46907.languageSupport.json) | 1 | proposed |  |  |
+| [Lock](./json/absoluteweather46907.lock.json) | 1 | proposed |  |  |
+| [lockStateRelease](./json/absoluteweather46907.lockstaterelease.json) | 1 | proposed |  |  |
+| [Binding info](./json/amberpiano10217.bindingInfo.json) | 1 | proposed |  |  |
+| [Cluster](./json/amberpiano10217.cluster.json) | 1 | proposed |  |  |
+| [Controller Status](./json/amberpiano10217.controllerStatus.json) | 1 | proposed |  |  |
+| [Detection Interval](./json/amberpiano10217.detectionInterval.json) | 1 | proposed |  |  |
+| [Device EUI](./json/amberpiano10217.deviceEui.json) | 1 | proposed |  |  |
+| [DeviceInfo](./json/amberpiano10217.deviceinfo.json) | 1 | proposed |  |  |
+| [Group Add](./json/amberpiano10217.groupAdd.json) | 1 | proposed |  |  |
+| [Group Info](./json/amberpiano10217.groupInfo.json) | 1 | proposed |  |  |
+| [Group Remove](./json/amberpiano10217.groupRemove.json) | 1 | proposed |  |  |
+| [Group Remove All](./json/amberpiano10217.groupRemoveAll.json) | 1 | proposed |  |  |
+| [Monitored Approach Distance](./json/amberpiano10217.monitoredApproachDistance.json) | 1 | proposed |  |  |
+| [Object](./json/amberpiano10217.object.json) | 1 | proposed |  |  |
+| [Presence Detection Status](./json/amberpiano10217.presenceDetectionStatus.json) | 1 | proposed |  |  |
+| [Sensor Detection Sensitivity](./json/amberpiano10217.sensorDetectionSensitivity.json) | 1 | proposed |  |  |
+| [Sensor Monitoring Mode](./json/amberpiano10217.sensorMonitoringMode.json) | 1 | proposed |  |  |
+| [Virtual Thing Type](./json/amberpiano10217.virtualThingType.json) | 1 | proposed |  |  |
+| [OCF Resource Version](./json/custom.ocfResourceVersion.json) | 1 | proposed |  |  |
+| [Default Level Local](./json/eventflute36860.defaultLevelLocal.json) | 1 | proposed |  |  |
+| [LED Bar Switch Off](./json/eventflute36860.ledBarSwitchOff.json) | 1 | proposed |  |  |
+| [LED Bar Switch On](./json/eventflute36860.ledBarSwitchOn.json) | 1 | proposed |  |  |
+| [Local Control](./json/eventflute36860.localControl.json) | 1 | proposed |  |  |
+| [log](./json/eventflute36860.log.json) | 1 | proposed |  |  |
+| [Notification All](./json/eventflute36860.notificationAll.json) | 1 | proposed |  |  |
+| [Notification LZW31SN](./json/eventflute36860.notificationLzw31sn.json) | 1 | proposed |  |  |
+| [Notification Single](./json/eventflute36860.notificationSingle.json) | 1 | proposed |  |  |
+| [Remote Control](./json/eventflute36860.remoteControl.json) | 1 | proposed |  |  |
+| [Dryer Mode](./json/hca.dryerMode.json) | 1 | proposed |  |  |
+| [actionButton2](./json/legendabsolute60149.actionbutton2.json) | 1 | proposed |  |  |
+| [Atm Pressure Rate Change](./json/legendabsolute60149.atmPressureRateChange.json) | 1 | proposed |  |  |
+| [Atmos Pressure](./json/legendabsolute60149.atmosPressure.json) | 1 | proposed |  |  |
+| [Bell Sounds](./json/legendabsolute60149.bellSounds.json) | 1 | proposed |  |  |
+| [Circadian](./json/legendabsolute60149.circadian.json) | 1 | proposed |  |  |
+| [Color Change Mode1](./json/legendabsolute60149.colorChangeMode1.json) | 1 | proposed |  |  |
+| [Color Change Timer](./json/legendabsolute60149.colorChangeTimer.json) | 1 | proposed |  |  |
+| [Color Changing](./json/legendabsolute60149.colorChanging.json) | 1 | proposed |  |  |
+| [Color Temperature Steps](./json/legendabsolute60149.colorTemperatureSteps.json) | 1 | proposed |  |  |
+| [Command Class](./json/legendabsolute60149.commandClass.json) | 1 | proposed |  |  |
+| [Create Device](./json/legendabsolute60149.createDevice.json) | 1 | proposed |  |  |
+| [Create Device 2](./json/legendabsolute60149.createDevice2.json) | 1 | proposed |  |  |
+| [Current Loop](./json/legendabsolute60149.currentLoop.json) | 1 | proposed |  |  |
+| [Current Time Period](./json/legendabsolute60149.currentTimePeriod.json) | 1 | proposed |  |  |
+| [Current Twilight](./json/legendabsolute60149.currentTwilight.json) | 1 | proposed |  |  |
+| [Day Length](./json/legendabsolute60149.dayLength.json) | 1 | proposed |  |  |
+| [Device Association Type](./json/legendabsolute60149.deviceAssociationType.json) | 1 | proposed |  |  |
+| [Device Info](./json/legendabsolute60149.deviceInfo.json) | 1 | proposed |  |  |
+| [Device Name](./json/legendabsolute60149.deviceName.json) | 1 | proposed |  |  |
+| [Driver Version1](./json/legendabsolute60149.driverVersion1.json) | 1 | proposed |  |  |
+| [Effects Set Command](./json/legendabsolute60149.effectsSetCommand.json) | 1 | proposed |  |  |
+| [Energy Reset1](./json/legendabsolute60149.energyReset1.json) | 1 | proposed |  |  |
+| [Even Odd Day](./json/legendabsolute60149.evenOddDay.json) | 1 | proposed |  |  |
+| [Execute Rule Number](./json/legendabsolute60149.executeRuleNumber.json) | 1 | proposed |  |  |
+| [Fan Cyclic Mode](./json/legendabsolute60149.fanCyclicMode.json) | 1 | proposed |  |  |
+| [Fan Next Change](./json/legendabsolute60149.fanNextChange.json) | 1 | proposed |  |  |
+| [Forced On Level](./json/legendabsolute60149.forcedOnLevel.json) | 1 | proposed |  |  |
+| [Get Groups](./json/legendabsolute60149.getGroups.json) | 1 | proposed |  |  |
+| [Group Command Option](./json/legendabsolute60149.groupCommandOption.json) | 1 | proposed |  |  |
+| [Group Number](./json/legendabsolute60149.groupNumber.json) | 1 | proposed |  |  |
+| [Hue Steps](./json/legendabsolute60149.hueSteps.json) | 1 | proposed |  |  |
+| [Humidity Condition](./json/legendabsolute60149.humidityCondition.json) | 1 | proposed |  |  |
+| [Humidity Target](./json/legendabsolute60149.humidityTarget.json) | 1 | proposed |  |  |
+| [Info Panel](./json/legendabsolute60149.infoPanel.json) | 1 | proposed |  |  |
+| [Level Steps](./json/legendabsolute60149.levelSteps.json) | 1 | proposed |  |  |
+| [Local Date](./json/legendabsolute60149.localDate.json) | 1 | proposed |  |  |
+| [Local Date One](./json/legendabsolute60149.localDateOne.json) | 1 | proposed |  |  |
+| [Local Date Two1](./json/legendabsolute60149.localDateTwo1.json) | 1 | proposed |  |  |
+| [Local Day](./json/legendabsolute60149.localDay.json) | 1 | proposed |  |  |
+| [Local Day Two](./json/legendabsolute60149.localDayTwo.json) | 1 | proposed |  |  |
+| [Local Hour](./json/legendabsolute60149.localHour.json) | 1 | proposed |  |  |
+| [Local Hour Offset](./json/legendabsolute60149.localHourOffset.json) | 1 | proposed |  |  |
+| [Local Hour Two](./json/legendabsolute60149.localHourTwo.json) | 1 | proposed |  |  |
+| [Local Month](./json/legendabsolute60149.localMonth.json) | 1 | proposed |  |  |
+| [Local Month Day One](./json/legendabsolute60149.localMonthDayOne.json) | 1 | proposed |  |  |
+| [Local Month Day Two](./json/legendabsolute60149.localMonthDayTwo.json) | 1 | proposed |  |  |
+| [Local Month Two](./json/legendabsolute60149.localMonthTwo.json) | 1 | proposed |  |  |
+| [Local Week Day](./json/legendabsolute60149.localWeekDay.json) | 1 | proposed |  |  |
+| [Local Year](./json/legendabsolute60149.localYear.json) | 1 | proposed |  |  |
+| [Loops Number](./json/legendabsolute60149.loopsNumber.json) | 1 | proposed |  |  |
+| [Manufacturer](./json/legendabsolute60149.manufacturer.json) | 1 | proposed |  |  |
+| [Mirror Group Function](./json/legendabsolute60149.mirrorGroupFunction.json) | 1 | proposed |  |  |
+| [Mirror In](./json/legendabsolute60149.mirrorIn.json) | 1 | proposed |  |  |
+| [Mirror Out](./json/legendabsolute60149.mirrorOut.json) | 1 | proposed |  |  |
+| [Motion Sensor Enable](./json/legendabsolute60149.motionSensorEnable.json) | 1 | proposed |  |  |
+| [Node End Point](./json/legendabsolute60149.nodeEndPoint.json) | 1 | proposed |  |  |
+| [Node To Write Hex](./json/legendabsolute60149.nodeToWriteHex.json) | 1 | proposed |  |  |
+| [Parameter Start](./json/legendabsolute60149.parameterStart.json) | 1 | proposed |  |  |
+| [ParameterEnd](./json/legendabsolute60149.parameterend.json) | 1 | proposed |  |  |
+| [Product Id](./json/legendabsolute60149.productId.json) | 1 | proposed |  |  |
+| [Product Type](./json/legendabsolute60149.productType.json) | 1 | proposed |  |  |
+| [Progressive Off 1](./json/legendabsolute60149.progressiveOff1.json) | 1 | proposed |  |  |
+| [Progressive On 1](./json/legendabsolute60149.progressiveOn1.json) | 1 | proposed |  |  |
+| [Random Maximum Timer](./json/legendabsolute60149.randomMaximumTimer.json) | 1 | proposed |  |  |
+| [Random Minimum Timer](./json/legendabsolute60149.randomMinimumTimer.json) | 1 | proposed |  |  |
+| [Random Next Step](./json/legendabsolute60149.randomNextStep.json) | 1 | proposed |  |  |
+| [Random Next Step 2](./json/legendabsolute60149.randomNextStep2.json) | 1 | proposed |  |  |
+| [Random On Off 1](./json/legendabsolute60149.randomOnOff1.json) | 1 | proposed |  |  |
+| [Random On Off 2](./json/legendabsolute60149.randomOnOff2.json) | 1 | proposed |  |  |
+| [resetButton](./json/legendabsolute60149.resetbutton.json) | 1 | proposed |  |  |
+| [Signal Metrics](./json/legendabsolute60149.signalMetrics.json) | 1 | proposed |  |  |
+| [Siren Or Bell Active](./json/legendabsolute60149.sirenOrBellActive.json) | 1 | proposed |  |  |
+| [Siren Sounds](./json/legendabsolute60149.sirenSounds.json) | 1 | proposed |  |  |
+| [Sun Azimuth Angle](./json/legendabsolute60149.sunAzimuthAngle.json) | 1 | proposed |  |  |
+| [Sun Elevation Angle](./json/legendabsolute60149.sunElevationAngle.json) | 1 | proposed |  |  |
+| [Sun Rise](./json/legendabsolute60149.sunRise.json) | 1 | proposed |  |  |
+| [Sun Rise Offset1](./json/legendabsolute60149.sunRiseOffset1.json) | 1 | proposed |  |  |
+| [Sun Set](./json/legendabsolute60149.sunSet.json) | 1 | proposed |  |  |
+| [Sun Set Offset1](./json/legendabsolute60149.sunSetOffset1.json) | 1 | proposed |  |  |
+| [Switch All On Off 1](./json/legendabsolute60149.switchAllOnOff1.json) | 1 | proposed |  |  |
+| [Temp Condition2](./json/legendabsolute60149.tempCondition2.json) | 1 | proposed |  |  |
+| [Temp Target](./json/legendabsolute60149.tempTarget.json) | 1 | proposed |  |  |
+| [Thermostat Locked](./json/legendabsolute60149.thermostatLocked.json) | 1 | proposed |  |  |
+| [Timer Next Change](./json/legendabsolute60149.timerNextChange.json) | 1 | proposed |  |  |
+| [Timer Seconds](./json/legendabsolute60149.timerSeconds.json) | 1 | proposed |  |  |
+| [Timer Type](./json/legendabsolute60149.timerType.json) | 1 | proposed |  |  |
+| [Copper Water Meter](./json/mirrorhappy40050.copperWaterMeter.json) | 1 | proposed |  |  |
+| [PowerMode](./json/musicahead43206.powermode.json) | 1 | proposed |  |  |
+| [Snooze](./json/musicahead43206.snooze.json) | 1 | proposed |  |  |
+| [Stage](./json/musicahead43206.stage.json) | 1 | proposed |  |  |
+| [Hue Alerts](./json/orangebrook39927.hueAlerts.json) | 1 | proposed |  |  |
+| [Hue Bridge](./json/orangebrook39927.hueBridge.json) | 1 | proposed |  |  |
+| [Hue Discovery](./json/orangebrook39927.hueDiscovery.json) | 1 | proposed |  |  |
+| [Hue Geofence](./json/orangebrook39927.hueGeofence.json) | 1 | proposed |  |  |
+| [Hue Group](./json/orangebrook39927.hueGroup.json) | 1 | proposed |  |  |
+| [Virtual Factory](./json/orangebrook39927.virtualFactory.json) | 1 | proposed |  |  |
+| [Virtual Inventory](./json/orangebrook39927.virtualInventory.json) | 1 | proposed |  |  |
+| [add2](./json/partyvoice23922.add2.json) | 1 | proposed |  |  |
+| [amperage](./json/partyvoice23922.amperage.json) | 1 | proposed |  |  |
+| [apiwebrequest](./json/partyvoice23922.apiwebrequest.json) | 1 | proposed |  |  |
+| [barometer2](./json/partyvoice23922.barometer2.json) | 1 | proposed |  |  |
+| [castmediacontrol](./json/partyvoice23922.castmediacontrol.json) | 1 | proposed |  |  |
+| [closeduration](./json/partyvoice23922.closeduration.json) | 1 | proposed |  |  |
+| [cloudcover](./json/partyvoice23922.cloudcover.json) | 1 | proposed |  |  |
+| [count](./json/partyvoice23922.count.json) | 1 | proposed |  |  |
+| [createanother](./json/partyvoice23922.createanother.json) | 1 | proposed |  |  |
+| [createdev8](./json/partyvoice23922.createdev8.json) | 1 | proposed |  |  |
+| [createhttpdev2b](./json/partyvoice23922.createhttpdev2b.json) | 1 | proposed |  |  |
+| [createmqttdev9](./json/partyvoice23922.createmqttdev9.json) | 1 | proposed |  |  |
+| [createqty](./json/partyvoice23922.createqty.json) | 1 | proposed |  |  |
+| [duration2](./json/partyvoice23922.duration2.json) | 1 | proposed |  |  |
+| [errorsensor](./json/partyvoice23922.errorsensor.json) | 1 | proposed |  |  |
+| [errorstatus](./json/partyvoice23922.errorstatus.json) | 1 | proposed |  |  |
+| [errorstatuscv](./json/partyvoice23922.errorstatuscv.json) | 1 | proposed |  |  |
+| [httpcode](./json/partyvoice23922.httpcode.json) | 1 | proposed |  |  |
+| [httpresponse](./json/partyvoice23922.httpresponse.json) | 1 | proposed |  |  |
+| [infotable](./json/partyvoice23922.infotable.json) | 1 | proposed |  |  |
+| [inputpercent](./json/partyvoice23922.inputpercent.json) | 1 | proposed |  |  |
+| [inputstate](./json/partyvoice23922.inputstate.json) | 1 | proposed |  |  |
+| [inventory8](./json/partyvoice23922.inventory8.json) | 1 | proposed |  |  |
+| [keynumvalue](./json/partyvoice23922.keynumvalue.json) | 1 | proposed |  |  |
+| [keyvalue2](./json/partyvoice23922.keyvalue2.json) | 1 | proposed |  |  |
+| [location](./json/partyvoice23922.location.json) | 1 | proposed |  |  |
+| [mediasubtitle](./json/partyvoice23922.mediasubtitle.json) | 1 | proposed |  |  |
+| [mediatitle](./json/partyvoice23922.mediatitle.json) | 1 | proposed |  |  |
+| [mqttpublish](./json/partyvoice23922.mqttpublish.json) | 1 | proposed |  |  |
+| [nameinput](./json/partyvoice23922.nameinput.json) | 1 | proposed |  |  |
+| [onvifinfo](./json/partyvoice23922.onvifinfo.json) | 1 | proposed |  |  |
+| [onvifstatus](./json/partyvoice23922.onvifstatus.json) | 1 | proposed |  |  |
+| [openduration](./json/partyvoice23922.openduration.json) | 1 | proposed |  |  |
+| [powerfactor2](./json/partyvoice23922.powerfactor2.json) | 1 | proposed |  |  |
+| [precipprob](./json/partyvoice23922.precipprob.json) | 1 | proposed |  |  |
+| [preciprate](./json/partyvoice23922.preciprate.json) | 1 | proposed |  |  |
+| [reactivepower](./json/partyvoice23922.reactivepower.json) | 1 | proposed |  |  |
+| [refresh](./json/partyvoice23922.refresh.json) | 1 | proposed |  |  |
+| [resetalt](./json/partyvoice23922.resetalt.json) | 1 | proposed |  |  |
+| [resetselect](./json/partyvoice23922.resetselect.json) | 1 | proposed |  |  |
+| [rokucurrentapp](./json/partyvoice23922.rokucurrentapp.json) | 1 | proposed |  |  |
+| [rokukeys2](./json/partyvoice23922.rokukeys2.json) | 1 | proposed |  |  |
+| [rokumediastatus](./json/partyvoice23922.rokumediastatus.json) | 1 | proposed |  |  |
+| [rokupower](./json/partyvoice23922.rokupower.json) | 1 | proposed |  |  |
+| [rokutvkeys2](./json/partyvoice23922.rokutvkeys2.json) | 1 | proposed |  |  |
+| [setilluminance](./json/partyvoice23922.setilluminance.json) | 1 | proposed |  |  |
+| [shadepause](./json/partyvoice23922.shadepause.json) | 1 | proposed |  |  |
+| [shellydevs4](./json/partyvoice23922.shellydevs4.json) | 1 | proposed |  |  |
+| [statefield2](./json/partyvoice23922.statefield2.json) | 1 | proposed |  |  |
+| [status](./json/partyvoice23922.status.json) | 1 | proposed |  |  |
+| [subtract2](./json/partyvoice23922.subtract2.json) | 1 | proposed |  |  |
+| [summary](./json/partyvoice23922.summary.json) | 1 | proposed |  |  |
+| [tempmax](./json/partyvoice23922.tempmax.json) | 1 | proposed |  |  |
+| [tempmin](./json/partyvoice23922.tempmin.json) | 1 | proposed |  |  |
+| [textField](./json/partyvoice23922.textfield.json) | 1 | proposed |  |  |
+| [topiclist](./json/partyvoice23922.topiclist.json) | 1 | proposed |  |  |
+| [tvchannel](./json/partyvoice23922.tvchannel.json) | 1 | proposed |  |  |
+| [vhumidityset](./json/partyvoice23922.vhumidityset.json) | 1 | proposed |  |  |
+| [volumedown](./json/partyvoice23922.volumedown.json) | 1 | proposed |  |  |
+| [volumeup](./json/partyvoice23922.volumeup.json) | 1 | proposed |  |  |
+| [vtempset](./json/partyvoice23922.vtempset.json) | 1 | proposed |  |  |
+| [wattage4](./json/partyvoice23922.wattage4.json) | 1 | proposed |  |  |
+| [WebRequest](./json/partyvoice23922.webrequest.json) | 1 | proposed |  |  |
+| [webrequestselect](./json/partyvoice23922.webrequestselect.json) | 1 | proposed |  |  |
+| [winddirdeg](./json/partyvoice23922.winddirdeg.json) | 1 | proposed |  |  |
+| [winddirection2](./json/partyvoice23922.winddirection2.json) | 1 | proposed |  |  |
+| [windgust](./json/partyvoice23922.windgust.json) | 1 | proposed |  |  |
+| [windspeed5](./json/partyvoice23922.windspeed5.json) | 1 | proposed |  |  |
+| [wledeffectmode2](./json/partyvoice23922.wledeffectmode2.json) | 1 | proposed |  |  |
+| [Amperage Measurement](./json/platemusic11009.amperageMeasurement.json) | 1 | proposed |  |  |
+| [Association Group Four](./json/platemusic11009.associationGroupFour.json) | 1 | proposed |  |  |
+| [Association Group Three](./json/platemusic11009.associationGroupThree.json) | 1 | proposed |  |  |
+| [Association Group Two](./json/platemusic11009.associationGroupTwo.json) | 1 | proposed |  |  |
+| [Basic Set Association Group](./json/platemusic11009.basicSetAssociationGroup.json) | 1 | proposed |  |  |
+| [Device Network ID](./json/platemusic11009.deviceNetworkId.json) | 1 | proposed |  |  |
+| [Firmware](./json/platemusic11009.firmware.json) | 1 | proposed |  |  |
+| [HS LED Mode](./json/platemusic11009.hsLedMode.json) | 1 | proposed |  |  |
+| [HS Normal Led Color](./json/platemusic11009.hsNormalLedColor.json) | 1 | proposed |  |  |
+| [HS Status Led Blinking Color](./json/platemusic11009.hsStatusLedBlinkingColor.json) | 1 | proposed |  |  |
+| [HS Status Led Blinking Freq](./json/platemusic11009.hsStatusLedBlinkingFreq.json) | 1 | proposed |  |  |
+| [HS Status Led Five Color](./json/platemusic11009.hsStatusLedFiveColor.json) | 1 | proposed |  |  |
+| [HS Status Led Four Color](./json/platemusic11009.hsStatusLedFourColor.json) | 1 | proposed |  |  |
+| [HS Status Led One Color](./json/platemusic11009.hsStatusLedOneColor.json) | 1 | proposed |  |  |
+| [HS Status Led Seven Color](./json/platemusic11009.hsStatusLedSevenColor.json) | 1 | proposed |  |  |
+| [HS Status Led Six Color](./json/platemusic11009.hsStatusLedSixColor.json) | 1 | proposed |  |  |
+| [HS Status Led Three Color](./json/platemusic11009.hsStatusLedThreeColor.json) | 1 | proposed |  |  |
+| [HS Status Led Two Color](./json/platemusic11009.hsStatusLedTwoColor.json) | 1 | proposed |  |  |
+| [Humidity Alarm](./json/platemusic11009.humidityAlarm.json) | 1 | proposed |  |  |
+| [Sync Status](./json/platemusic11009.syncStatus.json) | 1 | proposed |  |  |
+| [Temperature Humidity Sensor](./json/platemusic11009.temperatureHumiditySensor.json) | 1 | proposed |  |  |
+| [Zooz LED Brightness](./json/platemusic11009.zoozLedBrightness.json) | 1 | proposed |  |  |
+| [Zooz LED Color](./json/platemusic11009.zoozLedColor.json) | 1 | proposed |  |  |
+| [Zooz LED Color 2](./json/platemusic11009.zoozLedColor2.json) | 1 | proposed |  |  |
+| [Zooz LED Mode](./json/platemusic11009.zoozLedMode.json) | 1 | proposed |  |  |
+| [Auto Lock](./json/platinummassive43262.autoLock.json) | 1 | proposed |  |  |
+| [Home Button](./json/platinummassive43262.homeButton.json) | 1 | proposed |  |  |
+| [Jasco Default Level](./json/platinummassive43262.jascoDefaultLevel.json) | 1 | proposed |  |  |
+| [Jasco Light Sensing](./json/platinummassive43262.jascoLightSensing.json) | 1 | proposed |  |  |
+| [Jasco Motion Sensitivity](./json/platinummassive43262.jascoMotionSensitivity.json) | 1 | proposed |  |  |
+| [Jasco Operation Mode](./json/platinummassive43262.jascoOperationMode.json) | 1 | proposed |  |  |
+| [Jasco Timeout Duration](./json/platinummassive43262.jascoTimeoutDuration.json) | 1 | proposed |  |  |
+| [Keypad Beep](./json/platinummassive43262.keypadBeep.json) | 1 | proposed |  |  |
+| [Lock And Leave](./json/platinummassive43262.lockAndLeave.json) | 1 | proposed |  |  |
+| [Onkyo Input Source](./json/platinummassive43262.onkyoInputSource.json) | 1 | proposed |  |  |
+| [Onkyo Raw Command](./json/platinummassive43262.onkyoRawCommand.json) | 1 | proposed |  |  |
+| [Picture Mute](./json/platinummassive43262.pictureMute.json) | 1 | proposed |  |  |
+| [Schlage Interior Button](./json/platinummassive43262.schlageInteriorButton.json) | 1 | proposed |  |  |
+| [Schlage Lock Alarm](./json/platinummassive43262.schlageLockAlarm.json) | 1 | proposed |  |  |
+| [Status Message](./json/platinummassive43262.statusMessage.json) | 1 | proposed |  |  |
+| [Tv Channel](./json/platinummassive43262.tvChannel.json) | 1 | proposed |  |  |
+| [Unlock Code Name](./json/platinummassive43262.unlockCodeName.json) | 1 | proposed |  |  |
+| [Vacation Mode](./json/platinummassive43262.vacationMode.json) | 1 | proposed |  |  |
+| [Lock Audio](./json/rboyapps.lockAudio.json) | 1 | proposed |  |  |
+| [Lock Autolock](./json/rboyapps.lockAutolock.json) | 1 | proposed |  |  |
+| [Lock Extended](./json/rboyapps.lockExtended.json) | 1 | proposed |  |  |
+| [Lock Keypad](./json/rboyapps.lockKeypad.json) | 1 | proposed |  |  |
+| [Lock One Touch Lock](./json/rboyapps.lockOneTouchLock.json) | 1 | proposed |  |  |
+| [Lock Tamper](./json/rboyapps.lockTamper.json) | 1 | proposed |  |  |
+| [Lock Tamper Sensitivity](./json/rboyapps.lockTamperSensitivity.json) | 1 | proposed |  |  |
+| [Adaptive energy usage state](./json/rivertalent14263.adaptiveEnergyUsageState.json) | 1 | proposed |  |  |
+| [Batch Gas Consumption Report](./json/rivertalent14263.batchGasConsumptionReport.json) | 1 | proposed |  |  |
+| [Batch Power Consumption Report](./json/rivertalent14263.batchPowerConsumptionReport.json) | 1 | proposed |  |  |
+| [Energy Meter Properties](./json/rivertalent14263.energyMeterProperties.json) | 1 | proposed |  |  |
+| [Gas Consumption Report](./json/rivertalent14263.gasConsumptionReport.json) | 1 | proposed |  |  |
+| [Panic Button](./json/safe.panicButton.json) | 1 | proposed |  |  |
+| [Users](./json/safe.users.json) | 1 | proposed |  |  |
+| [Absence Detection](./json/samsungce.absenceDetection.json) | 1 | proposed |  |  |
+| [Accessibility](./json/samsungce.accessibility.json) | 1 | proposed |  |  |
+| [Activation State](./json/samsungce.activationState.json) | 1 | proposed |  |  |
+| [AI Motion Wind](./json/samsungce.aiMotionWind.json) | 1 | proposed |  |  |
+| [AI Precise Cooling](./json/samsungce.aiPreciseCooling.json) | 1 | proposed |  |  |
+| [Air Conditioner Air Flow Direction](./json/samsungce.airConditionerAirFlowDirection.json) | 1 | proposed |  |  |
+| [Air Conditioner Audio Feedback](./json/samsungce.airConditionerAudioFeedback.json) | 1 | proposed |  |  |
+| [Air Conditioner Beep](./json/samsungce.airConditionerBeep.json) | 1 | proposed |  |  |
+| [Air Conditioner Display](./json/samsungce.airConditionerDisplay.json) | 1 | proposed |  |  |
+| [Air Conditioner Lighting](./json/samsungce.airConditionerLighting.json) | 1 | proposed |  |  |
+| [Air Purifier Lighting](./json/samsungce.airPurifierLighting.json) | 1 | proposed |  |  |
+| [Air Quality Health Concern](./json/samsungce.airQualityHealthConcern.json) | 1 | proposed |  |  |
+| [Always On Sensing](./json/samsungce.alwaysOnSensing.json) | 1 | proposed |  |  |
+| [Audio Mode](./json/samsungce.audioMode.json) | 1 | proposed |  |  |
+| [Audio Mute](./json/samsungce.audioMute.json) | 1 | proposed |  |  |
+| [Audio Output](./json/samsungce.audioOutput.json) | 1 | proposed |  |  |
+| [Audio Volume Level](./json/samsungce.audioVolumeLevel.json) | 1 | proposed |  |  |
+| [Auto Door Control](./json/samsungce.autoDoorControl.json) | 1 | proposed |  |  |
+| [Auto Door Release](./json/samsungce.autoDoorRelease.json) | 1 | proposed |  |  |
+| [Auto Fill Pitcher](./json/samsungce.autoFillPitcher.json) | 1 | proposed |  |  |
+| [Auto Open Door](./json/samsungce.autoOpenDoor.json) | 1 | proposed |  |  |
+| [Auto Ventilation](./json/samsungce.autoVentilation.json) | 1 | proposed |  |  |
+| [Bixby Advanced Settings](./json/samsungce.bixbyAdvancedSettings.json) | 1 | proposed |  |  |
+| [Bixby Debug](./json/samsungce.bixbyDebug.json) | 1 | proposed |  |  |
+| [Bixby Playlist](./json/samsungce.bixbyPlaylist.json) | 1 | proposed |  |  |
+| [Bixby Privacy Permission Management](./json/samsungce.bixbyPrivacyPermissionManagement.json) | 1 | proposed |  |  |
+| [Bixby Settings](./json/samsungce.bixbySettings.json) | 1 | proposed |  |  |
+| [Blade Filter](./json/samsungce.bladeFilter.json) | 1 | proposed |  |  |
+| [Burner Info](./json/samsungce.burnerInfo.json) | 1 | proposed |  |  |
+| [Button Display Condition](./json/samsungce.buttonDisplayCondition.json) | 1 | proposed |  |  |
+| [Camera Streaming](./json/samsungce.cameraStreaming.json) | 1 | proposed |  |  |
+| [Clean Station Stick Status](./json/samsungce.cleanStationStickStatus.json) | 1 | proposed |  |  |
+| [Clean Station UV Cleaning](./json/samsungce.cleanStationUvCleaning.json) | 1 | proposed |  |  |
+| [Clothing Extra Care](./json/samsungce.clothingExtraCare.json) | 1 | proposed |  |  |
+| [Coffee Brewing Recipe](./json/samsungce.coffeeBrewingRecipe.json) | 1 | proposed |  |  |
+| [Color Preset](./json/samsungce.colorPreset.json) | 1 | proposed |  |  |
+| [Color Temperature](./json/samsungce.colorTemperature.json) | 1 | proposed |  |  |
+| [Consumed Energy](./json/samsungce.consumedEnergy.json) | 1 | proposed |  |  |
+| [Cook Recipe](./json/samsungce.cookRecipe.json) | 1 | proposed |  |  |
+| [Cooktop Burner Mode](./json/samsungce.cooktopBurnerMode.json) | 1 | proposed |  |  |
+| [Cooktop Cook Recipe](./json/samsungce.cooktopCookRecipe.json) | 1 | proposed |  |  |
+| [Cooktop Pan Detection](./json/samsungce.cooktopPanDetection.json) | 1 | proposed |  |  |
+| [Curd Maker Mode](./json/samsungce.curdMakerMode.json) | 1 | proposed |  |  |
+| [DDMS Mode](./json/samsungce.ddmsMode.json) | 1 | proposed |  |  |
+| [Defrost Delay](./json/samsungce.defrostDelay.json) | 1 | proposed |  |  |
+| [Dehumidifier Beep](./json/samsungce.dehumidifierBeep.json) | 1 | proposed |  |  |
+| [Dehumidifier Display](./json/samsungce.dehumidifierDisplay.json) | 1 | proposed |  |  |
+| [Dehumidifier Mode](./json/samsungce.dehumidifierMode.json) | 1 | proposed |  |  |
+| [Device Applications and Settings](./json/samsungce.deviceApplicationsAndSettings.json) | 1 | proposed |  |  |
+| [Device Configuration](./json/samsungce.deviceConfiguration.json) | 1 | proposed |  |  |
+| [Device Guard](./json/samsungce.deviceGuard.json) | 1 | proposed |  |  |
+| [Dishwasher Job State](./json/samsungce.dishwasherJobState.json) | 1 | proposed |  |  |
+| [Dishwasher Operation](./json/samsungce.dishwasherOperation.json) | 1 | proposed |  |  |
+| [Dishwasher Washing Course](./json/samsungce.dishwasherWashingCourse.json) | 1 | proposed |  |  |
+| [Dishwasher Washing Course Details](./json/samsungce.dishwasherWashingCourseDetails.json) | 1 | proposed |  |  |
+| [Dishwasher Washing Options](./json/samsungce.dishwasherWashingOptions.json) | 1 | proposed |  |  |
+| [Do Not Disturb](./json/samsungce.doNotDisturb.json) | 1 | proposed |  |  |
+| [Door Alarm](./json/samsungce.doorAlarm.json) | 1 | proposed |  |  |
+| [Drain Filter](./json/samsungce.drainFilter.json) | 1 | proposed |  |  |
+| [Driver State](./json/samsungce.driverState.json) | 1 | proposed |  |  |
+| [Drum Self Cleaning](./json/samsungce.drumSelfCleaning.json) | 1 | proposed |  |  |
+| [Dryer Delay End](./json/samsungce.dryerDelayEnd.json) | 1 | proposed |  |  |
+| [Dryer Label Scan Cycle Preset](./json/samsungce.dryerLabelScanCyclePreset.json) | 1 | proposed |  |  |
+| [EHS Booster Heater](./json/samsungce.ehsBoosterHeater.json) | 1 | proposed |  |  |
+| [EHS Defrost Mode](./json/samsungce.ehsDefrostMode.json) | 1 | proposed |  |  |
+| [EHS Diverter Valve](./json/samsungce.ehsDiverterValve.json) | 1 | proposed |  |  |
+| [Energy Management](./json/samsungce.energyManagement.json) | 1 | proposed |  |  |
+| [Energy Planner](./json/samsungce.energyPlanner.json) | 1 | proposed |  |  |
+| [File Transfer](./json/samsungce.fileTransfer.json) | 1 | proposed |  |  |
+| [Flexible Auto Dispense Detergent](./json/samsungce.flexibleAutoDispenseDetergent.json) | 1 | proposed |  |  |
+| [Food Defrost](./json/samsungce.foodDefrost.json) | 1 | proposed |  |  |
+| [Freezer Convert Mode](./json/samsungce.freezerConvertMode.json) | 1 | proposed |  |  |
+| [Fridge Food List](./json/samsungce.fridgeFoodList.json) | 1 | proposed |  |  |
+| [Fridge Icemaker Info](./json/samsungce.fridgeIcemakerInfo.json) | 1 | proposed |  |  |
+| [Fridge Icemaker Operating State](./json/samsungce.fridgeIcemakerOperatingState.json) | 1 | proposed |  |  |
+| [Fridge Interior Lighting](./json/samsungce.fridgeInteriorLighting.json) | 1 | proposed |  |  |
+| [Fridge Vacation Mode](./json/samsungce.fridgeVacationMode.json) | 1 | proposed |  |  |
+| [Fridge Welcome Lighting](./json/samsungce.fridgeWelcomeLighting.json) | 1 | proposed |  |  |
+| [Fridge Zone Info](./json/samsungce.fridgeZoneInfo.json) | 1 | proposed |  |  |
+| [Hood Filter](./json/samsungce.hoodFilter.json) | 1 | proposed |  |  |
+| [Hood Lamp Automation](./json/samsungce.hoodLampAutomation.json) | 1 | proposed |  |  |
+| [Hybrid Precise Cooling](./json/samsungce.hybridPreciseCooling.json) | 1 | proposed |  |  |
+| [Icemaker Night Mode](./json/samsungce.icemakerNightMode.json) | 1 | proposed |  |  |
+| [Kimchi Label Scan Mode](./json/samsungce.kimchiLabelScanMode.json) | 1 | proposed |  |  |
+| [Kimchi Refrigerator Operating State](./json/samsungce.kimchiRefrigeratorOperatingState.json) | 1 | proposed |  |  |
+| [Maintenance Mode](./json/samsungce.maintenanceMode.json) | 1 | proposed |  |  |
+| [Meat Aging](./json/samsungce.meatAging.json) | 1 | proposed |  |  |
+| [Microfiber Filter Operating State](./json/samsungce.microfiberFilterOperatingState.json) | 1 | proposed |  |  |
+| [Microfiber filter settings](./json/samsungce.microfiberFilterSettings.json) | 1 | proposed |  |  |
+| [Microfiber filter status](./json/samsungce.microfiberFilterStatus.json) | 1 | proposed |  |  |
+| [Microphone Settings](./json/samsungce.microphoneSettings.json) | 1 | proposed |  |  |
+| [Microwave Power](./json/samsungce.microwavePower.json) | 1 | proposed |  |  |
+| [Notification](./json/samsungce.notification.json) | 1 | proposed |  |  |
+| [Open Automated Demand Response 2](./json/samsungce.openAutomatedDemandResponse2.json) | 1 | proposed |  |  |
+| [Operation Origin](./json/samsungce.operationOrigin.json) | 1 | proposed |  |  |
+| [Power Consumption Record](./json/samsungce.powerConsumptionRecord.json) | 1 | proposed |  |  |
+| [Power Saving While Away](./json/samsungce.powerSavingWhileAway.json) | 1 | proposed |  |  |
+| [Quick Control](./json/samsungce.quickControl.json) | 1 | proposed |  |  |
+| [Rechargeable Battery](./json/samsungce.rechargeableBattery.json) | 1 | proposed |  |  |
+| [Refresh](./json/samsungce.refresh.json) | 1 | proposed |  |  |
+| [Relative Humidity Level](./json/samsungce.relativeHumidityLevel.json) | 1 | proposed |  |  |
+| [Robot Cleaner Cleaning Type](./json/samsungce.robotCleanerCleaningType.json) | 1 | proposed |  |  |
+| [Robot Cleaner Driving Mode](./json/samsungce.robotCleanerDrivingMode.json) | 1 | proposed |  |  |
+| [Robot Cleaner Feature Visibility](./json/samsungce.robotCleanerFeatureVisibility.json) | 1 | proposed |  |  |
+| [Robot Cleaner Guided Patrol](./json/samsungce.robotCleanerGuidedPatrol.json) | 1 | proposed |  |  |
+| [Robot Cleaner Map Metadata](./json/samsungce.robotCleanerMapMetadata.json) | 1 | proposed |  |  |
+| [Robot Cleaner Patrol](./json/samsungce.robotCleanerPatrol.json) | 1 | proposed |  |  |
+| [Robot Cleaner Safety Patrol](./json/samsungce.robotCleanerSafetyPatrol.json) | 1 | proposed |  |  |
+| [Robot Cleaner System Sound Mode](./json/samsungce.robotCleanerSystemSoundMode.json) | 1 | proposed |  |  |
+| [Robot Cleaner Water Spray Level](./json/samsungce.robotCleanerWaterSprayLevel.json) | 1 | proposed |  |  |
+| [Runestone Home Context](./json/samsungce.runestoneHomeContext.json) | 1 | proposed |  |  |
+| [Sabbath Mode](./json/samsungce.sabbathMode.json) | 1 | proposed |  |  |
+| [Scale Settings](./json/samsungce.scaleSettings.json) | 1 | proposed |  |  |
+| [Send Contents](./json/samsungce.sendContents.json) | 1 | proposed |  |  |
+| [Sensing On Suspend Mode](./json/samsungce.sensingOnSuspendMode.json) | 1 | proposed |  |  |
+| [Silent Action](./json/samsungce.silentAction.json) | 1 | proposed |  |  |
+| [Sleep Data Interoperation](./json/samsungce.sleepDataInteroperation.json) | 1 | proposed |  |  |
+| [Sound Theme](./json/samsungce.soundTheme.json) | 1 | proposed |  |  |
+| [Stateful Lamp](./json/samsungce.statefulLamp.json) | 1 | proposed |  |  |
+| [Steam Closet Auto Cycle Link](./json/samsungce.steamClosetAutoCycleLink.json) | 1 | proposed |  |  |
+| [Steam Closet Cycle](./json/samsungce.steamClosetCycle.json) | 1 | proposed |  |  |
+| [Steam Closet Cycle Preset](./json/samsungce.steamClosetCyclePreset.json) | 1 | proposed |  |  |
+| [Steam Closet Delay End](./json/samsungce.steamClosetDelayEnd.json) | 1 | proposed |  |  |
+| [Steam Closet Keep Fresh Mode](./json/samsungce.steamClosetKeepFreshMode.json) | 1 | proposed |  |  |
+| [Steam Closet Sanitize Mode](./json/samsungce.steamClosetSanitizeMode.json) | 1 | proposed |  |  |
+| [Stick Cleaner Dust Bag](./json/samsungce.stickCleanerDustBag.json) | 1 | proposed |  |  |
+| [Stick Cleaner Dustbin Status](./json/samsungce.stickCleanerDustbinStatus.json) | 1 | proposed |  |  |
+| [Stick Cleaner Status](./json/samsungce.stickCleanerStatus.json) | 1 | proposed |  |  |
+| [Stick Cleaner Stick Status](./json/samsungce.stickCleanerStickStatus.json) | 1 | proposed |  |  |
+| [Switch](./json/samsungce.switch.json) | 1 | proposed |  |  |
+| [System Air Conditioner Reservation](./json/samsungce.systemAirConditionerReservation.json) | 1 | proposed |  |  |
+| [Temperature Setting](./json/samsungce.temperatureSetting.json) | 1 | proposed |  |  |
+| [Time Zone](./json/samsungce.timeZone.json) | 1 | proposed |  |  |
+| [Unavailable Capabilities](./json/samsungce.unavailableCapabilities.json) | 1 | proposed |  |  |
+| [UV Deodorizing](./json/samsungce.uvDeodorizing.json) | 1 | proposed |  |  |
+| [Voice Style](./json/samsungce.voiceStyle.json) | 1 | proposed |  |  |
+| [Washer Label Scan Cycle Preset](./json/samsungce.washerLabelScanCyclePreset.json) | 1 | proposed |  |  |
+| [Water Dispenser](./json/samsungce.waterDispenser.json) | 1 | proposed |  |  |
+| [Water Purifier Cold Water Lock](./json/samsungce.waterPurifierColdWaterLock.json) | 1 | proposed |  |  |
+| [Water Purifier Hot Water Lock](./json/samsungce.waterPurifierHotWaterLock.json) | 1 | proposed |  |  |
+| [Water Purifier Medication Mode](./json/samsungce.waterPurifierMedicationMode.json) | 1 | proposed |  |  |
+| [Water Purifier Operating State](./json/samsungce.waterPurifierOperatingState.json) | 1 | proposed |  |  |
+| [Water Sterilization Operating State](./json/samsungce.waterSterilizationOperatingState.json) | 1 | proposed |  |  |
+| [Water Sterilization Schedule](./json/samsungce.waterSterilizationSchedule.json) | 1 | proposed |  |  |
+| [Weight Measurement](./json/samsungce.weightMeasurement.json) | 1 | proposed |  |  |
+| [Weight Measurement Calibration](./json/samsungce.weightMeasurementCalibration.json) | 1 | proposed |  |  |
+| [Welcome Cooling](./json/samsungce.welcomeCooling.json) | 1 | proposed |  |  |
+| [Welcome Humidity](./json/samsungce.welcomeHumidity.json) | 1 | proposed |  |  |
+| [Wifi Connection Info](./json/samsungce.wifiConnectionInfo.json) | 1 | proposed |  |  |
+| [Wifi Kit Sub Devices](./json/samsungce.wifiKitSubDevices.json) | 1 | proposed |  |  |
+| [Announcement](./json/samsungim.announcement.json) | 1 | proposed |  |  |
+| [Bixby Content](./json/samsungim.bixbyContent.json) | 1 | proposed |  |  |
+| [Charger Firmware](./json/samsungim.chargerFirmware.json) | 1 | proposed |  |  |
+| [Charging Status](./json/samsungim.chargingStatus.json) | 1 | proposed |  |  |
+| [DeviceStatus](./json/samsungim.devicestatus.json) | 1 | proposed |  |  |
+| [Find Node](./json/samsungim.findNode.json) | 1 | proposed |  |  |
+| [Find Node Geolocation](./json/samsungim.findNodeGeolocation.json) | 1 | proposed |  |  |
+| [Firmware Auto Update](./json/samsungim.firmwareAutoUpdate.json) | 1 | proposed |  |  |
+| [Firmware Server](./json/samsungim.firmwareServer.json) | 1 | proposed |  |  |
+| [Hub Onboarding](./json/samsungim.hubOnboarding.json) | 1 | proposed |  |  |
+| [Hue Sync Mode](./json/samsungim.hueSyncMode.json) | 1 | proposed |  |  |
+| [Led Notification](./json/samsungim.ledNotification.json) | 1 | proposed |  |  |
+| [Nearby Detection](./json/samsungim.nearbyDetection.json) | 1 | proposed |  |  |
+| [Network Audio Group Info](./json/samsungim.networkAudioGroupInfo.json) | 1 | proposed |  |  |
+| [Network Audio Mode](./json/samsungim.networkAudioMode.json) | 1 | proposed |  |  |
+| [Network Audio Track Data](./json/samsungim.networkAudioTrackData.json) | 1 | proposed |  |  |
+| [Request Invitation](./json/samsungim.requestInvitation.json) | 1 | proposed |  |  |
+| [Ring Mobile](./json/samsungim.ringMobile.json) | 1 | proposed |  |  |
+| [SamsungAccount](./json/samsungim.samsungaccount.json) | 1 | proposed |  |  |
+| [Self Test](./json/samsungim.selfTest.json) | 1 | proposed |  |  |
+| [sthubeui](./json/samsungim.sthubeui.json) | 1 | proposed |  |  |
+| [wifi](./json/samsungim.wifi.json) | 1 | proposed |  |  |
+| [AI Action](./json/samsungvd.aiAction.json) | 1 | proposed |  |  |
+| [Art](./json/samsungvd.art.json) | 1 | proposed |  |  |
+| [Audio Group Info](./json/samsungvd.audioGroupInfo.json) | 1 | proposed |  |  |
+| [Audio Sound Mode](./json/samsungvd.audioSoundMode.json) | 1 | proposed |  |  |
+| [Home App](./json/samsungvd.homeApp.json) | 1 | proposed |  |  |
+| [Launch Service](./json/samsungvd.launchService.json) | 1 | proposed |  |  |
+| [Multiview](./json/samsungvd.multiview.json) | 1 | proposed |  |  |
+| [Refresh](./json/samsungvd.refresh.json) | 1 | proposed |  |  |
+| [Remote Control](./json/samsungvd.remoteControl.json) | 1 | proposed |  |  |
+| [Sound Detection](./json/samsungvd.soundDetection.json) | 1 | proposed |  |  |
+| [Tv Channel](./json/samsungvd.tvChannel.json) | 1 | proposed |  |  |
+| [Applied Hub Group Member State](./json/sec.appliedHubGroupMemberState.json) | 1 | proposed |  |  |
+| [Calm Connection Care](./json/sec.calmConnectionCare.json) | 1 | proposed |  |  |
+| [Device Connection State](./json/sec.deviceConnectionState.json) | 1 | proposed |  |  |
+| [Network Configuration](./json/sec.networkConfiguration.json) | 1 | proposed |  |  |
+| [SmartThings Hub](./json/sec.smartthingsHub.json) | 1 | proposed |  |  |
+| [CoffeemakerProgramsv2](./json/signalahead13665.coffeemakerprogramsv2.json) | 1 | proposed |  |  |
+| [DryerProgramsv2](./json/signalahead13665.dryerprogramsv2.json) | 1 | proposed |  |  |
+| [WasherProgramsv2](./json/signalahead13665.washerprogramsv2.json) | 1 | proposed |  |  |
+| [Cube Action](./json/stse.cubeAction.json) | 1 | proposed |  |  |
+| [Cube Face](./json/stse.cubeFace.json) | 1 | proposed |  |  |
+| [device mode](./json/stse.deviceMode.json) | 1 | proposed |  |  |
+| [invisible capabilities](./json/stse.invisibleCapabilities.json) | 1 | proposed |  |  |
+| [Demand Response Mode](./json/stsolutions.demandResponseMode.json) | 1 | proposed |  |  |
+| [Demand Response Status](./json/stsolutions.demandResponseStatus.json) | 1 | proposed |  |  |
+| [Message](./json/stsolutions.message.json) | 1 | proposed |  |  |
+| [Software Generation](./json/stus.softwareGeneration.json) | 1 | proposed |  |  |
+| [Debug](./json/valleyboard16460.debug.json) | 1 | proposed |  |  |
+| [httprequestpath](./json/valleyboard16460.httprequestpath.json) | 1 | proposed |  |  |
+| [Info](./json/valleyboard16460.info.json) | 1 | proposed |  |  |
+| [actualFanSpeed](./json/watchdigit58804.actualfanspeed.json) | 1 | proposed |  |  |
+| [autoMode](./json/watchdigit58804.automode.json) | 1 | proposed |  |  |
+| [errorString](./json/watchdigit58804.errorstring.json) | 1 | proposed |  |  |
+| [filterChangeNeeded](./json/watchdigit58804.filterchangeneeded.json) | 1 | proposed |  |  |
+| [outdoorUnitDefrosting](./json/watchdigit58804.outdoorunitdefrosting.json) | 1 | proposed |  |  |
+| [standbyMode](./json/watchdigit58804.standbymode.json) | 1 | proposed |  |  |
+| [systemPreheating](./json/watchdigit58804.systempreheating.json) | 1 | proposed |  |  |
+| [thermostatFanSetting](./json/watchdigit58804.thermostatfansetting.json) | 1 | proposed |  |  |
+| [Average Power](./json/watchforge35799.averagePower.json) | 1 | proposed |  |  |
+| [Daily Cost](./json/watchforge35799.dailyCost.json) | 1 | proposed |  |  |
+| [Daily Energy](./json/watchforge35799.dailyEnergy.json) | 1 | proposed |  |  |
+| [Eyedro License](./json/watchforge35799.eyedroLicense.json) | 1 | proposed |  |  |
+| [Manual](./json/watchforge35799.manual.json) | 1 | proposed |  |  |
+| [Monthly Cost](./json/watchforge35799.monthlyCost.json) | 1 | proposed |  |  |
+| [Monthly Energy](./json/watchforge35799.monthlyEnergy.json) | 1 | proposed |  |  |
+| [Refresh Rate](./json/watchforge35799.refreshRate.json) | 1 | proposed |  |  |
+| [lccthermostat](./json/watchpanel55613.lccthermostat.json) | 1 | proposed |  |  |
+| [tccthermostat](./json/watchpanel55613.tccthermostat.json) | 1 | proposed |  |  |
 

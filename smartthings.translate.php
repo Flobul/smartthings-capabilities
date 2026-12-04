@@ -105,7 +105,12 @@ class smartthings_translate
                 "hazardous"         => __("Dangereux", __FILE__),
                 "good"              => __("Bon", __FILE__),
                 "unknown"           => __("Inconnu", __FILE__),
-                "moderate"          => __("Modérés", __FILE__)
+                "moderate"          => __("Modérés", __FILE__),
+                "normal" => __("Normal", __FILE__),
+                "poor" => __("poor", __FILE__),
+                "veryPoor" => __("veryPoor", __FILE__),
+                "nice" => __("nice", __FILE__),
+                "unhealthyForSensitiveGroups" => __("unhealthyForSensitiveGroups", __FILE__)
             ],
             "airConditionerOdorControllerState" => [
                 "off" => __("Désactivé", __FILE__),
@@ -126,7 +131,11 @@ class smartthings_translate
                 "attemptsExceeded"      => __("Nombre de tentatives dépassées", __FILE__),
                 "physicalImpact"        => __("Impact physique", __FILE__),
                 "failedOpeningAttempt"  => __("Impossible de déverrouiller.", __FILE__),
-                "forcedUser" => __("Déverrouillage sous contrainte détecté", __FILE__)
+                "forcedUser" => __("Déverrouillage sous contrainte détecté", __FILE__),
+                "alert" => __("alert", __FILE__),
+                "tamper" => __("tamper", __FILE__),
+                "forced" => __("forced", __FILE__),
+                "unknown" => __("unknown", __FILE__)
             ],
             "alarmSensorState" => [
                 "off"        => __("Éteint", __FILE__),
@@ -178,7 +187,9 @@ class smartthings_translate
                 "high"      => __("Haute", __FILE__),
                 "low"       => __("Faible", __FILE__),
                 "mid"       => __("Moyenne", __FILE__),
-                "off"       => __("Désactivée", __FILE__)
+                "off"       => __("Désactivée", __FILE__),
+                "medium" => __("Moyen", __FILE__),
+                "smart" => __("smart", __FILE__)
             ],
             "brightnessIntensity"=> [
                 "1"  => __("Nuit", __FILE__),
@@ -616,7 +627,17 @@ class smartthings_translate
                 "prewash"        => __("Prélavage", __FILE__),
                 "airwash"        => __("Lavage à l'air", __FILE__),
                 "rinse"          => __("Rinçage", __FILE__),
-                "unknown"        => __("Inconnu", __FILE__)
+                "unknown"        => __("Inconnu", __FILE__),
+                "none" => __("Aucun", __FILE__),
+                "delayWashing" => __("delayWashing", __FILE__),
+                "preWashing" => __("preWashing", __FILE__),
+                "washing" => __("washing", __FILE__),
+                "rinsing" => __("rinsing", __FILE__),
+                "dryingAutoReleaseDelay" => __("dryingAutoReleaseDelay", __FILE__),
+                "draining" => __("draining", __FILE__),
+                "finished" => __("finished", __FILE__),
+                "sanitizing" => __("sanitizing", __FILE__),
+                "autoReleaseDrying" => __("autoReleaseDrying", __FILE__)
             ],
             "dishwasherMode" => [
                 "auto"        => __("Automatique", __FILE__),
@@ -1314,7 +1335,46 @@ class smartthings_translate
                 "standard"      => __("Standard", __FILE__),
                 "power"         => __("Puissance", __FILE__),
                 "storage"       => __("Stockage", __FILE__),
-                "clean"         => __("Nettoyer", __FILE__)
+                "clean"         => __("Nettoyer", __FILE__),
+                "quickDry" => __("quickDry", __FILE__),
+                "timeDry" => __("timeDry", __FILE__),
+                "antiWrinkle" => __("antiWrinkle", __FILE__),
+                "ready" => __("ready", __FILE__),
+                "error" => __("error", __FILE__),
+                "found" => __("found", __FILE__),
+                "none" => __("Aucun", __FILE__),
+                "room" => __("room", __FILE__),
+                "zone" => __("zone", __FILE__),
+                "motion" => __("motion", __FILE__),
+                "contact" => __("contact", __FILE__),
+                "button" => __("button", __FILE__),
+                "camera_motion" => __("camera_motion", __FILE__),
+                "light" => __("light", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "surround" => __("surround", __FILE__),
+                "longReach" => __("longReach", __FILE__),
+                "down" => __("down", __FILE__),
+                "windFree" => __("windFree", __FILE__),
+                "aiDirect" => __("aiDirect", __FILE__),
+                "aiIndirect" => __("aiIndirect", __FILE__),
+                "calibration" => __("calibration", __FILE__),
+                "freezeProtection" => __("freezeProtection", __FILE__),
+                "installationCheck" => __("installationCheck", __FILE__),
+                "pumpClean" => __("pumpClean", __FILE__),
+                "defrostInside" => __("defrostInside", __FILE__),
+                "selfDiagnosis" => __("selfDiagnosis", __FILE__),
+                "min" => __("min", __FILE__),
+                "mid" => __("mid", __FILE__),
+                "max" => __("max", __FILE__),
+                "jet" => __("jet", __FILE__),
+                "aIOptimal" => __("aIOptimal", __FILE__),
+                "wet" => __("wet", __FILE__),
+                "hotWater" => __("hotWater", __FILE__),
+                "coldWater" => __("coldWater", __FILE__),
+                "ambientWater" => __("ambientWater", __FILE__),
+                "zoneDetection" => __("zoneDetection", __FILE__),
+                "fallDetection" => __("fallDetection", __FILE__),
+                "sleepMonitoring" => __("sleepMonitoring", __FILE__)
             ],
             "moldHealthConcern" => [
                 "veryUnhealthy"     => __("Très mauvais", __FILE__),
@@ -1468,14 +1528,31 @@ class smartthings_translate
                 "creatingMap" => __("Création de la carte", __FILE__),
                 "mopWashingStopped" => __("Lavage des serpillières arrêté", __FILE__),
                 "mopWashingStoppedWithoutDrying" => __("Lavage des serpillières arrêté sans séchage", __FILE__),
-                "mopWashingResumed" => __("Lavage des serpillières repris", __FILE__)
+                "mopWashingResumed" => __("Lavage des serpillières repris", __FILE__),
+                "finished" => __("finished", __FILE__),
+                "usingVacuum" => __("usingVacuum", __FILE__),
+                "emptyingDustbin" => __("emptyingDustbin", __FILE__),
+                "UVCleaning" => __("UVCleaning", __FILE__),
+                "UVPaused" => __("UVPaused", __FILE__),
+                "sleep" => __("sleep", __FILE__),
+                "filterClean" => __("filterClean", __FILE__),
+                "filterMaxOut" => __("filterMaxOut", __FILE__),
+                "sterilize" => __("sterilize", __FILE__),
+                "sterilizeCancel" => __("sterilizeCancel", __FILE__),
+                "iceStorageSterilize" => __("iceStorageSterilize", __FILE__),
+                "iceStorageSterilizeCancel" => __("iceStorageSterilizeCancel", __FILE__),
+                "unavailable" => __("unavailable", __FILE__),
+                "sensing" => __("sensing", __FILE__)
             ],
             "operationMode" => [
                 "normal"       => __("Normal", __FILE__),
                 "minimum"      => __("Minimum", __FILE__),
                 "maximum"      => __("Maximum", __FILE__),
                 "local"        => __("Local", __FILE__),
-                "localSetting" => __("Configuration locale", __FILE__)
+                "localSetting" => __("Configuration locale", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "manual" => __("Manuel", __FILE__),
+                "userLocationBased" => __("userLocationBased", __FILE__)
             ],
             "operationalState" => [
                 "standby"                      => __("En attente", __FILE__),
@@ -1859,7 +1936,41 @@ class smartthings_translate
                 "Dishcare_Dishwasher_Program_Intensiv70"               => __("Intensif 70 °C", __FILE__),
                 "Dishcare_Dishwasher_Program_MachineCare"              => __("Soin de la machine", __FILE__),
                 "Dishcare_Dishwasher_Program_PreRinse"                 => __("Pré-rinçage", __FILE__),
-                "Dishcare_Dishwasher_Program_Glas40"                   => __("Verre 40 °C", __FILE__)
+                "Dishcare_Dishwasher_Program_Glas40"                   => __("Verre 40 °C", __FILE__),
+                "ConsumerProducts_CoffeeMaker_Program_Beverage_Coffee" => __("ConsumerProducts_CoffeeMaker_Program_Beverage_Coffee", __FILE__),
+                "ConsumerProducts_CoffeeMaker_Program_Beverage_Cappuccino" => __("ConsumerProducts_CoffeeMaker_Program_Beverage_Cappuccino", __FILE__),
+                "ConsumerProducts_CoffeeMaker_Program_Beverage_LatteMacchiato" => __("ConsumerProducts_CoffeeMaker_Program_Beverage_LatteMacchiato", __FILE__),
+                "ConsumerProducts_CoffeeMaker_Program_Beverage_Espresso" => __("ConsumerProducts_CoffeeMaker_Program_Beverage_Espresso", __FILE__),
+                "ConsumerProducts_CoffeeMaker_Program_Beverage_CaffeLatte" => __("ConsumerProducts_CoffeeMaker_Program_Beverage_CaffeLatte", __FILE__),
+                "ConsumerProducts_CoffeeMaker_Program_Beverage_EspressoDoppio" => __("ConsumerProducts_CoffeeMaker_Program_Beverage_EspressoDoppio", __FILE__),
+                "ConsumerProducts_CoffeeMaker_Program_Beverage_XLCoffee" => __("ConsumerProducts_CoffeeMaker_Program_Beverage_XLCoffee", __FILE__),
+                "ConsumerProducts_CoffeeMaker_Program_Beverage_Ristretto" => __("ConsumerProducts_CoffeeMaker_Program_Beverage_Ristretto", __FILE__),
+                "ConsumerProducts_CoffeeMaker_Program_Beverage_EspressoMacchiato" => __("ConsumerProducts_CoffeeMaker_Program_Beverage_EspressoMacchiato", __FILE__),
+                "LaundryCare_Dryer_Program_Cotton" => __("LaundryCare_Dryer_Program_Cotton", __FILE__),
+                "LaundryCare_Dryer_Program_Mix" => __("LaundryCare_Dryer_Program_Mix", __FILE__),
+                "LaundryCare_Dryer_Program_TimeWarm" => __("LaundryCare_Dryer_Program_TimeWarm", __FILE__),
+                "LaundryCare_Dryer_Program_Towels" => __("LaundryCare_Dryer_Program_Towels", __FILE__),
+                "LaundryCare_Dryer_Program_Synthetic" => __("LaundryCare_Dryer_Program_Synthetic", __FILE__),
+                "LaundryCare_Dryer_Program_Blankets" => __("LaundryCare_Dryer_Program_Blankets", __FILE__),
+                "LaundryCare_Dryer_Program_Super40" => __("LaundryCare_Dryer_Program_Super40", __FILE__),
+                "LaundryCare_Dryer_Program_Delicates" => __("LaundryCare_Dryer_Program_Delicates", __FILE__),
+                "LaundryCare_Dryer_Program_Outdoor" => __("LaundryCare_Dryer_Program_Outdoor", __FILE__),
+                "LaundryCare_Dryer_Program_TimeCold" => __("LaundryCare_Dryer_Program_TimeCold", __FILE__),
+                "LaundryCare_Dryer_Program_Hygiene" => __("LaundryCare_Dryer_Program_Hygiene", __FILE__),
+                "LaundryCare_Washer_Program_Cotton" => __("LaundryCare_Washer_Program_Cotton", __FILE__),
+                "LaundryCare_Washer_Program_Mix" => __("LaundryCare_Washer_Program_Mix", __FILE__),
+                "LaundryCare_Washer_Program_EasyCare" => __("LaundryCare_Washer_Program_EasyCare", __FILE__),
+                "LaundryCare_Washer_Program_Auto40" => __("LaundryCare_Washer_Program_Auto40", __FILE__),
+                "LaundryCare_Washer_Program_Super153045_Super15" => __("LaundryCare_Washer_Program_Super153045_Super15", __FILE__),
+                "LaundryCare_Washer_Program_DelicatesSilk" => __("LaundryCare_Washer_Program_DelicatesSilk", __FILE__),
+                "LaundryCare_Washer_Program_Auto30" => __("LaundryCare_Washer_Program_Auto30", __FILE__),
+                "LaundryCare_Washer_Program_Super153045_Super1530" => __("LaundryCare_Washer_Program_Super153045_Super1530", __FILE__),
+                "LaundryCare_Washer_Program_Wool" => __("LaundryCare_Washer_Program_Wool", __FILE__),
+                "LaundryCare_Washer_Program_DarkWash" => __("LaundryCare_Washer_Program_DarkWash", __FILE__),
+                "LaundryCare_Washer_Program_Cotton_CottonEco" => __("LaundryCare_Washer_Program_Cotton_CottonEco", __FILE__),
+                "LaundryCare_Washer_Program_Auto60" => __("LaundryCare_Washer_Program_Auto60", __FILE__),
+                "LaundryCare_Washer_Program_ShirtsBlouses" => __("LaundryCare_Washer_Program_ShirtsBlouses", __FILE__),
+                "LaundryCare_Washer_Program_Sensitive" => __("LaundryCare_Washer_Program_Sensitive", __FILE__)
             ],
             "protocolType" => [
                 "l3_ocf"         => __("l3_ocf", __FILE__),
@@ -1916,7 +2027,8 @@ class smartthings_translate
                 "registering"   => __("Inscription", __FILE__),
                 "registered"    => __("Inscrit", __FILE__),
                 "deregistering" => __("Désinscription", __FILE__),
-                "deregistered"  => __("Désinscrit", __FILE__)
+                "deregistered"  => __("Désinscrit", __FILE__),
+                "unregistered" => __("unregistered", __FILE__)
             ],
             "regularDetergentType" => [
                 "capsule"  => __("Dosette", __FILE__),
@@ -2280,7 +2392,8 @@ class smartthings_translate
                 "fireAlarm"      => __("Alarme incendie", __FILE__),
                 "siren"          => __("Sirène", __FILE__),
                 "fingerSnapping" => __("Claquement de doigts", __FILE__),
-                "snoring"        => __("Ronflement", __FILE__)
+                "snoring"        => __("Ronflement", __FILE__),
+                "off" => __("Éteindre", __FILE__)
             ],
             "sound" => [
                 "not detected" => __("Aucun son", __FILE__),
@@ -2291,7 +2404,10 @@ class smartthings_translate
                 "music"       => __("Musique", __FILE__),
                 "movie"       => __("Film", __FILE__),
                 "clear voice" => __("Voix claire", __FILE__),
-                "unknown"     => __("Inconnu", __FILE__)
+                "unknown"     => __("Inconnu", __FILE__),
+                "mute" => __("mute", __FILE__),
+                "voice" => __("voice", __FILE__),
+                "beep" => __("beep", __FILE__)
             ],
             "softenerType" => [
                 "liquid"  => __("Liquide", __FILE__),
@@ -2361,7 +2477,9 @@ class smartthings_translate
                 "cooling"              => __("Refroidissement", __FILE__),
                 "cleaning"             => __("Nettoyage", __FILE__),
                 "completed"            => __("Terminé", __FILE__),
-                "error"                => __("Erreur", __FILE__)
+                "error"                => __("Erreur", __FILE__),
+                "onboarding" => __("onboarding", __FILE__),
+                "onboarded" => __("onboarded", __FILE__)
             ],
             "status" => [
                 "paused"         => __("En  pause", __FILE__),
@@ -2384,7 +2502,20 @@ class smartthings_translate
                 "idle"           => __("Inactif", __FILE__),
                 "running"        => __("En fonctionnement", __FILE__),
                 "notInUse"       => __("Pas en cours d'utilisation", __FILE__),
-                "inUse"          => __("En cours d'utilisation", __FILE__)
+                "inUse"          => __("En cours d'utilisation", __FILE__),
+                "creating" => __("creating", __FILE__),
+                "created" => __("created", __FILE__),
+                "unlinked" => __("unlinked", __FILE__),
+                "linked" => __("linked", __FILE__),
+                "linking" => __("linking", __FILE__),
+                "timeout" => __("timeout", __FILE__),
+                "error" => __("error", __FILE__),
+                "charging" => __("charging", __FILE__),
+                "cleaning" => __("cleaning", __FILE__),
+                "fullyCharged" => __("fullyCharged", __FILE__),
+                "waiting" => __("waiting", __FILE__),
+                "errorStatus" => __("errorStatus", __FILE__),
+                "coolingDown" => __("coolingDown", __FILE__)
             ],
             "steamClosetCourse" => [
                 "standard"         => __("Standard", __FILE__),
@@ -2776,7 +2907,37 @@ class smartthings_translate
                 "CR11108"     => __("CR11108", __FILE__),
                 "desiccant"   => __("Dessiccant", __FILE__),
                 "diffuser"    => __("Diffuseur", __FILE__),
-                "filter"      => __("Filtre", __FILE__)
+                "filter"      => __("Filtre", __FILE__),
+                "switch" => __("switch", __FILE__),
+                "curtain_switch" => __("curtain_switch", __FILE__),
+                "dimmer" => __("dimmer", __FILE__),
+                "momentary" => __("momentary", __FILE__),
+                "sensor_air_quality" => __("sensor_air_quality", __FILE__),
+                "sensor_acceleration" => __("sensor_acceleration", __FILE__),
+                "sensor_contact" => __("sensor_contact", __FILE__),
+                "sensor_humidity" => __("sensor_humidity", __FILE__),
+                "sensor_motion" => __("sensor_motion", __FILE__),
+                "sensor_presence" => __("sensor_presence", __FILE__),
+                "sensor_smoke" => __("sensor_smoke", __FILE__),
+                "sensor_temperature" => __("sensor_temperature", __FILE__),
+                "sensor_temperature_humidity" => __("sensor_temperature_humidity", __FILE__),
+                "sensor_water" => __("sensor_water", __FILE__),
+                "smart_lock" => __("smart_lock", __FILE__),
+                "thermostat" => __("thermostat", __FILE__),
+                "alarm" => __("alarm", __FILE__),
+                "audio" => __("audio", __FILE__),
+                "battery" => __("Batterie", __FILE__),
+                "tv" => __("tv", __FILE__),
+                "power" => __("power", __FILE__),
+                "counter" => __("counter", __FILE__),
+                "regularDetergent" => __("regularDetergent", __FILE__),
+                "neutralDetergent" => __("neutralDetergent", __FILE__),
+                "babyDetergent" => __("babyDetergent", __FILE__),
+                "regularSoftener" => __("regularSoftener", __FILE__),
+                "scannedRegularDetergent" => __("scannedRegularDetergent", __FILE__),
+                "scannedNeutralDetergent" => __("scannedNeutralDetergent", __FILE__),
+                "scannedBabyDetergent" => __("scannedBabyDetergent", __FILE__),
+                "scannedRegularSoftener" => __("scannedRegularSoftener", __FILE__)
             ],
             "uwbActivation" => [
                 "off" => __("Désactivé", __FILE__),
@@ -3071,6 +3232,711 @@ class smartthings_translate
                 "onlyOffPeak" => __("Uniquement en heures creuses", __FILE__),
                 "carbonReducing" => __("Réduction des émissions de carbone", __FILE__),
                 "none" => __("Aucun", __FILE__)
+            ],
+            "distance" => [
+                "far" => __("far", __FILE__),
+                "medium" => __("Moyen", __FILE__),
+                "near" => __("near", __FILE__)
+            ],
+            "presenceStatus" => [
+                "enter" => __("enter", __FILE__),
+                "enter_left" => __("enter_left", __FILE__),
+                "enter_right" => __("enter_right", __FILE__),
+                "leave" => __("leave", __FILE__),
+                "leave_left" => __("leave_left", __FILE__),
+                "leave_right" => __("leave_right", __FILE__),
+                "approaching" => __("approaching", __FILE__),
+                "absenting" => __("absenting", __FILE__),
+                "unknown8" => __("unknown8", __FILE__),
+                "unknown9" => __("unknown9", __FILE__)
+            ],
+            "sensitivityMode" => [
+                "low" => __("Faible", __FILE__),
+                "medium" => __("Moyen", __FILE__),
+                "high" => __("Élevé", __FILE__)
+            ],
+            "stage" => [
+                "Stage1" => __("Stage1", __FILE__),
+                "Stage2" => __("Stage2", __FILE__),
+                "Stage3" => __("Stage3", __FILE__),
+                "Stage4" => __("Stage4", __FILE__),
+                "Stage5" => __("Stage5", __FILE__)
+            ],
+            "model" => [
+                "none" => __("Aucun", __FILE__),
+                "air" => __("air", __FILE__),
+                "alarm" => __("alarm", __FILE__),
+                "battery" => __("Batterie", __FILE__),
+                "blind" => __("blind", __FILE__),
+                "carbonmonoxide" => __("carbonmonoxide", __FILE__),
+                "contact" => __("contact", __FILE__),
+                "consumable" => __("consumable", __FILE__),
+                "door" => __("door", __FILE__),
+                "fan" => __("fan", __FILE__),
+                "garage" => __("garage", __FILE__),
+                "humidifier" => __("humidifier", __FILE__),
+                "light" => __("light", __FILE__),
+                "lock" => __("lock", __FILE__),
+                "momentary" => __("momentary", __FILE__),
+                "motion" => __("motion", __FILE__),
+                "network" => __("network", __FILE__),
+                "occupancy" => __("occupancy", __FILE__),
+                "presence" => __("presence", __FILE__),
+                "smoke" => __("smoke", __FILE__),
+                "switch" => __("switch", __FILE__),
+                "tamper" => __("tamper", __FILE__),
+                "thermostat" => __("thermostat", __FILE__),
+                "valve" => __("valve", __FILE__),
+                "water" => __("water", __FILE__)
+            ],
+            "normalLedColor" => [
+                "red" => __("red", __FILE__),
+                "green" => __("green", __FILE__),
+                "blue" => __("blue", __FILE__),
+                "magenta" => __("magenta", __FILE__),
+                "yellow" => __("yellow", __FILE__),
+                "cyan" => __("cyan", __FILE__),
+                "white" => __("white", __FILE__)
+            ],
+            "statusLedColor" => [
+                "off" => __("Éteindre", __FILE__),
+                "red" => __("red", __FILE__),
+                "green" => __("green", __FILE__),
+                "blue" => __("blue", __FILE__),
+                "magenta" => __("magenta", __FILE__),
+                "yellow" => __("yellow", __FILE__),
+                "cyan" => __("cyan", __FILE__),
+                "white" => __("white", __FILE__),
+                "blinkingRed" => __("blinkingRed", __FILE__),
+                "blinkingGreen" => __("blinkingGreen", __FILE__),
+                "blinkingBlue" => __("blinkingBlue", __FILE__),
+                "blinkingMagenta" => __("blinkingMagenta", __FILE__),
+                "blinkingYellow" => __("blinkingYellow", __FILE__),
+                "blinkingCyan" => __("blinkingCyan", __FILE__),
+                "blinkingWhite" => __("blinkingWhite", __FILE__)
+            ],
+            "statusLedFiveColor" => [
+                "off" => __("Éteindre", __FILE__),
+                "red" => __("red", __FILE__),
+                "green" => __("green", __FILE__),
+                "blue" => __("blue", __FILE__),
+                "magenta" => __("magenta", __FILE__),
+                "yellow" => __("yellow", __FILE__),
+                "cyan" => __("cyan", __FILE__),
+                "white" => __("white", __FILE__),
+                "blinkingRed" => __("blinkingRed", __FILE__),
+                "blinkingGreen" => __("blinkingGreen", __FILE__),
+                "blinkingBlue" => __("blinkingBlue", __FILE__),
+                "blinkingMagenta" => __("blinkingMagenta", __FILE__),
+                "blinkingYellow" => __("blinkingYellow", __FILE__),
+                "blinkingCyan" => __("blinkingCyan", __FILE__),
+                "blinkingWhite" => __("blinkingWhite", __FILE__)
+            ],
+            "statusLedFourColor" => [
+                "off" => __("Éteindre", __FILE__),
+                "red" => __("red", __FILE__),
+                "green" => __("green", __FILE__),
+                "blue" => __("blue", __FILE__),
+                "magenta" => __("magenta", __FILE__),
+                "yellow" => __("yellow", __FILE__),
+                "cyan" => __("cyan", __FILE__),
+                "white" => __("white", __FILE__),
+                "blinkingRed" => __("blinkingRed", __FILE__),
+                "blinkingGreen" => __("blinkingGreen", __FILE__),
+                "blinkingBlue" => __("blinkingBlue", __FILE__),
+                "blinkingMagenta" => __("blinkingMagenta", __FILE__),
+                "blinkingYellow" => __("blinkingYellow", __FILE__),
+                "blinkingCyan" => __("blinkingCyan", __FILE__),
+                "blinkingWhite" => __("blinkingWhite", __FILE__)
+            ],
+            "statusLedOneColor" => [
+                "off" => __("Éteindre", __FILE__),
+                "red" => __("red", __FILE__),
+                "green" => __("green", __FILE__),
+                "blue" => __("blue", __FILE__),
+                "magenta" => __("magenta", __FILE__),
+                "yellow" => __("yellow", __FILE__),
+                "cyan" => __("cyan", __FILE__),
+                "white" => __("white", __FILE__),
+                "blinkingRed" => __("blinkingRed", __FILE__),
+                "blinkingGreen" => __("blinkingGreen", __FILE__),
+                "blinkingBlue" => __("blinkingBlue", __FILE__),
+                "blinkingMagenta" => __("blinkingMagenta", __FILE__),
+                "blinkingYellow" => __("blinkingYellow", __FILE__),
+                "blinkingCyan" => __("blinkingCyan", __FILE__),
+                "blinkingWhite" => __("blinkingWhite", __FILE__)
+            ],
+            "statusLedSevenColor" => [
+                "off" => __("Éteindre", __FILE__),
+                "red" => __("red", __FILE__),
+                "green" => __("green", __FILE__),
+                "blue" => __("blue", __FILE__),
+                "magenta" => __("magenta", __FILE__),
+                "yellow" => __("yellow", __FILE__),
+                "cyan" => __("cyan", __FILE__),
+                "white" => __("white", __FILE__),
+                "blinkingRed" => __("blinkingRed", __FILE__),
+                "blinkingGreen" => __("blinkingGreen", __FILE__),
+                "blinkingBlue" => __("blinkingBlue", __FILE__),
+                "blinkingMagenta" => __("blinkingMagenta", __FILE__),
+                "blinkingYellow" => __("blinkingYellow", __FILE__),
+                "blinkingCyan" => __("blinkingCyan", __FILE__),
+                "blinkingWhite" => __("blinkingWhite", __FILE__)
+            ],
+            "statusLedSixColor" => [
+                "off" => __("Éteindre", __FILE__),
+                "red" => __("red", __FILE__),
+                "green" => __("green", __FILE__),
+                "blue" => __("blue", __FILE__),
+                "magenta" => __("magenta", __FILE__),
+                "yellow" => __("yellow", __FILE__),
+                "cyan" => __("cyan", __FILE__),
+                "white" => __("white", __FILE__),
+                "blinkingRed" => __("blinkingRed", __FILE__),
+                "blinkingGreen" => __("blinkingGreen", __FILE__),
+                "blinkingBlue" => __("blinkingBlue", __FILE__),
+                "blinkingMagenta" => __("blinkingMagenta", __FILE__),
+                "blinkingYellow" => __("blinkingYellow", __FILE__),
+                "blinkingCyan" => __("blinkingCyan", __FILE__),
+                "blinkingWhite" => __("blinkingWhite", __FILE__)
+            ],
+            "statusLedThreeColor" => [
+                "off" => __("Éteindre", __FILE__),
+                "red" => __("red", __FILE__),
+                "green" => __("green", __FILE__),
+                "blue" => __("blue", __FILE__),
+                "magenta" => __("magenta", __FILE__),
+                "yellow" => __("yellow", __FILE__),
+                "cyan" => __("cyan", __FILE__),
+                "white" => __("white", __FILE__),
+                "blinkingRed" => __("blinkingRed", __FILE__),
+                "blinkingGreen" => __("blinkingGreen", __FILE__),
+                "blinkingBlue" => __("blinkingBlue", __FILE__),
+                "blinkingMagenta" => __("blinkingMagenta", __FILE__),
+                "blinkingYellow" => __("blinkingYellow", __FILE__),
+                "blinkingCyan" => __("blinkingCyan", __FILE__),
+                "blinkingWhite" => __("blinkingWhite", __FILE__)
+            ],
+            "statusLedTwoColor" => [
+                "off" => __("Éteindre", __FILE__),
+                "red" => __("red", __FILE__),
+                "green" => __("green", __FILE__),
+                "blue" => __("blue", __FILE__),
+                "magenta" => __("magenta", __FILE__),
+                "yellow" => __("yellow", __FILE__),
+                "cyan" => __("cyan", __FILE__),
+                "white" => __("white", __FILE__),
+                "blinkingRed" => __("blinkingRed", __FILE__),
+                "blinkingGreen" => __("blinkingGreen", __FILE__),
+                "blinkingBlue" => __("blinkingBlue", __FILE__),
+                "blinkingMagenta" => __("blinkingMagenta", __FILE__),
+                "blinkingYellow" => __("blinkingYellow", __FILE__),
+                "blinkingCyan" => __("blinkingCyan", __FILE__),
+                "blinkingWhite" => __("blinkingWhite", __FILE__)
+            ],
+            "humidityAlarm" => [
+                "high" => __("Élevé", __FILE__),
+                "low" => __("Faible", __FILE__),
+                "normal" => __("Normal", __FILE__)
+            ],
+            "ledBrightness" => [
+                "bright" => __("bright", __FILE__),
+                "medium" => __("Moyen", __FILE__),
+                "low" => __("Faible", __FILE__)
+            ],
+            "ledColor" => [
+                "white" => __("white", __FILE__),
+                "blue" => __("blue", __FILE__),
+                "green" => __("green", __FILE__),
+                "red" => __("red", __FILE__),
+                "magenta" => __("magenta", __FILE__),
+                "yellow" => __("yellow", __FILE__),
+                "cyan" => __("cyan", __FILE__)
+            ],
+            "ledMode" => [
+                "onWhenOff" => __("onWhenOff", __FILE__),
+                "onWhenOn" => __("onWhenOn", __FILE__),
+                "alwaysOff" => __("alwaysOff", __FILE__),
+                "alwaysOn" => __("alwaysOn", __FILE__)
+            ],
+            "alarmMode" => [
+                "off" => __("Éteindre", __FILE__),
+                "activity" => __("activity", __FILE__),
+                "tamper" => __("tamper", __FILE__),
+                "forcedentry" => __("forcedentry", __FILE__)
+            ],
+            "audio" => [
+                "enabled" => __("Activé", __FILE__),
+                "disabled" => __("Désactivé", __FILE__),
+                "unknown" => __("unknown", __FILE__)
+            ],
+            "autolock" => [
+                "enabled" => __("Activé", __FILE__),
+                "disabled" => __("Désactivé", __FILE__),
+                "unknown" => __("unknown", __FILE__)
+            ],
+            "lockType" => [
+                "unknown" => __("unknown", __FILE__),
+                "manual" => __("Manuel", __FILE__),
+                "keypad" => __("keypad", __FILE__),
+                "auto" => __("Automatique", __FILE__),
+                "command" => __("command", __FILE__),
+                "rfid" => __("rfid", __FILE__),
+                "fingerprint" => __("fingerprint", __FILE__),
+                "bluetooth" => __("bluetooth", __FILE__)
+            ],
+            "keypad" => [
+                "enabled" => __("Activé", __FILE__),
+                "disabled" => __("Désactivé", __FILE__),
+                "unknown" => __("unknown", __FILE__)
+            ],
+            "onetouchlock" => [
+                "enabled" => __("Activé", __FILE__),
+                "disabled" => __("Désactivé", __FILE__),
+                "unknown" => __("unknown", __FILE__)
+            ],
+            "sensitive" => [
+                "lowest" => __("lowest", __FILE__),
+                "low" => __("Faible", __FILE__),
+                "medium" => __("Moyen", __FILE__),
+                "high" => __("Élevé", __FILE__),
+                "highest" => __("highest", __FILE__),
+                "unknown" => __("unknown", __FILE__),
+                "off" => __("Éteindre", __FILE__)
+            ],
+            "energyUsageState" => [
+                "surplus" => __("surplus", __FILE__),
+                "normal" => __("Normal", __FILE__),
+                "needsavings" => __("needsavings", __FILE__)
+            ],
+            "gridStatusStatus" => [
+                "unknown" => __("unknown", __FILE__),
+                "on-grid" => __("on-grid", __FILE__),
+                "off-grid" => __("off-grid", __FILE__)
+            ],
+            "rateType" => [
+                "tou" => __("tou", __FILE__),
+                "block" => __("block", __FILE__),
+                "flat" => __("flat", __FILE__),
+                "none" => __("Aucun", __FILE__)
+            ],
+            "horizontalAngleStep" => [
+                "1" => __("1", __FILE__),
+                "2" => __("2", __FILE__),
+                "3" => __("3", __FILE__),
+                "4" => __("4", __FILE__),
+                "5" => __("5", __FILE__),
+                "6" => __("6", __FILE__)
+            ],
+            "verticalAngleStep" => [
+                "1" => __("1", __FILE__),
+                "2" => __("2", __FILE__),
+                "3" => __("3", __FILE__),
+                "4" => __("4", __FILE__),
+                "5" => __("5", __FILE__),
+                "6" => __("6", __FILE__)
+            ],
+            "horizontalSwingRange" => [
+                "all" => __("all", __FILE__),
+                "left" => __("left", __FILE__),
+                "right" => __("right", __FILE__)
+            ],
+            "volumeLevel" => [
+                "mute" => __("mute", __FILE__),
+                "quiet" => __("quiet", __FILE__),
+                "normal" => __("Normal", __FILE__),
+                "loud" => __("loud", __FILE__),
+                "effectiveToneOnly" => __("effectiveToneOnly", __FILE__)
+            ],
+            "lighting" => [
+                "on" => __("Allumer", __FILE__),
+                "dim" => __("dim", __FILE__),
+                "bright" => __("bright", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "smart" => __("smart", __FILE__),
+                "high" => __("Élevé", __FILE__),
+                "medium" => __("Moyen", __FILE__),
+                "low" => __("Faible", __FILE__)
+            ],
+            "audioMode" => [
+                "voice" => __("voice", __FILE__),
+                "tone" => __("tone", __FILE__),
+                "fixedTone" => __("fixedTone", __FILE__),
+                "buzzer" => __("buzzer", __FILE__),
+                "mute" => __("mute", __FILE__)
+            ],
+            "pressureLevel" => [
+                "light" => __("light", __FILE__),
+                "medium" => __("Moyen", __FILE__),
+                "firm" => __("firm", __FILE__)
+            ],
+            "soundFeedbackWhenStop" => [
+                "on" => __("Allumer", __FILE__),
+                "noVoiceInput" => __("noVoiceInput", __FILE__),
+                "off" => __("Éteindre", __FILE__)
+            ],
+            "soundFeedback" => [
+                "on" => __("Allumer", __FILE__),
+                "noVoiceInput" => __("noVoiceInput", __FILE__),
+                "off" => __("Éteindre", __FILE__)
+            ],
+            "wakeUpSensitivity" => [
+                "low" => __("Faible", __FILE__),
+                "medium" => __("Moyen", __FILE__),
+                "high" => __("Élevé", __FILE__)
+            ],
+            "soundFeedbackWhenStart" => [
+                "on" => __("Allumer", __FILE__),
+                "noVoiceInput" => __("noVoiceInput", __FILE__),
+                "off" => __("Éteindre", __FILE__)
+            ],
+            "bladeFilterStatus" => [
+                "normal" => __("Normal", __FILE__),
+                "replace" => __("replace", __FILE__),
+                "wash" => __("wash", __FILE__),
+                "notused" => __("notused", __FILE__)
+            ],
+            "uvcIntensive" => [
+                "on" => __("Allumer", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "notSupported" => __("notSupported", __FILE__)
+            ],
+            "userLocation" => [
+                "indoor" => __("indoor", __FILE__),
+                "outdoor" => __("outdoor", __FILE__),
+                "unknown" => __("unknown", __FILE__)
+            ],
+            "colorPreset" => [
+                "warmWhite" => __("warmWhite", __FILE__),
+                "naturalWhite" => __("naturalWhite", __FILE__),
+                "coolWhite" => __("coolWhite", __FILE__),
+                "green" => __("green", __FILE__),
+                "purple" => __("purple", __FILE__),
+                "blue" => __("blue", __FILE__),
+                "orange" => __("orange", __FILE__),
+                "pink" => __("pink", __FILE__)
+            ],
+            "cooktopBurnerMode" => [
+                "normal" => __("Normal", __FILE__),
+                "desiredTemperature" => __("desiredTemperature", __FILE__),
+                "preventBoilOver" => __("preventBoilOver", __FILE__),
+                "autoCook" => __("autoCook", __FILE__),
+                "assistCook" => __("assistCook", __FILE__),
+                "smartPot" => __("smartPot", __FILE__),
+                "detectBoiling" => __("detectBoiling", __FILE__),
+                "detectSoupBoiling" => __("detectSoupBoiling", __FILE__),
+                "multiStage" => __("multiStage", __FILE__)
+            ],
+            "dehumidifierMode" => [
+                "high" => __("Élevé", __FILE__),
+                "medium" => __("Moyen", __FILE__),
+                "quiet" => __("quiet", __FILE__),
+                "clothesDrying" => __("clothesDrying", __FILE__),
+                "max" => __("max", __FILE__),
+                "smart" => __("smart", __FILE__)
+            ],
+            "lockStatus" => [
+                "normal" => __("Normal", __FILE__),
+                "notification" => __("notification", __FILE__),
+                "locked" => __("locked", __FILE__),
+                "grace" => __("grace", __FILE__),
+                "unknown" => __("unknown", __FILE__)
+            ],
+            "enrollmentStatus" => [
+                "enrolled" => __("enrolled", __FILE__),
+                "unenrolled" => __("unenrolled", __FILE__),
+                "notFound" => __("notFound", __FILE__),
+                "unknown" => __("unknown", __FILE__)
+            ],
+            "deviceState" => [
+                "activated" => __("activated", __FILE__),
+                "deactivated" => __("deactivated", __FILE__),
+                "unknown" => __("unknown", __FILE__)
+            ],
+            "washingCourse" => [
+                "auto" => __("Automatique", __FILE__),
+                "eco" => __("eco", __FILE__),
+                "intensive" => __("intensive", __FILE__),
+                "delicate" => __("delicate", __FILE__),
+                "express" => __("express", __FILE__),
+                "preWash" => __("preWash", __FILE__),
+                "selfClean" => __("selfClean", __FILE__),
+                "extraSilence" => __("extraSilence", __FILE__),
+                "rinseOnly" => __("rinseOnly", __FILE__),
+                "plastics" => __("plastics", __FILE__),
+                "potsAndPans" => __("potsAndPans", __FILE__),
+                "babycare" => __("babycare", __FILE__),
+                "normal" => __("Normal", __FILE__),
+                "selfSanitize" => __("selfSanitize", __FILE__),
+                "dryOnly" => __("dryOnly", __FILE__),
+                "upperExpress" => __("upperExpress", __FILE__),
+                "night" => __("night", __FILE__),
+                "babyBottle" => __("babyBottle", __FILE__),
+                "coldRinse" => __("coldRinse", __FILE__),
+                "glasses" => __("glasses", __FILE__),
+                "quick" => __("quick", __FILE__),
+                "heavy" => __("heavy", __FILE__),
+                "daily" => __("daily", __FILE__),
+                "chef" => __("chef", __FILE__),
+                "preBlast" => __("preBlast", __FILE__),
+                "steamSoak" => __("steamSoak", __FILE__),
+                "rinseDry" => __("rinseDry", __FILE__),
+                "machineCare" => __("machineCare", __FILE__),
+                "AI" => __("AI", __FILE__),
+                "nightSilence" => __("nightSilence", __FILE__),
+                "drinkware" => __("drinkware", __FILE__),
+                "express_0C" => __("express_0C", __FILE__),
+                "daily_09" => __("daily_09", __FILE__),
+                "eco_08" => __("eco_08", __FILE__),
+                "eco_10" => __("eco_10", __FILE__),
+                "quick_14" => __("quick_14", __FILE__)
+            ],
+            "repeatMode" => [
+                "once" => __("once", __FILE__),
+                "daily" => __("daily", __FILE__),
+                "weekly" => __("weekly", __FILE__)
+            ],
+            "drainFilterStatus" => [
+                "normal" => __("Normal", __FILE__),
+                "wash" => __("wash", __FILE__),
+                "notused" => __("notused", __FILE__)
+            ],
+            "plan" => [
+                "costSaving" => __("costSaving", __FILE__),
+                "carbonReducing" => __("carbonReducing", __FILE__),
+                "none" => __("Aucun", __FILE__)
+            ],
+            "fileType" => [
+                "binary" => __("binary", __FILE__),
+                "sqlite" => __("sqlite", __FILE__),
+                "unknown" => __("unknown", __FILE__)
+            ],
+            "freezerConvertMode" => [
+                "freezer" => __("freezer", __FILE__),
+                "fridge" => __("fridge", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "softFreeze" => __("softFreeze", __FILE__),
+                "chill" => __("chill", __FILE__),
+                "cool" => __("cool", __FILE__),
+                "softFreezing" => __("softFreezing", __FILE__),
+                "cold" => __("cold", __FILE__),
+                "temperatureAdjustableFridge" => __("temperatureAdjustableFridge", __FILE__),
+                "kimchiStorage" => __("kimchiStorage", __FILE__),
+                "kimchiStorageMediumCooling" => __("kimchiStorageMediumCooling", __FILE__),
+                "kimchiStorageLowCooling" => __("kimchiStorageLowCooling", __FILE__),
+                "kimchiStorageHighCooling" => __("kimchiStorageHighCooling", __FILE__),
+                "multiRoomFreezer" => __("multiRoomFreezer", __FILE__),
+                "multiRoomFridge" => __("multiRoomFridge", __FILE__),
+                "multiRoomKimchiStorageLowCooling" => __("multiRoomKimchiStorageLowCooling", __FILE__),
+                "multiRoomKimchiStorageMediumCooling" => __("multiRoomKimchiStorageMediumCooling", __FILE__),
+                "multiRoomKimchiStorageHighCooling" => __("multiRoomKimchiStorageHighCooling", __FILE__),
+                "multiRoomLambFreezer" => __("multiRoomLambFreezer", __FILE__)
+            ],
+            "name" => [
+                "ICE_MAKER" => __("ICE_MAKER", __FILE__),
+                "STANDARD_ICE" => __("STANDARD_ICE", __FILE__),
+                "COCKTAIL_ICE" => __("COCKTAIL_ICE", __FILE__),
+                "FRIDGE" => __("FRIDGE", __FILE__),
+                "FREEZER" => __("FREEZER", __FILE__),
+                "TRANS" => __("TRANS", __FILE__),
+                "CUBED_ICE" => __("CUBED_ICE", __FILE__),
+                "ICE_BITES" => __("ICE_BITES", __FILE__),
+                "WHISKEY_BALL" => __("WHISKEY_BALL", __FILE__),
+                "WHISKEY_ICE_BALL" => __("WHISKEY_ICE_BALL", __FILE__),
+                "SPHERE_ICE" => __("SPHERE_ICE", __FILE__),
+                "STANDARD_ICE_GLOBAL" => __("STANDARD_ICE_GLOBAL", __FILE__),
+                "COCKTAIL_ICE_GLOBAL" => __("COCKTAIL_ICE_GLOBAL", __FILE__),
+                "ICE_DISPENSER" => __("ICE_DISPENSER", __FILE__),
+                "WelcomeLighting" => __("WelcomeLighting", __FILE__),
+                "AutoView" => __("AutoView", __FILE__),
+                "WelcomeDisplay" => __("WelcomeDisplay", __FILE__)
+            ],
+            "nightLightBrightnessLevel" => [
+                "low" => __("Faible", __FILE__),
+                "medium" => __("Moyen", __FILE__),
+                "high" => __("Élevé", __FILE__)
+            ],
+            "reactionTime" => [
+                "fast" => __("fast", __FILE__),
+                "normal" => __("Normal", __FILE__),
+                "slow" => __("slow", __FILE__)
+            ],
+            "detectionProximity" => [
+                "nearest" => __("nearest", __FILE__),
+                "near" => __("near", __FILE__),
+                "middle" => __("middle", __FILE__),
+                "far" => __("far", __FILE__)
+            ],
+            "hoodFilterStatus" => [
+                "normal" => __("Normal", __FILE__),
+                "replace" => __("replace", __FILE__),
+                "wash" => __("wash", __FILE__),
+                "notused" => __("notused", __FILE__)
+            ],
+            "condition" => [
+                "always" => __("always", __FILE__),
+                "withDevice" => __("withDevice", __FILE__),
+                "scheduled" => __("scheduled", __FILE__)
+            ],
+            "microfiberFilterJobState" => [
+                "none" => __("Aucun", __FILE__),
+                "waiting" => __("waiting", __FILE__),
+                "sensing" => __("sensing", __FILE__),
+                "filtering" => __("filtering", __FILE__),
+                "bypassing" => __("bypassing", __FILE__),
+                "stopping" => __("stopping", __FILE__)
+            ],
+            "switchToSaverMode" => [
+                "60" => __("60", __FILE__),
+                "100" => __("100", __FILE__),
+                "180" => __("180", __FILE__)
+            ],
+            "saverMode" => [
+                "keepCoolingHeating" => __("keepCoolingHeating", __FILE__),
+                "keepCooling" => __("keepCooling", __FILE__),
+                "standby" => __("standby", __FILE__)
+            ],
+            "chargingStatus" => [
+                "charging" => __("charging", __FILE__),
+                "discharging" => __("discharging", __FILE__),
+                "complete" => __("complete", __FILE__),
+                "error" => __("error", __FILE__),
+                "idle" => __("idle", __FILE__),
+                "fastCharging" => __("fastCharging", __FILE__),
+                "chargingComplete" => __("chargingComplete", __FILE__),
+                "chargingStopped" => __("chargingStopped", __FILE__)
+            ],
+            "cleaningType" => [
+                "mop" => __("mop", __FILE__),
+                "vacuum" => __("vacuum", __FILE__),
+                "vacuumAndMopTogether" => __("vacuumAndMopTogether", __FILE__),
+                "mopAfterVacuum" => __("mopAfterVacuum", __FILE__)
+            ],
+            "drivingMode" => [
+                "areaThenWalls" => __("areaThenWalls", __FILE__),
+                "wallFirst" => __("wallFirst", __FILE__),
+                "quickCleaningZigzagPattern" => __("quickCleaningZigzagPattern", __FILE__)
+            ],
+            "patrolState" => [
+                "ready" => __("ready", __FILE__),
+                "patrol" => __("patrol", __FILE__),
+                "paused" => __("paused", __FILE__),
+                "stopped" => __("stopped", __FILE__),
+                "completed" => __("completed", __FILE__),
+                "blocked" => __("blocked", __FILE__)
+            ],
+            "personDetection" => [
+                "ready" => __("ready", __FILE__),
+                "detecting" => __("detecting", __FILE__),
+                "noPersonDetected" => __("noPersonDetected", __FILE__),
+                "personDetected" => __("personDetected", __FILE__),
+                "personLyingDown" => __("personLyingDown", __FILE__)
+            ],
+            "waterSprayLevel" => [
+                "extraHigh" => __("extraHigh", __FILE__),
+                "high" => __("Élevé", __FILE__),
+                "mediumHigh" => __("mediumHigh", __FILE__),
+                "medium" => __("Moyen", __FILE__),
+                "mediumLow" => __("mediumLow", __FILE__),
+                "low" => __("Faible", __FILE__)
+            ],
+            "resultFeedback" => [
+                "none" => __("Aucun", __FILE__),
+                "good" => __("good", __FILE__),
+                "tooCold" => __("tooCold", __FILE__),
+                "tooWarm" => __("tooWarm", __FILE__)
+            ],
+            "stoppedStatus" => [
+                "unknown" => __("unknown", __FILE__),
+                "highTemperature" => __("highTemperature", __FILE__),
+                "foreignObjectDetection" => __("foreignObjectDetection", __FILE__)
+            ],
+            "disabledReason" => [
+                "unknown" => __("unknown", __FILE__),
+                "wrongGeolocation" => __("wrongGeolocation", __FILE__),
+                "oobeNotCompleted" => __("oobeNotCompleted", __FILE__),
+                "stfDeleted" => __("stfDeleted", __FILE__)
+            ],
+            "server" => [
+                "SERVICE" => __("SERVICE", __FILE__),
+                "TEST" => __("TEST", __FILE__),
+                "UT" => __("UT", __FILE__),
+                "TEST-UT" => __("TEST-UT", __FILE__),
+                "DM" => __("DM", __FILE__),
+                "TEST-DM" => __("TEST-DM", __FILE__)
+            ],
+            "role" => [
+                "primary" => __("primary", __FILE__),
+                "secondary" => __("secondary", __FILE__),
+                "standalone" => __("standalone", __FILE__)
+            ],
+            "lastTriggerType" => [
+                "manual" => __("Manuel", __FILE__),
+                "automatic" => __("automatic", __FILE__),
+                "unknown" => __("unknown", __FILE__)
+            ],
+            "primaryZigbeeReachable" => [
+                "reachable" => __("reachable", __FILE__),
+                "unreachable" => __("unreachable", __FILE__),
+                "unknown" => __("unknown", __FILE__)
+            ],
+            "preferredHubStatus" => [
+                "preferred" => __("preferred", __FILE__),
+                "notPreferred" => __("notPreferred", __FILE__),
+                "unknown" => __("unknown", __FILE__)
+            ],
+            "deviceConnectionState" => [
+                "fullConnection" => __("fullConnection", __FILE__),
+                "partialConnection" => __("partialConnection", __FILE__),
+                "noConnection" => __("noConnection", __FILE__)
+            ],
+            "threadHardwareAvailability" => [
+                "unsupported" => __("unsupported", __FILE__),
+                "available" => __("available", __FILE__),
+                "unavailable" => __("unavailable", __FILE__)
+            ],
+            "zigbeeHardwareAvailability" => [
+                "unsupported" => __("unsupported", __FILE__),
+                "available" => __("available", __FILE__),
+                "unavailable" => __("unavailable", __FILE__)
+            ],
+            "lastOnboardingResult" => [
+                "" => __("", __FILE__),
+                "success" => __("success", __FILE__),
+                "fail" => __("fail", __FILE__),
+                "cancel" => __("Annuler", __FILE__)
+            ],
+            "zwaveHardwareAvailability" => [
+                "unsupported" => __("unsupported", __FILE__),
+                "available" => __("available", __FILE__),
+                "unavailable" => __("unavailable", __FILE__)
+            ],
+            "cubeAction" => [
+                "noAction" => __("noAction", __FILE__),
+                "shake" => __("shake", __FILE__),
+                "rotate" => __("rotate", __FILE__),
+                "pickUpAndHold" => __("pickUpAndHold", __FILE__),
+                "flipToSide1" => __("flipToSide1", __FILE__),
+                "flipToSide2" => __("flipToSide2", __FILE__),
+                "flipToSide3" => __("flipToSide3", __FILE__),
+                "flipToSide4" => __("flipToSide4", __FILE__),
+                "flipToSide5" => __("flipToSide5", __FILE__),
+                "flipToSide6" => __("flipToSide6", __FILE__)
+            ],
+            "cubeFace" => [
+                "face1Up" => __("face1Up", __FILE__),
+                "face2Up" => __("face2Up", __FILE__),
+                "face3Up" => __("face3Up", __FILE__),
+                "face4Up" => __("face4Up", __FILE__),
+                "face5Up" => __("face5Up", __FILE__),
+                "face6Up" => __("face6Up", __FILE__)
+            ],
+            "currentStatus" => [
+                "inactive" => __("inactive", __FILE__),
+                "pre" => __("pre", __FILE__),
+                "active" => __("active", __FILE__),
+                "modified" => __("modified", __FILE__),
+                "canceled" => __("canceled", __FILE__)
             ],
         ];
 
@@ -6342,6 +7208,2451 @@ class smartthings_translate
             ],
             "statelessWindowShadeLevelStep" => [
                 "stepShadeLevel" => __("Régler les stores", __FILE__)
+            ],
+            "abateachieve62503.statelessAudioMute" => [
+                "muted" => __("muted", __FILE__)
+            ],
+            "abateachieve62503.statelessAudioVolumeDown" => [
+                "volumeDown" => __("volumeDown", __FILE__)
+            ],
+            "abateachieve62503.statelessAudioVolumeUp" => [
+                "volumeUp" => __("volumeUp", __FILE__)
+            ],
+            "abateachieve62503.statelessChannelDown" => [
+                "channelDown" => __("channelDown", __FILE__)
+            ],
+            "abateachieve62503.statelessChannelUp" => [
+                "channelUp" => __("channelUp", __FILE__)
+            ],
+            "absoluteweather46907.languageSupport" => [
+                "language" => __("language", __FILE__),
+                "setLanguage" => __("setLanguage", __FILE__)
+            ],
+            "absoluteweather46907.lock" => [
+                "lock" => __("lock", __FILE__),
+                "setOption" => __("setOption", __FILE__),
+                "unlock" => __("unlock", __FILE__)
+            ],
+            "absoluteweather46907.lockstaterelease" => [
+                "lock" => __("lock", __FILE__),
+                "setLock" => __("setLock", __FILE__)
+            ],
+            "amberpiano10217.bindingInfo" => [
+                "infoText" => __("infoText", __FILE__),
+                "infoHtml" => __("infoHtml", __FILE__)
+            ],
+            "amberpiano10217.cluster" => [
+                "clusterName" => __("clusterName", __FILE__),
+                "clusterId" => __("clusterId", __FILE__),
+                "clusterIdDec" => __("clusterIdDec", __FILE__),
+                "setClusterId" => __("setClusterId", __FILE__)
+            ],
+            "amberpiano10217.controllerStatus" => [
+                "status" => __("Statut", __FILE__),
+                "info" => __("info", __FILE__)
+            ],
+            "amberpiano10217.detectionInterval" => [
+                "detectionInterval" => __("detectionInterval", __FILE__),
+                "setDetectionInterval" => __("setDetectionInterval", __FILE__)
+            ],
+            "amberpiano10217.deviceEui" => [
+                "eui" => __("eui", __FILE__),
+                "setDeviceEui" => __("setDeviceEui", __FILE__)
+            ],
+            "amberpiano10217.deviceinfo" => [
+                "basicHtmlDisable" => __("basicHtmlDisable", __FILE__),
+                "appVersion" => __("appVersion", __FILE__),
+                "zclVersion" => __("zclVersion", __FILE__),
+                "basicHtml" => __("basicHtml", __FILE__),
+                "dashBoardValue" => __("dashBoardValue", __FILE__)
+            ],
+            "amberpiano10217.groupAdd" => [
+                "status" => __("Statut", __FILE__),
+                "add" => __("add", __FILE__),
+                "push" => __("push", __FILE__)
+            ],
+            "amberpiano10217.groupInfo" => [
+                "infoText" => __("infoText", __FILE__),
+                "infoHtml" => __("infoHtml", __FILE__)
+            ],
+            "amberpiano10217.groupRemove" => [
+                "groupId" => __("groupId", __FILE__),
+                "push" => __("push", __FILE__),
+                "remove" => __("remove", __FILE__)
+            ],
+            "amberpiano10217.groupRemoveAll" => [
+                "push" => __("push", __FILE__)
+            ],
+            "amberpiano10217.monitoredApproachDistance" => [
+                "distance" => __("distance", __FILE__),
+                "supportedModes" => __("Modes pris en charge", __FILE__),
+                "setDistance" => __("setDistance", __FILE__)
+            ],
+            "amberpiano10217.object" => [
+                "data" => __("data", __FILE__)
+            ],
+            "amberpiano10217.presenceDetectionStatus" => [
+                "supportedStatuses" => __("supportedStatuses", __FILE__),
+                "presenceStatus" => __("presenceStatus", __FILE__),
+                "setStatus" => __("setStatus", __FILE__)
+            ],
+            "amberpiano10217.sensorDetectionSensitivity" => [
+                "sensitivityMode" => __("sensitivityMode", __FILE__),
+                "supportedModes" => __("Modes pris en charge", __FILE__),
+                "setMode" => __("Régler le mode", __FILE__)
+            ],
+            "amberpiano10217.sensorMonitoringMode" => [
+                "monitoringMode" => __("monitoringMode", __FILE__),
+                "supportedModes" => __("Modes pris en charge", __FILE__),
+                "setModeundirected" => __("setMode undirected", __FILE__),
+                "setModeleft_right" => __("setMode left_right", __FILE__)
+            ],
+            "amberpiano10217.virtualThingType" => [
+                "type" => __("type", __FILE__),
+                "supportedTypes" => __("supportedTypes", __FILE__),
+                "setThingType" => __("setThingType", __FILE__)
+            ],
+            "custom.ocfResourceVersion" => [
+                "ocfResourceUpdatedTime" => __("ocfResourceUpdatedTime", __FILE__),
+                "ocfResourceVersion" => __("ocfResourceVersion", __FILE__)
+            ],
+            "eventflute36860.defaultLevelLocal" => [
+                "levelLocal" => __("levelLocal", __FILE__),
+                "setLevelLocal" => __("setLevelLocal", __FILE__)
+            ],
+            "eventflute36860.ledBarSwitchOff" => [
+                "ledBarOffColor" => __("ledBarOffColor", __FILE__),
+                "ledBarOffLevel" => __("ledBarOffLevel", __FILE__),
+                "setLedBarOffLevel" => __("setLedBarOffLevel", __FILE__),
+                "setLedBarOffColor" => __("setLedBarOffColor", __FILE__)
+            ],
+            "eventflute36860.ledBarSwitchOn" => [
+                "ledBarOnColor" => __("ledBarOnColor", __FILE__),
+                "ledBarOnLevel" => __("ledBarOnLevel", __FILE__),
+                "setLedBarOnLevel" => __("setLedBarOnLevel", __FILE__),
+                "setLedBarOnColor" => __("setLedBarOnColor", __FILE__)
+            ],
+            "eventflute36860.localControl" => [
+                "localControl" => __("localControl", __FILE__),
+                "setLocalControl" => __("setLocalControl", __FILE__)
+            ],
+            "eventflute36860.log" => [
+                "log" => __("log", __FILE__)
+            ],
+            "eventflute36860.notificationAll" => [
+                "notificationLevel" => __("notificationLevel", __FILE__),
+                "notificationEffect" => __("notificationEffect", __FILE__),
+                "notificationColor" => __("notificationColor", __FILE__),
+                "notificationDuration" => __("notificationDuration", __FILE__),
+                "setNotificationLevel" => __("setNotificationLevel", __FILE__),
+                "setNotificationDuration" => __("setNotificationDuration", __FILE__),
+                "setNotificationColor" => __("setNotificationColor", __FILE__),
+                "setNotificationEffect" => __("setNotificationEffect", __FILE__)
+            ],
+            "eventflute36860.notificationLzw31sn" => [
+                "notificationLevel" => __("notificationLevel", __FILE__),
+                "notificationEffect" => __("notificationEffect", __FILE__),
+                "notificationColor" => __("notificationColor", __FILE__),
+                "notificationDuration" => __("notificationDuration", __FILE__),
+                "setNotificationLevel" => __("setNotificationLevel", __FILE__),
+                "setNotificationDuration" => __("setNotificationDuration", __FILE__),
+                "setNotificationColor" => __("setNotificationColor", __FILE__),
+                "setNotificationEffect" => __("setNotificationEffect", __FILE__)
+            ],
+            "eventflute36860.notificationSingle" => [
+                "notificationLevel" => __("notificationLevel", __FILE__),
+                "notificationEffect" => __("notificationEffect", __FILE__),
+                "notificationColor" => __("notificationColor", __FILE__),
+                "notificationDuration" => __("notificationDuration", __FILE__),
+                "notificationNumber" => __("notificationNumber", __FILE__),
+                "setNotificationLevel" => __("setNotificationLevel", __FILE__),
+                "setNotificationDuration" => __("setNotificationDuration", __FILE__),
+                "setNotificationNumber" => __("setNotificationNumber", __FILE__),
+                "setNotificationColor" => __("setNotificationColor", __FILE__),
+                "setNotificationEffect" => __("setNotificationEffect", __FILE__)
+            ],
+            "eventflute36860.remoteControl" => [
+                "remoteControl" => __("remoteControl", __FILE__),
+                "setRemoteControl" => __("setRemoteControl", __FILE__)
+            ],
+            "hca.dryerMode" => [
+                "mode" => __("Mode", __FILE__),
+                "supportedModes" => __("Modes pris en charge", __FILE__),
+                "setMode" => __("Régler le mode", __FILE__)
+            ],
+            "legendabsolute60149.actionbutton2" => [
+                "push" => __("push", __FILE__)
+            ],
+            "legendabsolute60149.atmPressureRateChange" => [
+                "atmPressureRateChange" => __("atmPressureRateChange", __FILE__),
+                "setAtmPressureRateChange" => __("setAtmPressureRateChange", __FILE__)
+            ],
+            "legendabsolute60149.atmosPressure" => [
+                "atmosPressure" => __("atmosPressure", __FILE__),
+                "setAtmosPressure" => __("setAtmosPressure", __FILE__)
+            ],
+            "legendabsolute60149.bellSounds" => [
+                "bellSounds" => __("bellSounds", __FILE__),
+                "setBellSounds" => __("setBellSounds", __FILE__)
+            ],
+            "legendabsolute60149.circadian" => [
+                "circadian" => __("circadian", __FILE__),
+                "setCircadian" => __("setCircadian", __FILE__)
+            ],
+            "legendabsolute60149.colorChangeMode1" => [
+                "colorChangeMode" => __("colorChangeMode", __FILE__),
+                "setColorChangeMode" => __("setColorChangeMode", __FILE__)
+            ],
+            "legendabsolute60149.colorChangeTimer" => [
+                "colorChangeTimer" => __("colorChangeTimer", __FILE__),
+                "setColorChangeTimer" => __("setColorChangeTimer", __FILE__)
+            ],
+            "legendabsolute60149.colorChanging" => [
+                "colorChanging" => __("colorChanging", __FILE__),
+                "setColorChanging" => __("setColorChanging", __FILE__)
+            ],
+            "legendabsolute60149.colorTemperatureSteps" => [
+                "colorTempSteps" => __("colorTempSteps", __FILE__),
+                "setColorTempSteps" => __("setColorTempSteps", __FILE__)
+            ],
+            "legendabsolute60149.commandClass" => [
+                "commandClass" => __("commandClass", __FILE__)
+            ],
+            "legendabsolute60149.createDevice" => [
+                "createDevice" => __("createDevice", __FILE__),
+                "setCreateDevice" => __("setCreateDevice", __FILE__)
+            ],
+            "legendabsolute60149.createDevice2" => [
+                "createDevice" => __("createDevice", __FILE__),
+                "setCreateDevice" => __("setCreateDevice", __FILE__)
+            ],
+            "legendabsolute60149.currentLoop" => [
+                "currentLoop" => __("currentLoop", __FILE__),
+                "setCurrentLoop" => __("setCurrentLoop", __FILE__)
+            ],
+            "legendabsolute60149.currentTimePeriod" => [
+                "currentTimePeriod" => __("currentTimePeriod", __FILE__),
+                "setCurrentTimePeriod" => __("setCurrentTimePeriod", __FILE__)
+            ],
+            "legendabsolute60149.currentTwilight" => [
+                "currentTwilight" => __("currentTwilight", __FILE__),
+                "setCurrentTwilight" => __("setCurrentTwilight", __FILE__)
+            ],
+            "legendabsolute60149.dayLength" => [
+                "dayLength" => __("dayLength", __FILE__),
+                "setDayLength" => __("setDayLength", __FILE__)
+            ],
+            "legendabsolute60149.deviceAssociationType" => [
+                "deviceAssociationType" => __("deviceAssociationType", __FILE__),
+                "setDeviceAssociationType" => __("setDeviceAssociationType", __FILE__)
+            ],
+            "legendabsolute60149.deviceInfo" => [
+                "deviceInfo" => __("deviceInfo", __FILE__),
+                "setDeviceInfo" => __("setDeviceInfo", __FILE__)
+            ],
+            "legendabsolute60149.deviceName" => [
+                "deviceName" => __("deviceName", __FILE__),
+                "setDeviceName" => __("setDeviceName", __FILE__)
+            ],
+            "legendabsolute60149.driverVersion1" => [
+                "driverVersion" => __("driverVersion", __FILE__),
+                "setDriverVersion" => __("setDriverVersion", __FILE__)
+            ],
+            "legendabsolute60149.effectsSetCommand" => [
+                "effectsSetCommand" => __("effectsSetCommand", __FILE__),
+                "setEffectsSetCommand" => __("setEffectsSetCommand", __FILE__)
+            ],
+            "legendabsolute60149.energyReset1" => [
+                "energyReset" => __("energyReset", __FILE__),
+                "setEnergyReset" => __("setEnergyReset", __FILE__)
+            ],
+            "legendabsolute60149.evenOddDay" => [
+                "evenOddDay" => __("evenOddDay", __FILE__),
+                "setEvenOddDay" => __("setEvenOddDay", __FILE__)
+            ],
+            "legendabsolute60149.executeRuleNumber" => [
+                "executeRuleNumber" => __("executeRuleNumber", __FILE__),
+                "setExecuteRuleNumber" => __("setExecuteRuleNumber", __FILE__)
+            ],
+            "legendabsolute60149.fanCyclicMode" => [
+                "fanCyclicMode" => __("fanCyclicMode", __FILE__),
+                "setFanCyclicMode" => __("setFanCyclicMode", __FILE__)
+            ],
+            "legendabsolute60149.fanNextChange" => [
+                "fanNextChange" => __("fanNextChange", __FILE__),
+                "setFanNextChange" => __("setFanNextChange", __FILE__)
+            ],
+            "legendabsolute60149.forcedOnLevel" => [
+                "forcedOnLevel" => __("forcedOnLevel", __FILE__),
+                "setForcedOnLevel" => __("setForcedOnLevel", __FILE__)
+            ],
+            "legendabsolute60149.getGroups" => [
+                "getGroups" => __("getGroups", __FILE__),
+                "setGetGroups" => __("setGetGroups", __FILE__)
+            ],
+            "legendabsolute60149.groupCommandOption" => [
+                "groupCommandOption" => __("groupCommandOption", __FILE__),
+                "setGroupCommandOption" => __("setGroupCommandOption", __FILE__)
+            ],
+            "legendabsolute60149.groupNumber" => [
+                "groupNumber" => __("groupNumber", __FILE__),
+                "setGroupNumber" => __("setGroupNumber", __FILE__)
+            ],
+            "legendabsolute60149.hueSteps" => [
+                "hueSteps" => __("hueSteps", __FILE__),
+                "setHueSteps" => __("setHueSteps", __FILE__)
+            ],
+            "legendabsolute60149.humidityCondition" => [
+                "humidityCondition" => __("humidityCondition", __FILE__),
+                "setHumidityCondition" => __("setHumidityCondition", __FILE__)
+            ],
+            "legendabsolute60149.humidityTarget" => [
+                "humidityTarget" => __("humidityTarget", __FILE__),
+                "setHumidityTarget" => __("setHumidityTarget", __FILE__)
+            ],
+            "legendabsolute60149.infoPanel" => [
+                "infoPanel" => __("infoPanel", __FILE__),
+                "setInfoPanel" => __("setInfoPanel", __FILE__)
+            ],
+            "legendabsolute60149.levelSteps" => [
+                "levelSteps" => __("levelSteps", __FILE__),
+                "setLevelSteps" => __("setLevelSteps", __FILE__)
+            ],
+            "legendabsolute60149.localDate" => [
+                "localDate" => __("localDate", __FILE__),
+                "setLocalDate" => __("setLocalDate", __FILE__)
+            ],
+            "legendabsolute60149.localDateOne" => [
+                "localDateOne" => __("localDateOne", __FILE__),
+                "setLocalDateOne" => __("setLocalDateOne", __FILE__)
+            ],
+            "legendabsolute60149.localDateTwo1" => [
+                "localDateTwo" => __("localDateTwo", __FILE__),
+                "setLocalDateTwo" => __("setLocalDateTwo", __FILE__)
+            ],
+            "legendabsolute60149.localDay" => [
+                "localDay" => __("localDay", __FILE__),
+                "setLocalDay" => __("setLocalDay", __FILE__)
+            ],
+            "legendabsolute60149.localDayTwo" => [
+                "localDayTwo" => __("localDayTwo", __FILE__),
+                "setLocalDayTwo" => __("setLocalDayTwo", __FILE__)
+            ],
+            "legendabsolute60149.localHour" => [
+                "localHour" => __("localHour", __FILE__),
+                "setLocalHour" => __("setLocalHour", __FILE__)
+            ],
+            "legendabsolute60149.localHourOffset" => [
+                "localHourOffset" => __("localHourOffset", __FILE__),
+                "setLocalHourOffset" => __("setLocalHourOffset", __FILE__)
+            ],
+            "legendabsolute60149.localHourTwo" => [
+                "localHourTwo" => __("localHourTwo", __FILE__),
+                "setLocalHourTwo" => __("setLocalHourTwo", __FILE__)
+            ],
+            "legendabsolute60149.localMonth" => [
+                "localMonth" => __("localMonth", __FILE__),
+                "setLocalMonth" => __("setLocalMonth", __FILE__)
+            ],
+            "legendabsolute60149.localMonthDayOne" => [
+                "localMonthDayOne" => __("localMonthDayOne", __FILE__),
+                "setLocalMonthDayOne" => __("setLocalMonthDayOne", __FILE__)
+            ],
+            "legendabsolute60149.localMonthDayTwo" => [
+                "localMonthDayTwo" => __("localMonthDayTwo", __FILE__),
+                "setLocalMonthDayTwo" => __("setLocalMonthDayTwo", __FILE__)
+            ],
+            "legendabsolute60149.localMonthTwo" => [
+                "localMonthTwo" => __("localMonthTwo", __FILE__),
+                "setLocalMonthTwo" => __("setLocalMonthTwo", __FILE__)
+            ],
+            "legendabsolute60149.localWeekDay" => [
+                "localWeekDay" => __("localWeekDay", __FILE__),
+                "setLocalWeekDay" => __("setLocalWeekDay", __FILE__)
+            ],
+            "legendabsolute60149.localYear" => [
+                "localYear" => __("localYear", __FILE__),
+                "setLocalYear" => __("setLocalYear", __FILE__)
+            ],
+            "legendabsolute60149.loopsNumber" => [
+                "loopsNumber" => __("loopsNumber", __FILE__),
+                "setLoopsNumber" => __("setLoopsNumber", __FILE__)
+            ],
+            "legendabsolute60149.manufacturer" => [
+                "manufacturer" => __("manufacturer", __FILE__),
+                "setManufacturer" => __("setManufacturer", __FILE__)
+            ],
+            "legendabsolute60149.mirrorGroupFunction" => [
+                "mirrorGroupFunction" => __("mirrorGroupFunction", __FILE__),
+                "setMirrorGroupFunction" => __("setMirrorGroupFunction", __FILE__)
+            ],
+            "legendabsolute60149.mirrorIn" => [
+                "mirrorIn" => __("mirrorIn", __FILE__),
+                "setMirrorIn" => __("setMirrorIn", __FILE__)
+            ],
+            "legendabsolute60149.mirrorOut" => [
+                "mirrorOut" => __("mirrorOut", __FILE__),
+                "setMirrorOut" => __("setMirrorOut", __FILE__)
+            ],
+            "legendabsolute60149.motionSensorEnable" => [
+                "motionSensorEnable" => __("motionSensorEnable", __FILE__),
+                "setMotionSensorEnable" => __("setMotionSensorEnable", __FILE__)
+            ],
+            "legendabsolute60149.nodeEndPoint" => [
+                "nodeEndPoint" => __("nodeEndPoint", __FILE__),
+                "setNodeEndPoint" => __("setNodeEndPoint", __FILE__)
+            ],
+            "legendabsolute60149.nodeToWriteHex" => [
+                "nodeToWrite" => __("nodeToWrite", __FILE__),
+                "setNodeToWrite" => __("setNodeToWrite", __FILE__)
+            ],
+            "legendabsolute60149.parameterStart" => [
+                "parameterStart" => __("parameterStart", __FILE__),
+                "setParameterStart" => __("setParameterStart", __FILE__)
+            ],
+            "legendabsolute60149.parameterend" => [
+                "parameterEnd" => __("parameterEnd", __FILE__),
+                "setParameterEnd" => __("setParameterEnd", __FILE__)
+            ],
+            "legendabsolute60149.productId" => [
+                "productId" => __("productId", __FILE__),
+                "setProductId" => __("setProductId", __FILE__)
+            ],
+            "legendabsolute60149.productType" => [
+                "productType" => __("productType", __FILE__),
+                "setProductType" => __("setProductType", __FILE__)
+            ],
+            "legendabsolute60149.progressiveOff1" => [
+                "progOff" => __("progOff", __FILE__),
+                "setProgOff" => __("setProgOff", __FILE__)
+            ],
+            "legendabsolute60149.progressiveOn1" => [
+                "progOn" => __("progOn", __FILE__),
+                "setProgOn" => __("setProgOn", __FILE__)
+            ],
+            "legendabsolute60149.randomMaximumTimer" => [
+                "randomMaximumTimer" => __("randomMaximumTimer", __FILE__),
+                "setRandomMaximumTimer" => __("setRandomMaximumTimer", __FILE__)
+            ],
+            "legendabsolute60149.randomMinimumTimer" => [
+                "randomMinimumTimer" => __("randomMinimumTimer", __FILE__),
+                "setRandomMinimumTimer" => __("setRandomMinimumTimer", __FILE__)
+            ],
+            "legendabsolute60149.randomNextStep" => [
+                "randomNext" => __("randomNext", __FILE__),
+                "setRandomNext" => __("setRandomNext", __FILE__)
+            ],
+            "legendabsolute60149.randomNextStep2" => [
+                "randomNext" => __("randomNext", __FILE__),
+                "setRandomNext" => __("setRandomNext", __FILE__)
+            ],
+            "legendabsolute60149.randomOnOff1" => [
+                "randomOnOff" => __("randomOnOff", __FILE__),
+                "setRandomOnOff" => __("setRandomOnOff", __FILE__)
+            ],
+            "legendabsolute60149.randomOnOff2" => [
+                "randomOnOff" => __("randomOnOff", __FILE__),
+                "setRandomOnOff" => __("setRandomOnOff", __FILE__)
+            ],
+            "legendabsolute60149.resetbutton" => [
+                "push" => __("push", __FILE__)
+            ],
+            "legendabsolute60149.signalMetrics" => [
+                "signalMetrics" => __("signalMetrics", __FILE__),
+                "setSignalMetrics" => __("setSignalMetrics", __FILE__)
+            ],
+            "legendabsolute60149.sirenOrBellActive" => [
+                "sirenOrBellActive" => __("sirenOrBellActive", __FILE__),
+                "setSirenOrBellActive" => __("setSirenOrBellActive", __FILE__)
+            ],
+            "legendabsolute60149.sirenSounds" => [
+                "sirenSounds" => __("sirenSounds", __FILE__),
+                "setSirenSounds" => __("setSirenSounds", __FILE__)
+            ],
+            "legendabsolute60149.sunAzimuthAngle" => [
+                "sunAzimuthAngle" => __("sunAzimuthAngle", __FILE__),
+                "setSunAzimuthAngle" => __("setSunAzimuthAngle", __FILE__)
+            ],
+            "legendabsolute60149.sunElevationAngle" => [
+                "sunElevationAngle" => __("sunElevationAngle", __FILE__),
+                "setSunElevationAngle" => __("setSunElevationAngle", __FILE__)
+            ],
+            "legendabsolute60149.sunRise" => [
+                "sunRise" => __("sunRise", __FILE__),
+                "setSunRise" => __("setSunRise", __FILE__)
+            ],
+            "legendabsolute60149.sunRiseOffset1" => [
+                "sunRiseOffset" => __("sunRiseOffset", __FILE__),
+                "setSunRiseOffset" => __("setSunRiseOffset", __FILE__)
+            ],
+            "legendabsolute60149.sunSet" => [
+                "sunSet" => __("sunSet", __FILE__),
+                "setSunSet" => __("setSunSet", __FILE__)
+            ],
+            "legendabsolute60149.sunSetOffset1" => [
+                "sunSetOffset" => __("sunSetOffset", __FILE__),
+                "setSunSetOffset" => __("setSunSetOffset", __FILE__)
+            ],
+            "legendabsolute60149.switchAllOnOff1" => [
+                "switchAllOnOff" => __("switchAllOnOff", __FILE__),
+                "setSwitchAllOnOff" => __("setSwitchAllOnOff", __FILE__)
+            ],
+            "legendabsolute60149.tempCondition2" => [
+                "tempCondition" => __("tempCondition", __FILE__),
+                "setTempCondition" => __("setTempCondition", __FILE__)
+            ],
+            "legendabsolute60149.tempTarget" => [
+                "tempTarget" => __("tempTarget", __FILE__),
+                "setTempTarget" => __("setTempTarget", __FILE__)
+            ],
+            "legendabsolute60149.thermostatLocked" => [
+                "thermostatLocked" => __("thermostatLocked", __FILE__),
+                "setThermostatLocked" => __("setThermostatLocked", __FILE__)
+            ],
+            "legendabsolute60149.timerNextChange" => [
+                "timerNextChange" => __("timerNextChange", __FILE__),
+                "setTimerNextChange" => __("setTimerNextChange", __FILE__)
+            ],
+            "legendabsolute60149.timerSeconds" => [
+                "timerSeconds" => __("timerSeconds", __FILE__),
+                "setTimerSeconds" => __("setTimerSeconds", __FILE__)
+            ],
+            "legendabsolute60149.timerType" => [
+                "timerType" => __("timerType", __FILE__),
+                "setTimerType" => __("setTimerType", __FILE__)
+            ],
+            "mirrorhappy40050.copperWaterMeter" => [
+                "energyUsageDay" => __("energyUsageDay", __FILE__),
+                "energyUsageMonth" => __("energyUsageMonth", __FILE__),
+                "powerCurrent" => __("powerCurrent", __FILE__)
+            ],
+            "musicahead43206.powermode" => [
+                "pmode" => __("pmode", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "on" => __("Allumer", __FILE__)
+            ],
+            "musicahead43206.snooze" => [
+                "snooze" => __("snooze", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "on" => __("Allumer", __FILE__)
+            ],
+            "musicahead43206.stage" => [
+                "stage" => __("stage", __FILE__),
+                "setStage" => __("setStage", __FILE__)
+            ],
+            "orangebrook39927.hueAlerts" => [
+                "supportedAlerts" => __("supportedAlerts", __FILE__),
+                "apply" => __("apply", __FILE__)
+            ],
+            "orangebrook39927.hueBridge" => [
+                "status" => __("Statut", __FILE__),
+                "disconnect" => __("disconnect", __FILE__),
+                "link" => __("link", __FILE__),
+                "connect" => __("connect", __FILE__)
+            ],
+            "orangebrook39927.hueDiscovery" => [
+                "mode" => __("Mode", __FILE__),
+                "supportedModes" => __("Modes pris en charge", __FILE__),
+                "discover" => __("discover", __FILE__)
+            ],
+            "orangebrook39927.hueGeofence" => [
+                "updateaway" => __("update away", __FILE__),
+                "updatehome" => __("update home", __FILE__),
+                "remove" => __("remove", __FILE__)
+            ],
+            "orangebrook39927.hueGroup" => [
+                "supportsDimming" => __("supportsDimming", __FILE__),
+                "supportsColorTemperature" => __("supportsColorTemperature", __FILE__),
+                "supportsOn" => __("supportsOn", __FILE__),
+                "supportsColor" => __("supportsColor", __FILE__)
+            ],
+            "orangebrook39927.virtualFactory" => [
+                "supportedModels" => __("supportedModels", __FILE__),
+                "model" => __("model", __FILE__),
+                "build" => __("build", __FILE__)
+            ],
+            "orangebrook39927.virtualInventory" => [
+                "count" => __("count", __FILE__)
+            ],
+            "partyvoice23922.add2" => [
+                "push" => __("push", __FILE__)
+            ],
+            "partyvoice23922.amperage" => [
+                "amperage" => __("amperage", __FILE__)
+            ],
+            "partyvoice23922.apiwebrequest" => [
+                "POST" => __("POST", __FILE__),
+                "GET" => __("GET", __FILE__)
+            ],
+            "partyvoice23922.barometer2" => [
+                "pressure" => __("pressure", __FILE__)
+            ],
+            "partyvoice23922.castmediacontrol" => [
+                "castControl" => __("castControl", __FILE__),
+                "setControl" => __("setControl", __FILE__)
+            ],
+            "partyvoice23922.closeduration" => [
+                "closeduration" => __("closeduration", __FILE__),
+                "setClose" => __("setClose", __FILE__)
+            ],
+            "partyvoice23922.cloudcover" => [
+                "cloudcover" => __("cloudcover", __FILE__)
+            ],
+            "partyvoice23922.count" => [
+                "count" => __("count", __FILE__)
+            ],
+            "partyvoice23922.createanother" => [
+                "push" => __("push", __FILE__)
+            ],
+            "partyvoice23922.createdev8" => [
+                "deviceType" => __("deviceType", __FILE__),
+                "setDeviceType" => __("setDeviceType", __FILE__)
+            ],
+            "partyvoice23922.createhttpdev2b" => [
+                "deviceType" => __("deviceType", __FILE__),
+                "setDeviceType" => __("setDeviceType", __FILE__)
+            ],
+            "partyvoice23922.createmqttdev9" => [
+                "deviceType" => __("deviceType", __FILE__),
+                "setDeviceType" => __("setDeviceType", __FILE__)
+            ],
+            "partyvoice23922.createqty" => [
+                "createQty" => __("createQty", __FILE__),
+                "setCreateQty" => __("setCreateQty", __FILE__)
+            ],
+            "partyvoice23922.duration2" => [
+                "duration" => __("duration", __FILE__)
+            ],
+            "partyvoice23922.errorsensor" => [
+                "errorstatus" => __("errorstatus", __FILE__)
+            ],
+            "partyvoice23922.errorstatus" => [
+                "errorstatus" => __("errorstatus", __FILE__)
+            ],
+            "partyvoice23922.errorstatuscv" => [
+                "errorstatus" => __("errorstatus", __FILE__)
+            ],
+            "partyvoice23922.httpcode" => [
+                "httpcode" => __("httpcode", __FILE__)
+            ],
+            "partyvoice23922.httpresponse" => [
+                "response" => __("response", __FILE__)
+            ],
+            "partyvoice23922.infotable" => [
+                "info" => __("info", __FILE__)
+            ],
+            "partyvoice23922.inputpercent" => [
+                "percent" => __("percent", __FILE__)
+            ],
+            "partyvoice23922.inputstate" => [
+                "state" => __("État", __FILE__)
+            ],
+            "partyvoice23922.inventory8" => [
+                "inventory" => __("inventory", __FILE__),
+                "setInventory" => __("setInventory", __FILE__)
+            ],
+            "partyvoice23922.keynumvalue" => [
+                "keynumvalue" => __("keynumvalue", __FILE__)
+            ],
+            "partyvoice23922.keyvalue2" => [
+                "keyvalue" => __("keyvalue", __FILE__)
+            ],
+            "partyvoice23922.location" => [
+                "location" => __("location", __FILE__),
+                "setLoc" => __("setLoc", __FILE__)
+            ],
+            "partyvoice23922.mediasubtitle" => [
+                "subtitle" => __("subtitle", __FILE__)
+            ],
+            "partyvoice23922.mediatitle" => [
+                "title" => __("title", __FILE__)
+            ],
+            "partyvoice23922.mqttpublish" => [
+                "publish" => __("publish", __FILE__)
+            ],
+            "partyvoice23922.nameinput" => [
+                "nameText" => __("nameText", __FILE__),
+                "setInput" => __("setInput", __FILE__)
+            ],
+            "partyvoice23922.onvifinfo" => [
+                "info" => __("info", __FILE__)
+            ],
+            "partyvoice23922.onvifstatus" => [
+                "status" => __("Statut", __FILE__)
+            ],
+            "partyvoice23922.openduration" => [
+                "openduration" => __("openduration", __FILE__),
+                "setOpen" => __("setOpen", __FILE__)
+            ],
+            "partyvoice23922.powerfactor2" => [
+                "powerfactor" => __("powerfactor", __FILE__)
+            ],
+            "partyvoice23922.precipprob" => [
+                "probability" => __("probability", __FILE__)
+            ],
+            "partyvoice23922.preciprate" => [
+                "precip" => __("precip", __FILE__)
+            ],
+            "partyvoice23922.reactivepower" => [
+                "reactive" => __("reactive", __FILE__)
+            ],
+            "partyvoice23922.refresh" => [
+                "push" => __("push", __FILE__)
+            ],
+            "partyvoice23922.resetalt" => [
+                "push" => __("push", __FILE__)
+            ],
+            "partyvoice23922.resetselect" => [
+                "cmdSelect" => __("cmdSelect", __FILE__),
+                "setSelect" => __("setSelect", __FILE__)
+            ],
+            "partyvoice23922.rokucurrentapp" => [
+                "currentApp" => __("currentApp", __FILE__)
+            ],
+            "partyvoice23922.rokukeys2" => [
+                "rokuKey" => __("rokuKey", __FILE__),
+                "selectKey" => __("selectKey", __FILE__)
+            ],
+            "partyvoice23922.rokumediastatus" => [
+                "mediaStatus" => __("mediaStatus", __FILE__)
+            ],
+            "partyvoice23922.rokupower" => [
+                "powerSwitch" => __("powerSwitch", __FILE__),
+                "powerOn" => __("powerOn", __FILE__),
+                "powerOff" => __("powerOff", __FILE__),
+                "setPowerOn" => __("setPower On", __FILE__),
+                "setPowerOff" => __("setPower Off", __FILE__)
+            ],
+            "partyvoice23922.rokutvkeys2" => [
+                "rokuTVKey" => __("rokuTVKey", __FILE__),
+                "selectTVKey" => __("selectTVKey", __FILE__)
+            ],
+            "partyvoice23922.setilluminance" => [
+                "illumvalue" => __("illumvalue", __FILE__),
+                "setIllum" => __("setIllum", __FILE__)
+            ],
+            "partyvoice23922.shadepause" => [
+                "push" => __("push", __FILE__)
+            ],
+            "partyvoice23922.shellydevs4" => [
+                "deviceType" => __("deviceType", __FILE__),
+                "setDeviceType" => __("setDeviceType", __FILE__)
+            ],
+            "partyvoice23922.statefield2" => [
+                "text" => __("text", __FILE__)
+            ],
+            "partyvoice23922.status" => [
+                "status" => __("Statut", __FILE__)
+            ],
+            "partyvoice23922.subtract2" => [
+                "push" => __("push", __FILE__)
+            ],
+            "partyvoice23922.summary" => [
+                "summary" => __("summary", __FILE__)
+            ],
+            "partyvoice23922.tempmax" => [
+                "maxtemp" => __("maxtemp", __FILE__)
+            ],
+            "partyvoice23922.tempmin" => [
+                "mintemp" => __("mintemp", __FILE__)
+            ],
+            "partyvoice23922.textfield" => [
+                "text" => __("text", __FILE__)
+            ],
+            "partyvoice23922.topiclist" => [
+                "topiclist" => __("topiclist", __FILE__)
+            ],
+            "partyvoice23922.tvchannel" => [
+                "tvchannel" => __("tvchannel", __FILE__)
+            ],
+            "partyvoice23922.vhumidityset" => [
+                "vhumidity" => __("vhumidity", __FILE__),
+                "setvHumidity" => __("setvHumidity", __FILE__)
+            ],
+            "partyvoice23922.volumedown" => [
+                "push" => __("push", __FILE__)
+            ],
+            "partyvoice23922.volumeup" => [
+                "push" => __("push", __FILE__)
+            ],
+            "partyvoice23922.vtempset" => [
+                "vtemp" => __("vtemp", __FILE__),
+                "setvTemp" => __("setvTemp", __FILE__)
+            ],
+            "partyvoice23922.wattage4" => [
+                "watts" => __("watts", __FILE__),
+                "setWatts" => __("setWatts", __FILE__)
+            ],
+            "partyvoice23922.webrequest" => [
+                "POST" => __("POST", __FILE__),
+                "GET" => __("GET", __FILE__)
+            ],
+            "partyvoice23922.webrequestselect" => [
+                "selection" => __("selection", __FILE__),
+                "setSelection" => __("setSelection", __FILE__)
+            ],
+            "partyvoice23922.winddirdeg" => [
+                "winddeg" => __("winddeg", __FILE__)
+            ],
+            "partyvoice23922.winddirection2" => [
+                "direction" => __("direction", __FILE__)
+            ],
+            "partyvoice23922.windgust" => [
+                "windgust" => __("windgust", __FILE__)
+            ],
+            "partyvoice23922.windspeed5" => [
+                "wSpeed" => __("wSpeed", __FILE__)
+            ],
+            "partyvoice23922.wledeffectmode2" => [
+                "effectMode" => __("effectMode", __FILE__),
+                "setEffectMode" => __("setEffectMode", __FILE__)
+            ],
+            "platemusic11009.amperageMeasurement" => [
+                "amperage" => __("amperage", __FILE__)
+            ],
+            "platemusic11009.associationGroupFour" => [
+                "associationGroupFour" => __("associationGroupFour", __FILE__)
+            ],
+            "platemusic11009.associationGroupThree" => [
+                "associationGroupThree" => __("associationGroupThree", __FILE__)
+            ],
+            "platemusic11009.associationGroupTwo" => [
+                "associationGroupTwo" => __("associationGroupTwo", __FILE__)
+            ],
+            "platemusic11009.basicSetAssociationGroup" => [
+                "basicSetAssociationGroup" => __("basicSetAssociationGroup", __FILE__)
+            ],
+            "platemusic11009.deviceNetworkId" => [
+                "deviceNetworkId" => __("deviceNetworkId", __FILE__)
+            ],
+            "platemusic11009.firmware" => [
+                "firmwareVersion" => __("firmwareVersion", __FILE__)
+            ],
+            "platemusic11009.hsLedMode" => [
+                "ledMode" => __("ledMode", __FILE__),
+                "setLedModenormal" => __("setLedMode normal", __FILE__),
+                "setLedModestatus" => __("setLedMode status", __FILE__)
+            ],
+            "platemusic11009.hsNormalLedColor" => [
+                "normalLedColor" => __("normalLedColor", __FILE__),
+                "setNormalLedColor" => __("setNormalLedColor", __FILE__)
+            ],
+            "platemusic11009.hsStatusLedBlinkingColor" => [
+                "statusLedColor" => __("statusLedColor", __FILE__),
+                "setStatusLedColor" => __("setStatusLedColor", __FILE__)
+            ],
+            "platemusic11009.hsStatusLedBlinkingFreq" => [
+                "statusLedBlinkingFreq" => __("statusLedBlinkingFreq", __FILE__),
+                "setStatusLedBlinkingFreq" => __("setStatusLedBlinkingFreq", __FILE__)
+            ],
+            "platemusic11009.hsStatusLedFiveColor" => [
+                "statusLedFiveColor" => __("statusLedFiveColor", __FILE__),
+                "setStatusLedFiveColor" => __("setStatusLedFiveColor", __FILE__)
+            ],
+            "platemusic11009.hsStatusLedFourColor" => [
+                "statusLedFourColor" => __("statusLedFourColor", __FILE__),
+                "setStatusLedFourColor" => __("setStatusLedFourColor", __FILE__)
+            ],
+            "platemusic11009.hsStatusLedOneColor" => [
+                "statusLedOneColor" => __("statusLedOneColor", __FILE__),
+                "setStatusLedOneColor" => __("setStatusLedOneColor", __FILE__)
+            ],
+            "platemusic11009.hsStatusLedSevenColor" => [
+                "statusLedSevenColor" => __("statusLedSevenColor", __FILE__),
+                "setStatusLedSevenColor" => __("setStatusLedSevenColor", __FILE__)
+            ],
+            "platemusic11009.hsStatusLedSixColor" => [
+                "statusLedSixColor" => __("statusLedSixColor", __FILE__),
+                "setStatusLedSixColor" => __("setStatusLedSixColor", __FILE__)
+            ],
+            "platemusic11009.hsStatusLedThreeColor" => [
+                "statusLedThreeColor" => __("statusLedThreeColor", __FILE__),
+                "setStatusLedThreeColor" => __("setStatusLedThreeColor", __FILE__)
+            ],
+            "platemusic11009.hsStatusLedTwoColor" => [
+                "statusLedTwoColor" => __("statusLedTwoColor", __FILE__),
+                "setStatusLedTwoColor" => __("setStatusLedTwoColor", __FILE__)
+            ],
+            "platemusic11009.humidityAlarm" => [
+                "humidityAlarm" => __("humidityAlarm", __FILE__)
+            ],
+            "platemusic11009.syncStatus" => [
+                "syncStatus" => __("syncStatus", __FILE__)
+            ],
+            "platemusic11009.temperatureHumiditySensor" => [
+                "temperatureHumidity" => __("temperatureHumidity", __FILE__)
+            ],
+            "platemusic11009.zoozLedBrightness" => [
+                "ledBrightness" => __("ledBrightness", __FILE__),
+                "setLedBrightness" => __("setLedBrightness", __FILE__)
+            ],
+            "platemusic11009.zoozLedColor" => [
+                "ledColor" => __("ledColor", __FILE__),
+                "setLedColor" => __("setLedColor", __FILE__)
+            ],
+            "platemusic11009.zoozLedColor2" => [
+                "ledColor" => __("ledColor", __FILE__),
+                "setLedColor" => __("setLedColor", __FILE__)
+            ],
+            "platemusic11009.zoozLedMode" => [
+                "ledMode" => __("ledMode", __FILE__),
+                "setLedMode" => __("setLedMode", __FILE__)
+            ],
+            "platinummassive43262.autoLock" => [
+                "autoLock" => __("autoLock", __FILE__),
+                "autolock" => __("autolock", __FILE__),
+                "off" => __("Éteindre", __FILE__)
+            ],
+            "platinummassive43262.homeButton" => [
+                "home" => __("home", __FILE__)
+            ],
+            "platinummassive43262.jascoDefaultLevel" => [
+                "defaultLevel" => __("defaultLevel", __FILE__),
+                "setDefaultLevel" => __("setDefaultLevel", __FILE__)
+            ],
+            "platinummassive43262.jascoLightSensing" => [
+                "lightSensing" => __("lightSensing", __FILE__),
+                "setLightSensing" => __("setLightSensing", __FILE__)
+            ],
+            "platinummassive43262.jascoMotionSensitivity" => [
+                "motionSensitivity" => __("motionSensitivity", __FILE__),
+                "setMotionSensitivity" => __("setMotionSensitivity", __FILE__)
+            ],
+            "platinummassive43262.jascoOperationMode" => [
+                "operationMode" => __("operationMode", __FILE__),
+                "setOperationMode" => __("setOperationMode", __FILE__)
+            ],
+            "platinummassive43262.jascoTimeoutDuration" => [
+                "timeoutDuration" => __("timeoutDuration", __FILE__),
+                "setTimeoutDuration" => __("setTimeoutDuration", __FILE__)
+            ],
+            "platinummassive43262.keypadBeep" => [
+                "keypadBeep" => __("keypadBeep", __FILE__),
+                "beep" => __("beep", __FILE__),
+                "off" => __("Éteindre", __FILE__)
+            ],
+            "platinummassive43262.lockAndLeave" => [
+                "lockAndLeave" => __("lockAndLeave", __FILE__),
+                "lockandleave" => __("lockandleave", __FILE__),
+                "off" => __("Éteindre", __FILE__)
+            ],
+            "platinummassive43262.onkyoInputSource" => [
+                "supportedInputSources" => __("supportedInputSources", __FILE__),
+                "inputSource" => __("inputSource", __FILE__),
+                "setInputSource" => __("setInputSource", __FILE__)
+            ],
+            "platinummassive43262.onkyoRawCommand" => [
+                "sendCommand" => __("sendCommand", __FILE__)
+            ],
+            "platinummassive43262.pictureMute" => [
+                "pictureMute" => __("pictureMute", __FILE__),
+                "setMutemuted" => __("setMute muted", __FILE__),
+                "setMuteunmuted" => __("setMute unmuted", __FILE__),
+                "mute" => __("mute", __FILE__),
+                "unmute" => __("unmute", __FILE__)
+            ],
+            "platinummassive43262.schlageInteriorButton" => [
+                "interiorButton" => __("interiorButton", __FILE__),
+                "disable" => __("disable", __FILE__),
+                "enable" => __("enable", __FILE__)
+            ],
+            "platinummassive43262.schlageLockAlarm" => [
+                "alarmMode" => __("alarmMode", __FILE__),
+                "activitySensitivity" => __("activitySensitivity", __FILE__),
+                "forcedEntrySensitivity" => __("forcedEntrySensitivity", __FILE__),
+                "tamperSensitivity" => __("tamperSensitivity", __FILE__),
+                "tamper" => __("tamper", __FILE__),
+                "setForcedSensitivity" => __("setForcedSensitivity", __FILE__),
+                "activity" => __("activity", __FILE__),
+                "setAlarmMode" => __("setAlarmMode", __FILE__),
+                "setActivitySensitivity" => __("setActivitySensitivity", __FILE__),
+                "setTamperSensitivity" => __("setTamperSensitivity", __FILE__),
+                "forcedentry" => __("forcedentry", __FILE__),
+                "off" => __("Éteindre", __FILE__)
+            ],
+            "platinummassive43262.statusMessage" => [
+                "statusMessage" => __("statusMessage", __FILE__)
+            ],
+            "platinummassive43262.tvChannel" => [
+                "tvChannel" => __("tvChannel", __FILE__),
+                "channelDown" => __("channelDown", __FILE__),
+                "setTvChannel" => __("setTvChannel", __FILE__),
+                "channelUp" => __("channelUp", __FILE__)
+            ],
+            "platinummassive43262.unlockCodeName" => [
+                "unlockCodeName" => __("unlockCodeName", __FILE__)
+            ],
+            "platinummassive43262.vacationMode" => [
+                "vacationMode" => __("vacationMode", __FILE__),
+                "vacation" => __("vacation", __FILE__),
+                "off" => __("Éteindre", __FILE__)
+            ],
+            "rboyapps.lockAudio" => [
+                "audio" => __("audio", __FILE__),
+                "disableAudio" => __("disableAudio", __FILE__),
+                "enableAudio" => __("enableAudio", __FILE__),
+                "setAudioenabled" => __("setAudio enabled", __FILE__),
+                "setAudiodisabled" => __("setAudio disabled", __FILE__)
+            ],
+            "rboyapps.lockAutolock" => [
+                "autolock" => __("autolock", __FILE__),
+                "setAutolockenabled" => __("setAutolock enabled", __FILE__),
+                "setAutolockdisabled" => __("setAutolock disabled", __FILE__),
+                "disableAutolock" => __("disableAutolock", __FILE__),
+                "enableAutolock" => __("enableAutolock", __FILE__)
+            ],
+            "rboyapps.lockExtended" => [
+                "lockStatus" => __("lockStatus", __FILE__),
+                "lockType" => __("lockType", __FILE__),
+                "invalidCode" => __("invalidCode", __FILE__),
+                "userName" => __("userName", __FILE__),
+                "userId" => __("userId", __FILE__),
+                "userCode" => __("userCode", __FILE__)
+            ],
+            "rboyapps.lockKeypad" => [
+                "keypad" => __("keypad", __FILE__),
+                "disableKeypad" => __("disableKeypad", __FILE__),
+                "setKeypadenabled" => __("setKeypad enabled", __FILE__),
+                "setKeypaddisabled" => __("setKeypad disabled", __FILE__),
+                "enableKeypad" => __("enableKeypad", __FILE__)
+            ],
+            "rboyapps.lockOneTouchLock" => [
+                "onetouchlock" => __("onetouchlock", __FILE__),
+                "setOneTouchLockenabled" => __("setOneTouchLock enabled", __FILE__),
+                "setOneTouchLockdisabled" => __("setOneTouchLock disabled", __FILE__),
+                "enableOneTouchLock" => __("enableOneTouchLock", __FILE__),
+                "disableOneTouchLock" => __("disableOneTouchLock", __FILE__)
+            ],
+            "rboyapps.lockTamper" => [
+                "alarm" => __("alarm", __FILE__),
+                "alarmToggle" => __("alarmToggle", __FILE__),
+                "setAlarm" => __("setAlarm", __FILE__)
+            ],
+            "rboyapps.lockTamperSensitivity" => [
+                "sensitive" => __("sensitive", __FILE__),
+                "setSensitivity" => __("setSensitivity", __FILE__),
+                "sensitiveToggle" => __("sensitiveToggle", __FILE__)
+            ],
+            "rivertalent14263.adaptiveEnergyUsageState" => [
+                "stormWatchEnabled" => __("stormWatchEnabled", __FILE__),
+                "stormWatchActive" => __("stormWatchActive", __FILE__),
+                "gridStatusSupport" => __("gridStatusSupport", __FILE__),
+                "stormWatchSupport" => __("stormWatchSupport", __FILE__),
+                "energyUsageState" => __("energyUsageState", __FILE__),
+                "gridStatusStatus" => __("gridStatusStatus", __FILE__)
+            ],
+            "rivertalent14263.batchGasConsumptionReport" => [
+                "gasConsumptions" => __("gasConsumptions", __FILE__)
+            ],
+            "rivertalent14263.batchPowerConsumptionReport" => [
+                "powerConsumptions" => __("powerConsumptions", __FILE__)
+            ],
+            "rivertalent14263.energyMeterProperties" => [
+                "supportTouEventNotification" => __("supportTouEventNotification", __FILE__),
+                "hasTodayUsage" => __("hasTodayUsage", __FILE__),
+                "touEventNotification" => __("touEventNotification", __FILE__),
+                "hasCost" => __("hasCost", __FILE__),
+                "tariffProvider" => __("tariffProvider", __FILE__),
+                "hasTotalUsage" => __("hasTotalUsage", __FILE__),
+                "measureInterval" => __("measureInterval", __FILE__),
+                "rateType" => __("rateType", __FILE__),
+                "hasFromGrid" => __("hasFromGrid", __FILE__),
+                "tariffName" => __("tariffName", __FILE__),
+                "dateStarted" => __("dateStarted", __FILE__),
+                "supportTouInfo" => __("supportTouInfo", __FILE__),
+                "touInfo" => __("touInfo", __FILE__),
+                "hasToGrid" => __("hasToGrid", __FILE__),
+                "serviceMessage" => __("serviceMessage", __FILE__),
+                "meteringDate" => __("meteringDate", __FILE__),
+                "setMeteringDate" => __("setMeteringDate", __FILE__),
+                "setServiceMessage" => __("setServiceMessage", __FILE__)
+            ],
+            "rivertalent14263.gasConsumptionReport" => [
+                "gasConsumption" => __("gasConsumption", __FILE__)
+            ],
+            "safe.panicButton" => [
+                "serviceProvider" => __("serviceProvider", __FILE__),
+                "status" => __("Statut", __FILE__)
+            ],
+            "safe.users" => [
+                "users" => __("users", __FILE__)
+            ],
+            "samsungce.absenceDetection" => [
+                "supportedAbsencePeriods" => __("supportedAbsencePeriods", __FILE__),
+                "absencePeriod" => __("absencePeriod", __FILE__),
+                "status" => __("Statut", __FILE__)
+            ],
+            "samsungce.accessibility" => [
+                "supportedColorInversions" => __("supportedColorInversions", __FILE__),
+                "magnification" => __("magnification", __FILE__),
+                "magnificationLevel" => __("magnificationLevel", __FILE__),
+                "highContrast" => __("highContrast", __FILE__),
+                "voiceGuide" => __("voiceGuide", __FILE__),
+                "supportedVoiceGuides" => __("supportedVoiceGuides", __FILE__),
+                "colorInversion" => __("colorInversion", __FILE__),
+                "grayscale" => __("grayscale", __FILE__),
+                "supportedReluminos" => __("supportedReluminos", __FILE__),
+                "supportedMagnificationLevels" => __("supportedMagnificationLevels", __FILE__),
+                "supportedMagnifications" => __("supportedMagnifications", __FILE__),
+                "relumino" => __("relumino", __FILE__),
+                "supportedOptions" => __("supportedOptions", __FILE__),
+                "supportedHighContrasts" => __("supportedHighContrasts", __FILE__),
+                "supportedFontSizes" => __("supportedFontSizes", __FILE__),
+                "fontSize" => __("fontSize", __FILE__),
+                "supportedGrayscales" => __("supportedGrayscales", __FILE__),
+                "setVoiceGuideon" => __("setVoiceGuide on", __FILE__),
+                "setVoiceGuideoff" => __("setVoiceGuide off", __FILE__),
+                "setReluminoon" => __("setRelumino on", __FILE__),
+                "setReluminooff" => __("setRelumino off", __FILE__),
+                "setMagnificationon" => __("setMagnification on", __FILE__),
+                "setMagnificationoff" => __("setMagnification off", __FILE__),
+                "setHighContraston" => __("setHighContrast on", __FILE__),
+                "setHighContrastoff" => __("setHighContrast off", __FILE__),
+                "setGrayscaleon" => __("setGrayscale on", __FILE__),
+                "setGrayscaleoff" => __("setGrayscale off", __FILE__),
+                "setColorInversionon" => __("setColorInversion on", __FILE__),
+                "setColorInversionoff" => __("setColorInversion off", __FILE__),
+                "setMagnificationLevel" => __("setMagnificationLevel", __FILE__),
+                "setFontSize" => __("setFontSize", __FILE__)
+            ],
+            "samsungce.activationState" => [
+                "activationState" => __("activationState", __FILE__)
+            ],
+            "samsungce.aiMotionWind" => [
+                "mode" => __("Mode", __FILE__),
+                "availableModes" => __("availableModes", __FILE__),
+                "supportedModes" => __("Modes pris en charge", __FILE__),
+                "setMode" => __("Régler le mode", __FILE__)
+            ],
+            "samsungce.aiPreciseCooling" => [
+                "aiPreciseCooling" => __("aiPreciseCooling", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "on" => __("Allumer", __FILE__)
+            ],
+            "samsungce.airConditionerAirFlowDirection" => [
+                "supportedHorizontalAngleSteps" => __("supportedHorizontalAngleSteps", __FILE__),
+                "supportedVerticalDirections" => __("supportedVerticalDirections", __FILE__),
+                "horizontalDirection" => __("horizontalDirection", __FILE__),
+                "supportedHorizontalDirections" => __("supportedHorizontalDirections", __FILE__),
+                "supportedVerticalAngleSteps" => __("supportedVerticalAngleSteps", __FILE__),
+                "horizontalAngleStep" => __("horizontalAngleStep", __FILE__),
+                "verticalDirection" => __("verticalDirection", __FILE__),
+                "verticalAngleStep" => __("verticalAngleStep", __FILE__),
+                "horizontalSwingRange" => __("horizontalSwingRange", __FILE__),
+                "supportedHorizontalSwingRanges" => __("supportedHorizontalSwingRanges", __FILE__),
+                "setVerticalAngleStep" => __("setVerticalAngleStep", __FILE__),
+                "setVerticalDirectionswing" => __("setVerticalDirection swing", __FILE__),
+                "setVerticalDirectionfixed" => __("setVerticalDirection fixed", __FILE__),
+                "setHorizontalDirectionswing" => __("setHorizontalDirection swing", __FILE__),
+                "setHorizontalDirectionfixed" => __("setHorizontalDirection fixed", __FILE__),
+                "setHorizontalAngleStep" => __("setHorizontalAngleStep", __FILE__),
+                "setHorizontalSwingRange" => __("setHorizontalSwingRange", __FILE__)
+            ],
+            "samsungce.airConditionerAudioFeedback" => [
+                "volumeLevel" => __("volumeLevel", __FILE__),
+                "supportedVolumeLevels" => __("supportedVolumeLevels", __FILE__),
+                "setVolumeLevel" => __("setVolumeLevel", __FILE__)
+            ],
+            "samsungce.airConditionerBeep" => [
+                "beep" => __("beep", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "on" => __("Allumer", __FILE__)
+            ],
+            "samsungce.airConditionerDisplay" => [
+                "display" => __("display", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "on" => __("Allumer", __FILE__)
+            ],
+            "samsungce.airConditionerLighting" => [
+                "supportedLightingLevels" => __("supportedLightingLevels", __FILE__),
+                "lighting" => __("lighting", __FILE__),
+                "setLightingLevel" => __("setLightingLevel", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "on" => __("Allumer", __FILE__)
+            ],
+            "samsungce.airPurifierLighting" => [
+                "lighting" => __("lighting", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "on" => __("Allumer", __FILE__)
+            ],
+            "samsungce.airQualityHealthConcern" => [
+                "supportedAirQualityHealthConcerns" => __("supportedAirQualityHealthConcerns", __FILE__),
+                "airQualityHealthConcern" => __("airQualityHealthConcern", __FILE__)
+            ],
+            "samsungce.alwaysOnSensing" => [
+                "origins" => __("origins", __FILE__),
+                "alwaysOn" => __("alwaysOn", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "on" => __("Allumer", __FILE__)
+            ],
+            "samsungce.audioMode" => [
+                "availableAudioModes" => __("availableAudioModes", __FILE__),
+                "audioMode" => __("audioMode", __FILE__),
+                "supportedAudioModes" => __("supportedAudioModes", __FILE__),
+                "setAudioMode" => __("setAudioMode", __FILE__)
+            ],
+            "samsungce.audioMute" => [
+                "isMuteable" => __("isMuteable", __FILE__),
+                "mute" => __("mute", __FILE__),
+                "setMutemuted" => __("setMute muted", __FILE__),
+                "setMuteunmuted" => __("setMute unmuted", __FILE__),
+                "unmute" => __("unmute", __FILE__)
+            ],
+            "samsungce.audioOutput" => [
+                "deviceType" => __("deviceType", __FILE__),
+                "alarmInMute" => __("alarmInMute", __FILE__)
+            ],
+            "samsungce.audioVolumeLevel" => [
+                "volumeLevel" => __("volumeLevel", __FILE__),
+                "volumeLevelRange" => __("volumeLevelRange", __FILE__),
+                "volumeDown" => __("volumeDown", __FILE__),
+                "volumeUp" => __("volumeUp", __FILE__),
+                "setVolumeLevel" => __("setVolumeLevel", __FILE__)
+            ],
+            "samsungce.autoDoorControl" => [
+                "safeClosingTime" => __("safeClosingTime", __FILE__),
+                "supportedSafeClosingTimes" => __("supportedSafeClosingTimes", __FILE__),
+                "supportedControlSounds" => __("supportedControlSounds", __FILE__),
+                "controlSound" => __("controlSound", __FILE__),
+                "autoDoorControl" => __("autoDoorControl", __FILE__),
+                "setAutoDoorControlon" => __("setAutoDoorControl on", __FILE__),
+                "setAutoDoorControloff" => __("setAutoDoorControl off", __FILE__),
+                "setControlSoundon" => __("setControlSound on", __FILE__),
+                "setControlSoundoff" => __("setControlSound off", __FILE__),
+                "setSafeClosingTime" => __("setSafeClosingTime", __FILE__)
+            ],
+            "samsungce.autoDoorRelease" => [
+                "autoDoorReleaseEnabled" => __("autoDoorReleaseEnabled", __FILE__),
+                "enable" => __("enable", __FILE__),
+                "disable" => __("disable", __FILE__)
+            ],
+            "samsungce.autoFillPitcher" => [
+                "autoFillPitcher" => __("autoFillPitcher", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "on" => __("Allumer", __FILE__)
+            ],
+            "samsungce.autoOpenDoor" => [
+                "autoOpenDoor" => __("autoOpenDoor", __FILE__),
+                "supportedPressureLevels" => __("supportedPressureLevels", __FILE__),
+                "pressureLevel" => __("pressureLevel", __FILE__),
+                "supportedOpenDoorTimes" => __("supportedOpenDoorTimes", __FILE__),
+                "openDoorOption" => __("openDoorOption", __FILE__),
+                "supportedOpenDoorUsingVoices" => __("supportedOpenDoorUsingVoices", __FILE__),
+                "supportedOpenDoorOptions" => __("supportedOpenDoorOptions", __FILE__),
+                "doorOpeningAlert" => __("doorOpeningAlert", __FILE__),
+                "openDoorTime" => __("openDoorTime", __FILE__),
+                "supportedDoorOpeningAlerts" => __("supportedDoorOpeningAlerts", __FILE__),
+                "openDoorUsingVoice" => __("openDoorUsingVoice", __FILE__),
+                "setOpenDoorOptionsemiOpen" => __("setOpenDoorOption semiOpen", __FILE__),
+                "setOpenDoorOptionwideOpen" => __("setOpenDoorOption wideOpen", __FILE__),
+                "setOpenDoorTime" => __("setOpenDoorTime", __FILE__),
+                "setOpenDoorUsingVoiceon" => __("setOpenDoorUsingVoice on", __FILE__),
+                "setOpenDoorUsingVoiceoff" => __("setOpenDoorUsingVoice off", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "setDoorOpeningAlerton" => __("setDoorOpeningAlert on", __FILE__),
+                "setDoorOpeningAlertoff" => __("setDoorOpeningAlert off", __FILE__),
+                "on" => __("Allumer", __FILE__),
+                "setPressureLevel" => __("setPressureLevel", __FILE__)
+            ],
+            "samsungce.autoVentilation" => [
+                "supportedActions" => __("supportedActions", __FILE__),
+                "action" => __("action", __FILE__)
+            ],
+            "samsungce.bixbyAdvancedSettings" => [
+                "wakeUpLess" => __("wakeUpLess", __FILE__),
+                "continuousConversation" => __("continuousConversation", __FILE__),
+                "supportedOptionalFeatures" => __("supportedOptionalFeatures", __FILE__),
+                "supportedAutoWakeUps" => __("supportedAutoWakeUps", __FILE__),
+                "supportedWakeUpLesses" => __("supportedWakeUpLesses", __FILE__),
+                "autoWakeUp" => __("autoWakeUp", __FILE__),
+                "supportedContinuousConversations" => __("supportedContinuousConversations", __FILE__),
+                "supportedWakeUpLessLanguages" => __("supportedWakeUpLessLanguages", __FILE__),
+                "setContinuousConversationon" => __("setContinuousConversation on", __FILE__),
+                "setContinuousConversationoff" => __("setContinuousConversation off", __FILE__),
+                "setAutoWakeUpon" => __("setAutoWakeUp on", __FILE__),
+                "setAutoWakeUpoff" => __("setAutoWakeUp off", __FILE__),
+                "setWakeUpLesson" => __("setWakeUpLess on", __FILE__),
+                "setWakeUpLessoff" => __("setWakeUpLess off", __FILE__)
+            ],
+            "samsungce.bixbyDebug" => [
+                "debugInfo" => __("debugInfo", __FILE__),
+                "setDebugInfo" => __("setDebugInfo", __FILE__)
+            ],
+            "samsungce.bixbyPlaylist" => [
+                "currentTrack" => __("currentTrack", __FILE__),
+                "playlist" => __("playlist", __FILE__),
+                "appName" => __("appName", __FILE__),
+                "selectTrack" => __("selectTrack", __FILE__)
+            ],
+            "samsungce.bixbyPrivacyPermissionManagement" => [
+                "capsulePermissions" => __("capsulePermissions", __FILE__),
+                "setCapsulePermissions" => __("setCapsulePermissions", __FILE__)
+            ],
+            "samsungce.bixbySettings" => [
+                "languageAndVoiceStyle" => __("languageAndVoiceStyle", __FILE__),
+                "supportedLanguageAndVoiceStyles" => __("supportedLanguageAndVoiceStyles", __FILE__),
+                "supportedSingleBixbyResponses" => __("supportedSingleBixbyResponses", __FILE__),
+                "supportedWakeUpPhrases" => __("supportedWakeUpPhrases", __FILE__),
+                "supportedSoundFeedbacks" => __("supportedSoundFeedbacks", __FILE__),
+                "soundFeedbackWhenStop" => __("soundFeedbackWhenStop", __FILE__),
+                "wakeUpPhrase" => __("wakeUpPhrase", __FILE__),
+                "supportedSoundFeedbackWhenStart" => __("supportedSoundFeedbackWhenStart", __FILE__),
+                "bixbyStatus" => __("bixbyStatus", __FILE__),
+                "soundFeedback" => __("soundFeedback", __FILE__),
+                "supportedSoundFeedbackWhenStop" => __("supportedSoundFeedbackWhenStop", __FILE__),
+                "wakeUpSensitivity" => __("wakeUpSensitivity", __FILE__),
+                "supportedWakeUpSensitivities" => __("supportedWakeUpSensitivities", __FILE__),
+                "supportedBixbyStatuses" => __("supportedBixbyStatuses", __FILE__),
+                "singleBixbyResponse" => __("singleBixbyResponse", __FILE__),
+                "soundFeedbackWhenStart" => __("soundFeedbackWhenStart", __FILE__),
+                "setLocaleCode" => __("setLocaleCode", __FILE__),
+                "setWakeUpPhrasehiBixby" => __("setWakeUpPhrase hiBixby", __FILE__),
+                "setWakeUpPhrasebixby" => __("setWakeUpPhrase bixby", __FILE__),
+                "setLocation" => __("setLocation", __FILE__),
+                "setSoundFeedback" => __("setSoundFeedback", __FILE__),
+                "setBixbyStatusenabled" => __("setBixbyStatus enabled", __FILE__),
+                "setBixbyStatusdisabled" => __("setBixbyStatus disabled", __FILE__),
+                "setVoiceStyleCode" => __("setVoiceStyleCode", __FILE__),
+                "setSoundFeedbackWhenStart" => __("setSoundFeedbackWhenStart", __FILE__),
+                "setWakeUpSensitivity" => __("setWakeUpSensitivity", __FILE__),
+                "setSingleBixbyResponseon" => __("setSingleBixbyResponse on", __FILE__),
+                "setSingleBixbyResponseoff" => __("setSingleBixbyResponse off", __FILE__),
+                "setSoundFeedbackWhenStop" => __("setSoundFeedbackWhenStop", __FILE__)
+            ],
+            "samsungce.bladeFilter" => [
+                "bladeFilterStatus" => __("bladeFilterStatus", __FILE__),
+                "bladeFilterLastResetDate" => __("bladeFilterLastResetDate", __FILE__),
+                "bladeFilterUsage" => __("bladeFilterUsage", __FILE__),
+                "bladeFilterResetType" => __("bladeFilterResetType", __FILE__),
+                "bladeFilterUsageStep" => __("bladeFilterUsageStep", __FILE__),
+                "bladeFilterCapacity" => __("bladeFilterCapacity", __FILE__),
+                "resetBladeFilter" => __("resetBladeFilter", __FILE__)
+            ],
+            "samsungce.burnerInfo" => [
+                "burnerId" => __("burnerId", __FILE__)
+            ],
+            "samsungce.buttonDisplayCondition" => [
+                "switch" => __("switch", __FILE__)
+            ],
+            "samsungce.cameraStreaming" => [
+                "registrationStatus" => __("registrationStatus", __FILE__),
+                "available" => __("available", __FILE__),
+                "avpVersion" => __("avpVersion", __FILE__),
+                "cancelOnboarding" => __("cancelOnboarding", __FILE__),
+                "register" => __("register", __FILE__)
+            ],
+            "samsungce.cleanStationStickStatus" => [
+                "status" => __("Statut", __FILE__)
+            ],
+            "samsungce.cleanStationUvCleaning" => [
+                "operatingState" => __("operatingState", __FILE__),
+                "lastFinishedTime" => __("lastFinishedTime", __FILE__),
+                "uvcIntensive" => __("uvcIntensive", __FILE__),
+                "operationTime" => __("operationTime", __FILE__),
+                "remainingTime" => __("remainingTime", __FILE__)
+            ],
+            "samsungce.clothingExtraCare" => [
+                "operationMode" => __("operationMode", __FILE__),
+                "userLocation" => __("userLocation", __FILE__),
+                "setOperationMode" => __("setOperationMode", __FILE__),
+                "setUserLocationindoor" => __("setUserLocation indoor", __FILE__),
+                "setUserLocationoutdoor" => __("setUserLocation outdoor", __FILE__)
+            ],
+            "samsungce.coffeeBrewingRecipe" => [
+                "preloadedBrewingRecipes" => __("preloadedBrewingRecipes", __FILE__),
+                "supportedPublisherIDs" => __("supportedPublisherIDs", __FILE__),
+                "userDefinedBrewingRecipes" => __("userDefinedBrewingRecipes", __FILE__),
+                "visibleList" => __("visibleList", __FILE__),
+                "coffeeBrewingRecipes" => __("coffeeBrewingRecipes", __FILE__),
+                "invisibleList" => __("invisibleList", __FILE__),
+                "coffeeBrewingStatus" => __("coffeeBrewingStatus", __FILE__),
+                "activated" => __("activated", __FILE__),
+                "maxNumberOfRecipes" => __("maxNumberOfRecipes", __FILE__),
+                "setUserDefinedBrewingRecipes" => __("setUserDefinedBrewingRecipes", __FILE__),
+                "setInvisibleList" => __("setInvisibleList", __FILE__),
+                "deleteRecipes" => __("deleteRecipes", __FILE__),
+                "activate" => __("activate", __FILE__),
+                "setCoffeeBrewingRecipe" => __("setCoffeeBrewingRecipe", __FILE__),
+                "setVisibleList" => __("setVisibleList", __FILE__),
+                "deactivate" => __("deactivate", __FILE__)
+            ],
+            "samsungce.colorPreset" => [
+                "colorPreset" => __("colorPreset", __FILE__),
+                "supportedColorPresets" => __("supportedColorPresets", __FILE__),
+                "setColorPreset" => __("setColorPreset", __FILE__)
+            ],
+            "samsungce.colorTemperature" => [
+                "supportedColorTemperatures" => __("supportedColorTemperatures", __FILE__),
+                "colorTemperature" => __("colorTemperature", __FILE__),
+                "setColorTemperature" => __("setColorTemperature", __FILE__)
+            ],
+            "samsungce.consumedEnergy" => [
+                "monthlyUsage" => __("monthlyUsage", __FILE__),
+                "timeOffset" => __("timeOffset", __FILE__),
+                "setTimeOffset" => __("setTimeOffset", __FILE__)
+            ],
+            "samsungce.cookRecipe" => [
+                "stageStatus" => __("stageStatus", __FILE__),
+                "cookRecipe" => __("cookRecipe", __FILE__),
+                "setCookRecipe" => __("setCookRecipe", __FILE__)
+            ],
+            "samsungce.cooktopBurnerMode" => [
+                "cooktopBurnerMode" => __("cooktopBurnerMode", __FILE__)
+            ],
+            "samsungce.cooktopCookRecipe" => [
+                "cooktopCookRecipe" => __("cooktopCookRecipe", __FILE__),
+                "protocolVersion" => __("protocolVersion", __FILE__),
+                "overheatForRecipes" => __("overheatForRecipes", __FILE__),
+                "setCooktopCookRecipe" => __("setCooktopCookRecipe", __FILE__)
+            ],
+            "samsungce.cooktopPanDetection" => [
+                "detected" => __("detected", __FILE__)
+            ],
+            "samsungce.curdMakerMode" => [
+                "curdMakerMode" => __("curdMakerMode", __FILE__),
+                "supportedCurdMakerModes" => __("supportedCurdMakerModes", __FILE__),
+                "setCurdMakerMode" => __("setCurdMakerMode", __FILE__)
+            ],
+            "samsungce.ddmsMode" => [
+                "mode" => __("Mode", __FILE__)
+            ],
+            "samsungce.defrostDelay" => [
+                "availableDefrostDelay" => __("availableDefrostDelay", __FILE__),
+                "schedules" => __("schedules", __FILE__),
+                "defrostDelay" => __("defrostDelay", __FILE__),
+                "setDefrostDelayon" => __("setDefrostDelay on", __FILE__),
+                "setDefrostDelayoff" => __("setDefrostDelay off", __FILE__),
+                "removeSchedule" => __("removeSchedule", __FILE__),
+                "addSchedule" => __("setSchedule", __FILE__)
+            ],
+            "samsungce.dehumidifierBeep" => [
+                "beep" => __("beep", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "on" => __("Allumer", __FILE__)
+            ],
+            "samsungce.dehumidifierDisplay" => [
+                "display" => __("display", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "on" => __("Allumer", __FILE__)
+            ],
+            "samsungce.dehumidifierMode" => [
+                "dehumidifierMode" => __("dehumidifierMode", __FILE__),
+                "availableDehumidifierModes" => __("availableDehumidifierModes", __FILE__),
+                "supportedDehumidifierModes" => __("supportedDehumidifierModes", __FILE__),
+                "setDehumidifierMode" => __("setDehumidifierMode", __FILE__)
+            ],
+            "samsungce.deviceApplicationsAndSettings" => [
+                "deviceApplications" => __("deviceApplications", __FILE__),
+                "deviceSettings" => __("deviceSettings", __FILE__)
+            ],
+            "samsungce.deviceConfiguration" => [
+                "regionCode" => __("regionCode", __FILE__),
+                "temperatureUnit" => __("temperatureUnit", __FILE__),
+                "supportedTemperatureUnits" => __("supportedTemperatureUnits", __FILE__),
+                "countryCode" => __("countryCode", __FILE__),
+                "setCountryCode" => __("setCountryCode", __FILE__),
+                "setDateTime" => __("setDateTime", __FILE__),
+                "setTemperatureUnitF" => __("setTemperatureUnit F", __FILE__),
+                "setTemperatureUnitC" => __("setTemperatureUnit C", __FILE__),
+                "setRegionCode" => __("setRegionCode", __FILE__)
+            ],
+            "samsungce.deviceGuard" => [
+                "workingMinutes" => __("workingMinutes", __FILE__),
+                "lockStatus" => __("lockStatus", __FILE__),
+                "enrollmentStatus" => __("enrollmentStatus", __FILE__),
+                "nextDueDate" => __("nextDueDate", __FILE__),
+                "deviceState" => __("deviceState", __FILE__),
+                "message" => __("message", __FILE__),
+                "paymentInfo" => __("paymentInfo", __FILE__),
+                "refresh" => __("Rafraîchir", __FILE__)
+            ],
+            "samsungce.dishwasherJobState" => [
+                "scheduledJobs" => __("scheduledJobs", __FILE__),
+                "dishwasherJobState" => __("dishwasherJobState", __FILE__)
+            ],
+            "samsungce.dishwasherOperation" => [
+                "supportedOperatingState" => __("supportedOperatingState", __FILE__),
+                "operatingState" => __("operatingState", __FILE__),
+                "reservable" => __("reservable", __FILE__),
+                "progressPercentage" => __("progressPercentage", __FILE__),
+                "remainingTimeStr" => __("remainingTimeStr", __FILE__),
+                "operationTime" => __("operationTime", __FILE__),
+                "remainingTime" => __("remainingTime", __FILE__),
+                "timeLeftToStart" => __("timeLeftToStart", __FILE__),
+                "resume" => __("Reprendre", __FILE__),
+                "cancel" => __("Annuler", __FILE__),
+                "setOperatingState" => __("setOperatingState", __FILE__),
+                "start" => __("Démarrer", __FILE__),
+                "startLater" => __("startLater", __FILE__),
+                "pause" => __("Mettre en pause", __FILE__)
+            ],
+            "samsungce.dishwasherWashingCourse" => [
+                "customCourseCandidates" => __("customCourseCandidates", __FILE__),
+                "washingCourse" => __("washingCourse", __FILE__),
+                "supportedCourses" => __("supportedCourses", __FILE__),
+                "setWashingCourse" => __("setWashingCourse", __FILE__),
+                "setCustomCourse" => __("setCustomCourse", __FILE__),
+                "startWashingCourse" => __("startWashingCourse", __FILE__),
+                "startWashingCourseWithOptions" => __("startWashingCourseWithOptions", __FILE__)
+            ],
+            "samsungce.dishwasherWashingCourseDetails" => [
+                "predefinedCourses" => __("predefinedCourses", __FILE__),
+                "waterUsageMax" => __("waterUsageMax", __FILE__),
+                "energyUsageMax" => __("energyUsageMax", __FILE__)
+            ],
+            "samsungce.dishwasherWashingOptions" => [
+                "dryPlus" => __("dryPlus", __FILE__),
+                "stormWash" => __("stormWash", __FILE__),
+                "multiTab" => __("multiTab", __FILE__),
+                "hotAirDry" => __("hotAirDry", __FILE__),
+                "selectedZone" => __("selectedZone", __FILE__),
+                "speedBooster" => __("speedBooster", __FILE__),
+                "highTempWash" => __("highTempWash", __FILE__),
+                "sanitizingWash" => __("sanitizingWash", __FILE__),
+                "heatedDry" => __("heatedDry", __FILE__),
+                "zoneBooster" => __("zoneBooster", __FILE__),
+                "addRinse" => __("addRinse", __FILE__),
+                "supportedList" => __("supportedList", __FILE__),
+                "rinsePlus" => __("rinsePlus", __FILE__),
+                "sanitize" => __("sanitize", __FILE__),
+                "steamSoak" => __("steamSoak", __FILE__),
+                "setSelectedZone" => __("setSelectedZone", __FILE__),
+                "setSanitize" => __("setSanitize", __FILE__),
+                "setZoneBooster" => __("setZoneBooster", __FILE__),
+                "setDryPlus" => __("setDryPlus", __FILE__),
+                "setAddRinse" => __("setAddRinse", __FILE__),
+                "setHotAirDry" => __("setHotAirDry", __FILE__),
+                "setStormWash" => __("setStormWash", __FILE__),
+                "setHeatedDry" => __("setHeatedDry", __FILE__),
+                "setHighTempWash" => __("setHighTempWash", __FILE__),
+                "setSanitizingWash" => __("setSanitizingWash", __FILE__),
+                "setMultiTab" => __("setMultiTab", __FILE__),
+                "setSpeedBooster" => __("setSpeedBooster", __FILE__),
+                "setRinsePlus" => __("setRinsePlus", __FILE__),
+                "setOptions" => __("setOptions", __FILE__),
+                "setSteamSoak" => __("setSteamSoak", __FILE__)
+            ],
+            "samsungce.doNotDisturb" => [
+                "settable" => __("settable", __FILE__),
+                "dayOfWeek" => __("dayOfWeek", __FILE__),
+                "repeatMode" => __("repeatMode", __FILE__),
+                "startTime" => __("startTime", __FILE__),
+                "endTime" => __("endTime", __FILE__),
+                "activated" => __("activated", __FILE__),
+                "setDuration" => __("setDuration", __FILE__),
+                "activate" => __("activate", __FILE__),
+                "deactivate" => __("deactivate", __FILE__)
+            ],
+            "samsungce.doorAlarm" => [
+                "doorAlarm" => __("doorAlarm", __FILE__),
+                "supportedAlarmSounds" => __("supportedAlarmSounds", __FILE__),
+                "alarmSound" => __("alarmSound", __FILE__),
+                "setAlarmSound" => __("setAlarmSound", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "on" => __("Allumer", __FILE__)
+            ],
+            "samsungce.drainFilter" => [
+                "drainFilterUsageStep" => __("drainFilterUsageStep", __FILE__),
+                "drainFilterStatus" => __("drainFilterStatus", __FILE__),
+                "drainFilterLastResetDate" => __("drainFilterLastResetDate", __FILE__),
+                "drainFilterResetType" => __("drainFilterResetType", __FILE__),
+                "drainFilterUsage" => __("drainFilterUsage", __FILE__),
+                "resetDrainFilter" => __("resetDrainFilter", __FILE__)
+            ],
+            "samsungce.driverState" => [
+                "driverState" => __("driverState", __FILE__)
+            ],
+            "samsungce.drumSelfCleaning" => [
+                "washingCountAfterSelfClean" => __("washingCountAfterSelfClean", __FILE__),
+                "history" => __("history", __FILE__),
+                "suggestionThreshold" => __("suggestionThreshold", __FILE__)
+            ],
+            "samsungce.dryerLabelScanCyclePreset" => [
+                "presets" => __("presets", __FILE__),
+                "setDryerLabelScanCyclePreset" => __("setDryerLabelScanCyclePreset", __FILE__),
+                "delete" => __("delete", __FILE__)
+            ],
+            "samsungce.ehsBoosterHeater" => [
+                "status" => __("Statut", __FILE__)
+            ],
+            "samsungce.ehsDefrostMode" => [
+                "status" => __("Statut", __FILE__)
+            ],
+            "samsungce.ehsDiverterValve" => [
+                "position" => __("position", __FILE__)
+            ],
+            "samsungce.energyManagement" => [
+                "lastMonthEnergyConsumption" => __("lastMonthEnergyConsumption", __FILE__),
+                "thisMonthEnergyConsumption" => __("thisMonthEnergyConsumption", __FILE__),
+                "energySavingMode" => __("energySavingMode", __FILE__)
+            ],
+            "samsungce.energyPlanner" => [
+                "data" => __("data", __FILE__),
+                "plan" => __("plan", __FILE__),
+                "setPlan" => __("setPlan", __FILE__),
+                "setData" => __("setData", __FILE__)
+            ],
+            "samsungce.fileTransfer" => [
+                "uploadStatus" => __("uploadStatus", __FILE__),
+                "fileType" => __("fileType", __FILE__),
+                "supportedQueryIds" => __("supportedQueryIds", __FILE__),
+                "requestUpload" => __("requestUpload", __FILE__),
+                "cancelUpload" => __("cancelUpload", __FILE__)
+            ],
+            "samsungce.flexibleAutoDispenseDetergent" => [
+                "remainingAmount" => __("remainingAmount", __FILE__),
+                "amount" => __("amount", __FILE__),
+                "supportedDensity" => __("supportedDensity", __FILE__),
+                "density" => __("density", __FILE__),
+                "supportedAmount" => __("supportedAmount", __FILE__),
+                "availableTypes" => __("availableTypes", __FILE__),
+                "type" => __("type", __FILE__),
+                "supportedTypes" => __("supportedTypes", __FILE__),
+                "recommendedAmount" => __("recommendedAmount", __FILE__),
+                "unsetRecommendedAmount" => __("unsetRecommendedAmount", __FILE__),
+                "setRecommendedAmount" => __("setRecommendedAmount", __FILE__),
+                "setType" => __("setType", __FILE__),
+                "setAmount" => __("setAmount", __FILE__),
+                "setDensity" => __("setDensity", __FILE__)
+            ],
+            "samsungce.foodDefrost" => [
+                "supportedOptions" => __("supportedOptions", __FILE__),
+                "foodType" => __("foodType", __FILE__),
+                "weight" => __("weight", __FILE__),
+                "operationTime" => __("operationTime", __FILE__),
+                "remainingTime" => __("remainingTime", __FILE__),
+                "cancelDefrost" => __("cancelDefrost", __FILE__),
+                "setDefrostnone" => __("setDefrost none", __FILE__),
+                "setDefrostmeat" => __("setDefrost meat", __FILE__)
+            ],
+            "samsungce.freezerConvertMode" => [
+                "supportedFreezerConvertModes" => __("supportedFreezerConvertModes", __FILE__),
+                "freezerConvertMode" => __("freezerConvertMode", __FILE__),
+                "setFreezerConvertMode" => __("setFreezerConvertMode", __FILE__)
+            ],
+            "samsungce.fridgeFoodList" => [
+                "outOfSyncChanges" => __("outOfSyncChanges", __FILE__),
+                "refreshResult" => __("refreshResult", __FILE__),
+                "refresh" => __("Rafraîchir", __FILE__)
+            ],
+            "samsungce.fridgeIcemakerInfo" => [
+                "controlType" => __("controlType", __FILE__),
+                "name" => __("Nom", __FILE__),
+                "attachmentStatus" => __("attachmentStatus", __FILE__),
+                "room" => __("room", __FILE__)
+            ],
+            "samsungce.fridgeIcemakerOperatingState" => [
+                "operatingState" => __("operatingState", __FILE__)
+            ],
+            "samsungce.fridgeInteriorLighting" => [
+                "brightnessLevel" => __("brightnessLevel", __FILE__),
+                "supportedNightLight" => __("supportedNightLight", __FILE__),
+                "supportedNightLightBrightnessLevels" => __("supportedNightLightBrightnessLevels", __FILE__),
+                "brightenGradually" => __("brightenGradually", __FILE__),
+                "availableInteriorLightings" => __("availableInteriorLightings", __FILE__),
+                "autoLightOff" => __("autoLightOff", __FILE__),
+                "nightLight" => __("nightLight", __FILE__),
+                "nightLightBrightnessLevel" => __("nightLightBrightnessLevel", __FILE__),
+                "supportedBrightnessesLevels" => __("supportedBrightnessesLevels", __FILE__),
+                "nightLightSchedule" => __("nightLightSchedule", __FILE__),
+                "supportedInteriorLightings" => __("supportedInteriorLightings", __FILE__),
+                "interiorLighting" => __("interiorLighting", __FILE__),
+                "supportedAutoLightOffs" => __("supportedAutoLightOffs", __FILE__),
+                "setNightLightSchedule" => __("setNightLightSchedule", __FILE__),
+                "setAutoLightOff" => __("setAutoLightOff", __FILE__),
+                "setInteriorLightingon" => __("setInteriorLighting on", __FILE__),
+                "setInteriorLightingoff" => __("setInteriorLighting off", __FILE__),
+                "setNightLighton" => __("setNightLight on", __FILE__),
+                "setNightLightoff" => __("setNightLight off", __FILE__),
+                "setBrightnessLevel" => __("setBrightnessLevel", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "setBrightenGraduallyon" => __("setBrightenGradually on", __FILE__),
+                "setBrightenGraduallyoff" => __("setBrightenGradually off", __FILE__),
+                "on" => __("Allumer", __FILE__),
+                "setNightLightBrightnessLevel" => __("setNightLightBrightnessLevel", __FILE__)
+            ],
+            "samsungce.fridgeVacationMode" => [
+                "vacationMode" => __("vacationMode", __FILE__),
+                "supportedVacationModes" => __("supportedVacationModes", __FILE__),
+                "setVacationModeon" => __("setVacationMode on", __FILE__),
+                "setVacationModeoff" => __("setVacationMode off", __FILE__)
+            ],
+            "samsungce.fridgeWelcomeLighting" => [
+                "reactionTime" => __("reactionTime", __FILE__),
+                "detectionProximity" => __("detectionProximity", __FILE__),
+                "supportedReactionTimes" => __("supportedReactionTimes", __FILE__),
+                "name" => __("Nom", __FILE__),
+                "supportedDetectionProximities" => __("supportedDetectionProximities", __FILE__),
+                "status" => __("Statut", __FILE__),
+                "setReactionTime" => __("setReactionTime", __FILE__),
+                "setDetectionProximity" => __("setDetectionProximity", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "on" => __("Allumer", __FILE__)
+            ],
+            "samsungce.fridgeZoneInfo" => [
+                "name" => __("Nom", __FILE__),
+                "attachmentStatus" => __("attachmentStatus", __FILE__),
+                "room" => __("room", __FILE__)
+            ],
+            "samsungce.hoodFilter" => [
+                "hoodFilterUsageStep" => __("hoodFilterUsageStep", __FILE__),
+                "hoodFilterLastResetDate" => __("hoodFilterLastResetDate", __FILE__),
+                "hoodFilterCapacity" => __("hoodFilterCapacity", __FILE__),
+                "hoodFilterStatus" => __("hoodFilterStatus", __FILE__),
+                "hoodFilterResetType" => __("hoodFilterResetType", __FILE__),
+                "hoodFilterUsage" => __("hoodFilterUsage", __FILE__),
+                "resetHoodFilter" => __("resetHoodFilter", __FILE__)
+            ],
+            "samsungce.hoodLampAutomation" => [
+                "condition" => __("condition", __FILE__),
+                "supportedConditions" => __("supportedConditions", __FILE__),
+                "startTime" => __("startTime", __FILE__),
+                "endTime" => __("endTime", __FILE__),
+                "setSchedule" => __("setSchedule", __FILE__),
+                "setCondition" => __("setCondition", __FILE__)
+            ],
+            "samsungce.hybridPreciseCooling" => [
+                "hybridPreciseCooling" => __("hybridPreciseCooling", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "on" => __("Allumer", __FILE__)
+            ],
+            "samsungce.icemakerNightMode" => [
+                "startTime" => __("startTime", __FILE__),
+                "endTime" => __("endTime", __FILE__),
+                "icemakerNightMode" => __("icemakerNightMode", __FILE__),
+                "timeSettingSupported" => __("timeSettingSupported", __FILE__),
+                "setSchedule" => __("setSchedule", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "on" => __("Allumer", __FILE__)
+            ],
+            "samsungce.kimchiLabelScanMode" => [
+                "supportedKimchiStorageModes" => __("supportedKimchiStorageModes", __FILE__),
+                "setKimchiLabelScanMode" => __("setKimchiLabelScanMode", __FILE__)
+            ],
+            "samsungce.kimchiRefrigeratorOperatingState" => [
+                "operatingState" => __("operatingState", __FILE__),
+                "supportedModes" => __("Modes pris en charge", __FILE__),
+                "cancelRipening" => __("cancelRipening", __FILE__),
+                "setMode" => __("Régler le mode", __FILE__)
+            ],
+            "samsungce.maintenanceMode" => [
+                "mode" => __("Mode", __FILE__),
+                "operatingState" => __("operatingState", __FILE__)
+            ],
+            "samsungce.meatAging" => [
+                "zoneInfo" => __("zoneInfo", __FILE__),
+                "supportedMeatTypes" => __("supportedMeatTypes", __FILE__),
+                "supportedAgingMethods" => __("supportedAgingMethods", __FILE__),
+                "status" => __("Statut", __FILE__),
+                "addAging" => __("addAging", __FILE__),
+                "cancelAging" => __("cancelAging", __FILE__),
+                "updateAging" => __("updateAging", __FILE__)
+            ],
+            "samsungce.microfiberFilterOperatingState" => [
+                "operatingState" => __("operatingState", __FILE__),
+                "supportedJobStates" => __("supportedJobStates", __FILE__),
+                "supportedOperatingStates" => __("supportedOperatingStates", __FILE__),
+                "microfiberFilterJobState" => __("microfiberFilterJobState", __FILE__),
+                "resume" => __("Reprendre", __FILE__),
+                "cancel" => __("Annuler", __FILE__),
+                "start" => __("Démarrer", __FILE__),
+                "pause" => __("Mettre en pause", __FILE__)
+            ],
+            "samsungce.microfiberFilterSettings" => [
+                "bypassMode" => __("bypassMode", __FILE__),
+                "setBypassModeenabled" => __("setBypassMode enabled", __FILE__),
+                "setBypassModedisabled" => __("setBypassMode disabled", __FILE__)
+            ],
+            "samsungce.microfiberFilterStatus" => [
+                "supportedStatus" => __("supportedStatus", __FILE__),
+                "status" => __("Statut", __FILE__)
+            ],
+            "samsungce.microphoneSettings" => [
+                "mute" => __("mute", __FILE__),
+                "unmute" => __("unmute", __FILE__)
+            ],
+            "samsungce.microwavePower" => [
+                "supportedPowerLevels" => __("supportedPowerLevels", __FILE__),
+                "powerLevel" => __("powerLevel", __FILE__),
+                "setPowerLevel" => __("setPowerLevel", __FILE__)
+            ],
+            "samsungce.notification" => [
+                "supportedActionSettings" => __("supportedActionSettings", __FILE__),
+                "actionSetting" => __("actionSetting", __FILE__),
+                "supportedContexts" => __("supportedContexts", __FILE__),
+                "supportCustomContent" => __("supportCustomContent", __FILE__),
+                "setContentTitle" => __("setContentTitle", __FILE__),
+                "setContexts" => __("setContexts", __FILE__),
+                "setActionSetting" => __("setActionSetting", __FILE__),
+                "setContentText" => __("setContentText", __FILE__)
+            ],
+            "samsungce.openAutomatedDemandResponse2" => [
+                "operatingState" => __("operatingState", __FILE__),
+                "override" => __("override", __FILE__),
+                "event" => __("event", __FILE__),
+                "cancelEvent" => __("cancelEvent", __FILE__),
+                "setOverride" => __("setOverride", __FILE__),
+                "setEvent" => __("setEvent", __FILE__)
+            ],
+            "samsungce.operationOrigin" => [
+                "setOperationOrigin" => __("setOperationOrigin", __FILE__)
+            ],
+            "samsungce.powerConsumptionRecord" => [
+                "payload" => __("payload", __FILE__)
+            ],
+            "samsungce.powerSavingWhileAway" => [
+                "switchToSaverMode" => __("switchToSaverMode", __FILE__),
+                "supportedPowerSavings" => __("supportedPowerSavings", __FILE__),
+                "supportedSaverModes" => __("supportedSaverModes", __FILE__),
+                "supportedSwitchToSaverModes" => __("supportedSwitchToSaverModes", __FILE__),
+                "detectionMethod" => __("detectionMethod", __FILE__),
+                "saverMode" => __("saverMode", __FILE__),
+                "powerSaving" => __("powerSaving", __FILE__),
+                "setPowerSavingoff" => __("setPowerSaving off", __FILE__),
+                "setPowerSavingon" => __("setPowerSaving on", __FILE__),
+                "setSaverMode" => __("setSaverMode", __FILE__),
+                "setSwitchToSaverMode" => __("setSwitchToSaverMode", __FILE__)
+            ],
+            "samsungce.quickControl" => [
+                "version" => __("Version", __FILE__)
+            ],
+            "samsungce.rechargeableBattery" => [
+                "chargingStatus" => __("chargingStatus", __FILE__),
+                "battery" => __("Batterie", __FILE__),
+                "resolution" => __("resolution", __FILE__)
+            ],
+            "samsungce.refresh" => [
+                "refresh" => __("Rafraîchir", __FILE__)
+            ],
+            "samsungce.relativeHumidityLevel" => [
+                "desiredHumidityLevelRange" => __("desiredHumidityLevelRange", __FILE__),
+                "desiredHumidityLevel" => __("desiredHumidityLevel", __FILE__),
+                "resolution" => __("resolution", __FILE__),
+                "relativeHumidityLevel" => __("relativeHumidityLevel", __FILE__),
+                "setDesiredHumidity" => __("setDesiredHumidity", __FILE__)
+            ],
+            "samsungce.robotCleanerCleaningType" => [
+                "cleaningType" => __("cleaningType", __FILE__),
+                "supportedCleaningTypes" => __("supportedCleaningTypes", __FILE__),
+                "availableCleaningTypes" => __("availableCleaningTypes", __FILE__),
+                "setCleaningType" => __("setCleaningType", __FILE__)
+            ],
+            "samsungce.robotCleanerDrivingMode" => [
+                "drivingMode" => __("drivingMode", __FILE__),
+                "supportedDrivingModes" => __("supportedDrivingModes", __FILE__),
+                "setDrivingMode" => __("setDrivingMode", __FILE__)
+            ],
+            "samsungce.robotCleanerFeatureVisibility" => [
+                "invisibleFeatures" => __("invisibleFeatures", __FILE__),
+                "visibleFeatures" => __("visibleFeatures", __FILE__),
+                "featureUpdatePolicy" => __("featureUpdatePolicy", __FILE__)
+            ],
+            "samsungce.robotCleanerGuidedPatrol" => [
+                "patrolState" => __("patrolState", __FILE__),
+                "mapId" => __("mapId", __FILE__),
+                "waypoints" => __("waypoints", __FILE__),
+                "stop" => __("Arrêter", __FILE__),
+                "start" => __("Démarrer", __FILE__)
+            ],
+            "samsungce.robotCleanerMapMetadata" => [
+                "cellSize" => __("cellSize", __FILE__)
+            ],
+            "samsungce.robotCleanerPatrol" => [
+                "timezone" => __("timezone", __FILE__),
+                "patrolStatus" => __("patrolStatus", __FILE__),
+                "areaIds" => __("areaIds", __FILE__),
+                "timeOffset" => __("timeOffset", __FILE__),
+                "waypoints" => __("waypoints", __FILE__),
+                "enabled" => __("Activé", __FILE__),
+                "dayOfWeek" => __("dayOfWeek", __FILE__),
+                "blockingStatus" => __("blockingStatus", __FILE__),
+                "mapId" => __("mapId", __FILE__),
+                "startTime" => __("startTime", __FILE__),
+                "interval" => __("interval", __FILE__),
+                "endTime" => __("endTime", __FILE__),
+                "obsoleted" => __("obsoleted", __FILE__),
+                "setPatrol" => __("setPatrol", __FILE__),
+                "enable" => __("enable", __FILE__),
+                "disable" => __("disable", __FILE__)
+            ],
+            "samsungce.robotCleanerSafetyPatrol" => [
+                "personDetection" => __("personDetection", __FILE__),
+                "stop" => __("Arrêter", __FILE__),
+                "start" => __("Démarrer", __FILE__)
+            ],
+            "samsungce.robotCleanerSystemSoundMode" => [
+                "soundMode" => __("soundMode", __FILE__),
+                "supportedSoundModes" => __("supportedSoundModes", __FILE__),
+                "setSoundMode" => __("setSoundMode", __FILE__)
+            ],
+            "samsungce.robotCleanerWaterSprayLevel" => [
+                "availableWaterSprayLevels" => __("availableWaterSprayLevels", __FILE__),
+                "waterSprayLevel" => __("waterSprayLevel", __FILE__),
+                "supportedWaterSprayLevels" => __("supportedWaterSprayLevels", __FILE__),
+                "setWaterSprayLevel" => __("setWaterSprayLevel", __FILE__)
+            ],
+            "samsungce.runestoneHomeContext" => [
+                "supportedContexts" => __("supportedContexts", __FILE__),
+                "setContextSnapshot" => __("setContextSnapshot", __FILE__),
+                "setContext" => __("setContext", __FILE__),
+                "setRecentlyUsedApps" => __("setRecentlyUsedApps", __FILE__)
+            ],
+            "samsungce.sabbathMode" => [
+                "supportedActions" => __("supportedActions", __FILE__),
+                "status" => __("Statut", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "on" => __("Allumer", __FILE__)
+            ],
+            "samsungce.scaleSettings" => [
+                "enabled" => __("Activé", __FILE__)
+            ],
+            "samsungce.sendContents" => [
+                "supportedContentTypes" => __("supportedContentTypes", __FILE__),
+                "sendContentsmemo" => __("sendContents memo", __FILE__),
+                "sendContentsmedia" => __("sendContents media", __FILE__)
+            ],
+            "samsungce.sensingOnSuspendMode" => [
+                "sensingOnSuspendMode" => __("sensingOnSuspendMode", __FILE__)
+            ],
+            "samsungce.silentAction" => [
+                "actSilently" => __("actSilently", __FILE__)
+            ],
+            "samsungce.sleepDataInteroperation" => [
+                "sleepStatus" => __("sleepStatus", __FILE__),
+                "requestFeedback" => __("requestFeedback", __FILE__),
+                "resultFeedback" => __("resultFeedback", __FILE__),
+                "dataActivated" => __("dataActivated", __FILE__),
+                "linkageStartTime" => __("linkageStartTime", __FILE__),
+                "sleepData" => __("sleepData", __FILE__),
+                "maxDevices" => __("maxDevices", __FILE__),
+                "linkageStopTime" => __("linkageStopTime", __FILE__),
+                "connectedDevices" => __("connectedDevices", __FILE__),
+                "enabled" => __("Activé", __FILE__),
+                "linkageStatus" => __("linkageStatus", __FILE__),
+                "connectedDevicesWithName" => __("connectedDevicesWithName", __FILE__),
+                "setResultFeedback" => __("setResultFeedback", __FILE__),
+                "setSleepStatussleepOnset" => __("setSleepStatus sleepOnset", __FILE__),
+                "setSleepStatusawake" => __("setSleepStatus awake", __FILE__),
+                "setConnectedDevicesWithName" => __("setConnectedDevicesWithName", __FILE__),
+                "enable" => __("enable", __FILE__),
+                "disable" => __("disable", __FILE__),
+                "setSleepData" => __("setSleepData", __FILE__),
+                "setConnectedDevices" => __("setConnectedDevices", __FILE__),
+                "setDataActivated" => __("setDataActivated", __FILE__)
+            ],
+            "samsungce.soundTheme" => [
+                "soundTheme" => __("soundTheme", __FILE__),
+                "supportedSoundThemes" => __("supportedSoundThemes", __FILE__),
+                "setSoundTheme" => __("setSoundTheme", __FILE__)
+            ],
+            "samsungce.statefulLamp" => [
+                "brightnessLevel" => __("brightnessLevel", __FILE__),
+                "supportedBrightnessLevel" => __("supportedBrightnessLevel", __FILE__),
+                "switch" => __("switch", __FILE__),
+                "setBrightnessLevel" => __("setBrightnessLevel", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "on" => __("Allumer", __FILE__)
+            ],
+            "samsungce.steamClosetAutoCycleLink" => [
+                "steamClosetAutoCycleLink" => __("steamClosetAutoCycleLink", __FILE__),
+                "setSteamClosetAutoCycleLinkon" => __("setSteamClosetAutoCycleLink on", __FILE__),
+                "setSteamClosetAutoCycleLinkoff" => __("setSteamClosetAutoCycleLink off", __FILE__),
+                "linkSteamClosetCycle" => __("linkSteamClosetCycle", __FILE__)
+            ],
+            "samsungce.steamClosetCycle" => [
+                "supportedCycles" => __("supportedCycles", __FILE__),
+                "steamClosetCycle" => __("steamClosetCycle", __FILE__),
+                "referenceTable" => __("referenceTable", __FILE__),
+                "setSteamClosetCycle" => __("setSteamClosetCycle", __FILE__)
+            ],
+            "samsungce.steamClosetCyclePreset" => [
+                "maxNumberOfPresets" => __("maxNumberOfPresets", __FILE__),
+                "presets" => __("presets", __FILE__),
+                "delete" => __("delete", __FILE__),
+                "setSteamClosetCyclePreset" => __("setSteamClosetCyclePreset", __FILE__)
+            ],
+            "samsungce.steamClosetDelayEnd" => [
+                "remainingTime" => __("remainingTime", __FILE__),
+                "setDelayTime" => __("setDelayTime", __FILE__)
+            ],
+            "samsungce.steamClosetKeepFreshMode" => [
+                "operatingState" => __("operatingState", __FILE__),
+                "status" => __("Statut", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "on" => __("Allumer", __FILE__)
+            ],
+            "samsungce.steamClosetSanitizeMode" => [
+                "status" => __("Statut", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "on" => __("Allumer", __FILE__)
+            ],
+            "samsungce.stickCleanerDustBag" => [
+                "supportedStatus" => __("supportedStatus", __FILE__),
+                "usage" => __("usage", __FILE__),
+                "status" => __("Statut", __FILE__),
+                "reset" => __("reset", __FILE__)
+            ],
+            "samsungce.stickCleanerDustbinStatus" => [
+                "operatingState" => __("operatingState", __FILE__),
+                "lastEmptiedTime" => __("lastEmptiedTime", __FILE__),
+                "startEmptying" => __("startEmptying", __FILE__),
+                "stopEmptying" => __("stopEmptying", __FILE__)
+            ],
+            "samsungce.stickCleanerStatus" => [
+                "operatingState" => __("operatingState", __FILE__)
+            ],
+            "samsungce.stickCleanerStickStatus" => [
+                "mode" => __("Mode", __FILE__),
+                "status" => __("Statut", __FILE__),
+                "bleConnectionState" => __("bleConnectionState", __FILE__)
+            ],
+            "samsungce.switch" => [
+                "supportedSwitches" => __("supportedSwitches", __FILE__),
+                "availableSwitches" => __("availableSwitches", __FILE__),
+                "switch" => __("switch", __FILE__),
+                "setSwitchon" => __("setSwitch on", __FILE__),
+                "setSwitchoff" => __("setSwitch off", __FILE__)
+            ],
+            "samsungce.systemAirConditionerReservation" => [
+                "reservations" => __("reservations", __FILE__),
+                "maxNumberOfReservations" => __("maxNumberOfReservations", __FILE__)
+            ],
+            "samsungce.temperatureSetting" => [
+                "supportedDesiredTemperatures" => __("supportedDesiredTemperatures", __FILE__),
+                "desiredTemperature" => __("desiredTemperature", __FILE__),
+                "setDesiredTemperature" => __("setDesiredTemperature", __FILE__)
+            ],
+            "samsungce.timeZone" => [
+                "offset" => __("offset", __FILE__),
+                "zoneId" => __("zoneId", __FILE__),
+                "dstApplied" => __("dstApplied", __FILE__),
+                "setZoneId" => __("setZoneId", __FILE__)
+            ],
+            "samsungce.unavailableCapabilities" => [
+                "unavailableCapabilities" => __("unavailableCapabilities", __FILE__),
+                "unavailableCommands" => __("unavailableCommands", __FILE__)
+            ],
+            "samsungce.uvDeodorizing" => [
+                "uvDeodorizing" => __("uvDeodorizing", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "on" => __("Allumer", __FILE__)
+            ],
+            "samsungce.voiceStyle" => [
+                "supportedVoiceStyles" => __("supportedVoiceStyles", __FILE__),
+                "voiceStyle" => __("voiceStyle", __FILE__),
+                "setVoiceStyle" => __("setVoiceStyle", __FILE__)
+            ],
+            "samsungce.washerLabelScanCyclePreset" => [
+                "presets" => __("presets", __FILE__),
+                "setWasherLabelScanCyclePreset" => __("setWasherLabelScanCyclePreset", __FILE__),
+                "delete" => __("delete", __FILE__)
+            ],
+            "samsungce.waterDispenser" => [
+                "mode" => __("Mode", __FILE__),
+                "amount" => __("amount", __FILE__),
+                "amountResolution" => __("amountResolution", __FILE__),
+                "minSupportedAmount" => __("minSupportedAmount", __FILE__),
+                "hotTemperature" => __("hotTemperature", __FILE__),
+                "supportedHotTemperatures" => __("supportedHotTemperatures", __FILE__),
+                "maxSupportedAmount" => __("maxSupportedAmount", __FILE__),
+                "supportedModes" => __("Modes pris en charge", __FILE__),
+                "status" => __("Statut", __FILE__),
+                "setHotTemperature" => __("setHotTemperature", __FILE__),
+                "setMode" => __("Régler le mode", __FILE__),
+                "setAmount" => __("setAmount", __FILE__)
+            ],
+            "samsungce.waterPurifierColdWaterLock" => [
+                "waterPurifierColdWaterLock" => __("waterPurifierColdWaterLock", __FILE__),
+                "unlock" => __("unlock", __FILE__),
+                "lock" => __("lock", __FILE__)
+            ],
+            "samsungce.waterPurifierHotWaterLock" => [
+                "waterPurifierHotWaterLock" => __("waterPurifierHotWaterLock", __FILE__),
+                "unlock" => __("unlock", __FILE__),
+                "lock" => __("lock", __FILE__)
+            ],
+            "samsungce.waterPurifierMedicationMode" => [
+                "setMedicationMode" => __("setMedicationMode", __FILE__)
+            ],
+            "samsungce.waterPurifierOperatingState" => [
+                "operatingState" => __("operatingState", __FILE__)
+            ],
+            "samsungce.waterSterilizationOperatingState" => [
+                "remainingTime" => __("remainingTime", __FILE__),
+                "maxOperationTime" => __("maxOperationTime", __FILE__),
+                "stop" => __("Arrêter", __FILE__),
+                "start" => __("Démarrer", __FILE__)
+            ],
+            "samsungce.waterSterilizationSchedule" => [
+                "lastSterilizedTime" => __("lastSterilizedTime", __FILE__),
+                "scheduledTime" => __("scheduledTime", __FILE__),
+                "interval" => __("interval", __FILE__),
+                "startTime" => __("startTime", __FILE__),
+                "setStartTime" => __("setStartTime", __FILE__)
+            ],
+            "samsungce.weightMeasurement" => [
+                "weight" => __("weight", __FILE__)
+            ],
+            "samsungce.weightMeasurementCalibration" => [
+                "zeroCalibrate" => __("zeroCalibrate", __FILE__)
+            ],
+            "samsungce.welcomeCooling" => [
+                "latestRequestId" => __("latestRequestId", __FILE__),
+                "operatingState" => __("operatingState", __FILE__),
+                "start" => __("Démarrer", __FILE__)
+            ],
+            "samsungce.welcomeHumidity" => [
+                "latestRequestId" => __("latestRequestId", __FILE__),
+                "operatingState" => __("operatingState", __FILE__),
+                "start" => __("Démarrer", __FILE__)
+            ],
+            "samsungce.wifiConnectionInfo" => [
+                "signalLevel" => __("signalLevel", __FILE__),
+                "maxSignalLevel" => __("maxSignalLevel", __FILE__),
+                "ssid" => __("ssid", __FILE__)
+            ],
+            "samsungce.wifiKitSubDevices" => [
+                "numberOfConnectedDevices" => __("numberOfConnectedDevices", __FILE__),
+                "subDevices" => __("subDevices", __FILE__)
+            ],
+            "samsungim.announcement" => [
+                "enableState" => __("enableState", __FILE__),
+                "supportedCategories" => __("supportedCategories", __FILE__),
+                "supportedTypes" => __("supportedTypes", __FILE__),
+                "supportedMimes" => __("supportedMimes", __FILE__),
+                "setEnableStateenabled" => __("setEnableState enabled", __FILE__),
+                "setEnableStatedisabled" => __("setEnableState disabled", __FILE__),
+                "announce" => __("announce", __FILE__)
+            ],
+            "samsungim.bixbyContent" => [
+                "supportedModes" => __("Modes pris en charge", __FILE__),
+                "bixbyCommand" => __("bixbyCommand", __FILE__)
+            ],
+            "samsungim.chargerFirmware" => [
+                "mcuDeviceFwVer" => __("mcuDeviceFwVer", __FILE__),
+                "txicDeviceFwVer" => __("txicDeviceFwVer", __FILE__)
+            ],
+            "samsungim.chargingStatus" => [
+                "stoppedStatus" => __("stoppedStatus", __FILE__),
+                "chargingStatus" => __("chargingStatus", __FILE__)
+            ],
+            "samsungim.devicestatus" => [
+                "status" => __("Statut", __FILE__)
+            ],
+            "samsungim.findNode" => [
+                "disabledReason" => __("disabledReason", __FILE__),
+                "enabled" => __("Activé", __FILE__),
+                "setEnabled" => __("Activer ou désactiver", __FILE__),
+                "stfInstalled" => __("stfInstalled", __FILE__),
+                "stfUninstalled" => __("stfUninstalled", __FILE__)
+            ],
+            "samsungim.findNodeGeolocation" => [
+                "method" => __("method", __FILE__),
+                "heading" => __("heading", __FILE__),
+                "latitude" => __("latitude", __FILE__),
+                "accuracy" => __("accuracy", __FILE__),
+                "speed" => __("speed", __FILE__),
+                "longitude" => __("longitude", __FILE__),
+                "update" => __("update", __FILE__)
+            ],
+            "samsungim.firmwareAutoUpdate" => [
+                "autoUpdateEnabled" => __("autoUpdateEnabled", __FILE__),
+                "enableAutoUpdate" => __("enableAutoUpdate", __FILE__),
+                "disableAutoUpdate" => __("disableAutoUpdate", __FILE__)
+            ],
+            "samsungim.firmwareServer" => [
+                "server" => __("server", __FILE__),
+                "setServer" => __("setServer", __FILE__)
+            ],
+            "samsungim.hubOnboarding" => [
+                "onboarding" => __("onboarding", __FILE__),
+                "reset" => __("reset", __FILE__)
+            ],
+            "samsungim.hueSyncMode" => [
+                "mode" => __("Mode", __FILE__)
+            ],
+            "samsungim.ledNotification" => [
+                "ledNotification" => __("ledNotification", __FILE__),
+                "enableLedNotification" => __("enableLedNotification", __FILE__),
+                "disableLedNotification" => __("disableLedNotification", __FILE__)
+            ],
+            "samsungim.nearbyDetection" => [
+                "status" => __("Statut", __FILE__),
+                "refresh" => __("Rafraîchir", __FILE__),
+                "stfInstalled" => __("stfInstalled", __FILE__),
+                "stfUninstalled" => __("stfUninstalled", __FILE__),
+                "off" => __("Éteindre", __FILE__),
+                "on" => __("Allumer", __FILE__)
+            ],
+            "samsungim.networkAudioGroupInfo" => [
+                "groupName" => __("groupName", __FILE__),
+                "role" => __("role", __FILE__),
+                "channel" => __("channel", __FILE__),
+                "stereoType" => __("stereoType", __FILE__),
+                "masterDi" => __("masterDi", __FILE__),
+                "acmMode" => __("acmMode", __FILE__),
+                "status" => __("Statut", __FILE__),
+                "masterName" => __("masterName", __FILE__),
+                "setGroupName" => __("setGroupName", __FILE__),
+                "setAcmMode" => __("setAcmMode", __FILE__),
+                "setRole" => __("setRole", __FILE__),
+                "setMasterDi" => __("setMasterDi", __FILE__),
+                "setMasterName" => __("setMasterName", __FILE__),
+                "setChannel" => __("setChannel", __FILE__),
+                "setStereoType" => __("setStereoType", __FILE__),
+                "setStatus" => __("setStatus", __FILE__)
+            ],
+            "samsungim.networkAudioMode" => [
+                "mode" => __("Mode", __FILE__),
+                "setMode" => __("Régler le mode", __FILE__)
+            ],
+            "samsungim.networkAudioTrackData" => [
+                "appName" => __("appName", __FILE__),
+                "source" => __("source", __FILE__),
+                "setSource" => __("setSource", __FILE__),
+                "setAppName" => __("setAppName", __FILE__)
+            ],
+            "samsungim.requestInvitation" => [
+                "requestInvitation" => __("requestInvitation", __FILE__),
+                "held" => __("held", __FILE__),
+                "double" => __("double", __FILE__),
+                "pushed" => __("pushed", __FILE__),
+                "update" => __("update", __FILE__)
+            ],
+            "samsungim.ringMobile" => [
+                "held" => __("held", __FILE__),
+                "double" => __("double", __FILE__),
+                "ringMobile" => __("ringMobile", __FILE__),
+                "pushed" => __("pushed", __FILE__),
+                "update" => __("update", __FILE__)
+            ],
+            "samsungim.samsungaccount" => [
+                "signInStatus" => __("signInStatus", __FILE__),
+                "signIn" => __("signIn", __FILE__),
+                "signOut" => __("signOut", __FILE__)
+            ],
+            "samsungim.selfTest" => [
+                "report" => __("report", __FILE__),
+                "run" => __("run", __FILE__)
+            ],
+            "samsungim.sthubeui" => [
+                "hubEui" => __("hubEui", __FILE__),
+                "hubDeviceId" => __("hubDeviceId", __FILE__),
+                "hubOnboardingStatus" => __("hubOnboardingStatus", __FILE__)
+            ],
+            "samsungim.wifi" => [
+                "connectionInfo" => __("connectionInfo", __FILE__),
+                "scanResults" => __("scanResults", __FILE__),
+                "update" => __("update", __FILE__),
+                "getScanResults" => __("getScanResults", __FILE__)
+            ],
+            "samsungvd.aiAction" => [
+                "curationSupport" => __("curationSupport", __FILE__),
+                "imageSupport" => __("imageSupport", __FILE__),
+                "sendContent" => __("sendContent", __FILE__)
+            ],
+            "samsungvd.art" => [
+                "setArtOn" => __("setArtOn", __FILE__)
+            ],
+            "samsungvd.audioGroupInfo" => [
+                "role" => __("role", __FILE__),
+                "channel" => __("channel", __FILE__),
+                "status" => __("Statut", __FILE__)
+            ],
+            "samsungvd.audioSoundMode" => [
+                "soundMode" => __("soundMode", __FILE__),
+                "displayStatus" => __("displayStatus", __FILE__),
+                "supportedSoundModes" => __("supportedSoundModes", __FILE__),
+                "setSoundMode" => __("setSoundMode", __FILE__)
+            ],
+            "samsungvd.homeApp" => [
+                "supportedViewModesMap" => __("supportedViewModesMap", __FILE__),
+                "supportedViewModes" => __("supportedViewModes", __FILE__),
+                "setHomeApp" => __("setHomeApp", __FILE__)
+            ],
+            "samsungvd.launchService" => [
+                "launchTVPlus" => __("launchTVPlus", __FILE__)
+            ],
+            "samsungvd.multiview" => [
+                "supportedViewModesMap" => __("supportedViewModesMap", __FILE__),
+                "supportedViewModes" => __("supportedViewModes", __FILE__),
+                "setMultiview" => __("setMultiview", __FILE__)
+            ],
+            "samsungvd.refresh" => [
+                "refresh" => __("Rafraîchir", __FILE__)
+            ],
+            "samsungvd.remoteControl" => [
+                "send" => __("send", __FILE__)
+            ],
+            "samsungvd.soundDetection" => [
+                "soundDetected" => __("soundDetected", __FILE__)
+            ],
+            "samsungvd.tvChannel" => [
+                "tvChannel" => __("tvChannel", __FILE__),
+                "tvChannelName" => __("tvChannelName", __FILE__),
+                "channelDown" => __("channelDown", __FILE__),
+                "setTvChannel" => __("setTvChannel", __FILE__),
+                "channelUp" => __("channelUp", __FILE__),
+                "setTvChannelName" => __("setTvChannelName", __FILE__)
+            ],
+            "sec.appliedHubGroupMemberState" => [
+                "hubGroupId" => __("hubGroupId", __FILE__),
+                "role" => __("role", __FILE__),
+                "lastTriggerType" => __("lastTriggerType", __FILE__),
+                "primaryZigbeeReachable" => __("primaryZigbeeReachable", __FILE__),
+                "preferredHubStatus" => __("preferredHubStatus", __FILE__)
+            ],
+            "sec.calmConnectionCare" => [
+                "role" => __("role", __FILE__),
+                "protocols" => __("protocols", __FILE__),
+                "version" => __("Version", __FILE__)
+            ],
+            "sec.deviceConnectionState" => [
+                "deviceConnectionState" => __("deviceConnectionState", __FILE__),
+                "refreshConnection" => __("refreshConnection", __FILE__)
+            ],
+            "sec.networkConfiguration" => [
+                "activatedNetwork" => __("activatedNetwork", __FILE__),
+                "supportedNetwork" => __("supportedNetwork", __FILE__)
+            ],
+            "sec.smartthingsHub" => [
+                "threadHardwareAvailability" => __("threadHardwareAvailability", __FILE__),
+                "availability" => __("availability", __FILE__),
+                "deviceId" => __("deviceId", __FILE__),
+                "zigbeeHardwareAvailability" => __("zigbeeHardwareAvailability", __FILE__),
+                "version" => __("Version", __FILE__),
+                "threadRequiresExternalHardware" => __("threadRequiresExternalHardware", __FILE__),
+                "zigbeeRequiresExternalHardware" => __("zigbeeRequiresExternalHardware", __FILE__),
+                "eui" => __("eui", __FILE__),
+                "lastOnboardingResult" => __("lastOnboardingResult", __FILE__),
+                "zwaveHardwareAvailability" => __("zwaveHardwareAvailability", __FILE__),
+                "zwaveRequiresExternalHardware" => __("zwaveRequiresExternalHardware", __FILE__),
+                "state" => __("État", __FILE__),
+                "onboardingProgress" => __("onboardingProgress", __FILE__),
+                "lastOnboardingErrorCode" => __("lastOnboardingErrorCode", __FILE__),
+                "onboarding" => __("onboarding", __FILE__),
+                "cancelOnboarding" => __("cancelOnboarding", __FILE__)
+            ],
+            "signalahead13665.coffeemakerprogramsv2" => [
+                "availablePrograms" => __("availablePrograms", __FILE__),
+                "program" => __("program", __FILE__),
+                "stop" => __("Arrêter", __FILE__),
+                "setProgram" => __("setProgram", __FILE__)
+            ],
+            "signalahead13665.dryerprogramsv2" => [
+                "availablePrograms" => __("availablePrograms", __FILE__),
+                "program" => __("program", __FILE__),
+                "stop" => __("Arrêter", __FILE__),
+                "setProgram" => __("setProgram", __FILE__)
+            ],
+            "signalahead13665.washerprogramsv2" => [
+                "availablePrograms" => __("availablePrograms", __FILE__),
+                "program" => __("program", __FILE__),
+                "stop" => __("Arrêter", __FILE__),
+                "setProgram" => __("setProgram", __FILE__)
+            ],
+            "stse.cubeAction" => [
+                "cubeAction" => __("cubeAction", __FILE__)
+            ],
+            "stse.cubeFace" => [
+                "cubeFace" => __("cubeFace", __FILE__)
+            ],
+            "stse.deviceMode" => [
+                "mode" => __("Mode", __FILE__)
+            ],
+            "stse.invisibleCapabilities" => [
+                "invisibleCapabilities" => __("invisibleCapabilities", __FILE__)
+            ],
+            "stsolutions.demandResponseMode" => [
+                "mode" => __("Mode", __FILE__),
+                "setMode" => __("Régler le mode", __FILE__)
+            ],
+            "stsolutions.demandResponseStatus" => [
+                "enrollmentStatusCode" => __("enrollmentStatusCode", __FILE__),
+                "currentStatus" => __("currentStatus", __FILE__),
+                "enrollmentStatus" => __("enrollmentStatus", __FILE__)
+            ],
+            "stsolutions.message" => [
+                "text" => __("text", __FILE__)
+            ],
+            "stus.softwareGeneration" => [
+                "generation" => __("generation", __FILE__)
+            ],
+            "valleyboard16460.debug" => [
+                "value" => __("value", __FILE__),
+                "setValue" => __("setValue", __FILE__),
+                "clear" => __("clear", __FILE__)
+            ],
+            "valleyboard16460.httprequestpath" => [
+                "path" => __("path", __FILE__),
+                "setPath" => __("setPath", __FILE__)
+            ],
+            "valleyboard16460.info" => [
+                "value" => __("value", __FILE__),
+                "setValue" => __("setValue", __FILE__),
+                "clear" => __("clear", __FILE__)
+            ],
+            "watchdigit58804.actualfanspeed" => [
+                "actualFanSpeed" => __("actualFanSpeed", __FILE__),
+                "setActualFanSpeed" => __("setActualFanSpeed", __FILE__)
+            ],
+            "watchdigit58804.automode" => [
+                "autoMode" => __("autoMode", __FILE__),
+                "setAutoMode" => __("setAutoMode", __FILE__)
+            ],
+            "watchdigit58804.errorstring" => [
+                "error" => __("error", __FILE__),
+                "setError" => __("setError", __FILE__)
+            ],
+            "watchdigit58804.filterchangeneeded" => [
+                "filterChangeNeeded" => __("filterChangeNeeded", __FILE__),
+                "setFilterChangeNeeded" => __("setFilterChangeNeeded", __FILE__)
+            ],
+            "watchdigit58804.outdoorunitdefrosting" => [
+                "outdoorUnitDefrosting" => __("outdoorUnitDefrosting", __FILE__),
+                "setOutdoorUnitDefrosting" => __("setOutdoorUnitDefrosting", __FILE__)
+            ],
+            "watchdigit58804.standbymode" => [
+                "standbyMode" => __("standbyMode", __FILE__),
+                "setStandbyMode" => __("setStandbyMode", __FILE__)
+            ],
+            "watchdigit58804.systempreheating" => [
+                "systemPreheating" => __("systemPreheating", __FILE__),
+                "setSystemPreheating" => __("setSystemPreheating", __FILE__)
+            ],
+            "watchdigit58804.thermostatfansetting" => [
+                "thermostatFanSetting" => __("thermostatFanSetting", __FILE__),
+                "setThermostatFanSetting" => __("setThermostatFanSetting", __FILE__)
+            ],
+            "watchforge35799.averagePower" => [
+                "averagepower" => __("averagepower", __FILE__)
+            ],
+            "watchforge35799.dailyCost" => [
+                "dailycost" => __("dailycost", __FILE__)
+            ],
+            "watchforge35799.dailyEnergy" => [
+                "dailyenergy" => __("dailyenergy", __FILE__)
+            ],
+            "watchforge35799.eyedroLicense" => [
+                "license" => __("license", __FILE__)
+            ],
+            "watchforge35799.manual" => [
+                "manual" => __("Manuel", __FILE__)
+            ],
+            "watchforge35799.monthlyCost" => [
+                "monthlycost" => __("monthlycost", __FILE__)
+            ],
+            "watchforge35799.monthlyEnergy" => [
+                "monthlyenergy" => __("monthlyenergy", __FILE__)
+            ],
+            "watchforge35799.refreshRate" => [
+                "rate" => __("rate", __FILE__)
+            ],
+            "watchpanel55613.lccthermostat" => [
+                "drcapable" => __("drcapable", __FILE__)
+            ],
+            "watchpanel55613.tccthermostat" => [
+                "drcapable" => __("drcapable", __FILE__)
             ],
         ];
 

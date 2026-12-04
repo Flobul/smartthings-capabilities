@@ -13,63 +13,56 @@ jobs:
       contents: write
     steps:
       - name: "Checkout files"
-        uses: actions/checkout@v3
-
-      - name: "Setup smartthings-cli"
-        run: |
-          wget "https://github.com/SmartThingsCommunity/smartthings-cli/releases/download/%40smartthings%2Fcli%401.8.2/smartthings-linux-x64.tar.gz"
-          tar -xvf smartthings-linux-x64.tar.gz
+        uses: actions/checkout@v7
 
       - name: "Set up environment variables"
+        env:
+          SMARTTHINGS_TOKENS: ${{ secrets.SMARTTHINGS_TOKENS }}
         run: |
-          SMARTTHINGS_TOKEN=$(echo ${{ secrets.SMARTTHINGS_TOKENS }} | head -n 1)
-          echo "SMARTTHINGS_TOKEN=$SMARTTHINGS_TOKEN" >> $GITHUB_ENV
+          python3 - <<'PY'
+          import os
+          tokens = os.environ.get("SMARTTHINGS_TOKENS", "").splitlines()
+          if not tokens or not tokens[0].strip():
+              raise SystemExit("No SmartThings token configured")
+          with open(os.environ["GITHUB_ENV"], "a") as output:
+              output.write("SMARTTHINGS_TOKEN=" + tokens[0].strip() + "\n")
+          PY
 
       - name: "Download smartthings capabilities"
-        run: ./smartthings capabilities -s -j --token "${{ env.SMARTTHINGS_TOKEN }}" -o capabilities.json
+        run: python3 scripts/discover_capabilities.py --from-catalog --extras extra_capabilities_fix.json --output discovered_capabilities.json
+
+      - name: "Discover capabilities declared by devices"
+        run: |
+          # Preserve the merged live catalog when the token lacks device-read scope.
+          if ! python3 scripts/discover_capabilities.py --catalog discovered_capabilities.json --extras extra_capabilities_fix.json --output discovered_capabilities.json --from-devices; then
+            echo "::warning::Device discovery unavailable; using catalog and explicit capabilities"
+          fi
 
       - name: "Process capabilities"
-        run: |
-          mkdir -p json
-          count=0
+        run: python3 scripts/download_capabilities.py --registry discovered_capabilities.json --directory json --report capability_download_report.json
 
-          process_capability() {
-            local id=$1
-            local version=$2
-            echo "Processing $id version $version"
-            ./smartthings capabilities $id -s -j --token "${{ env.SMARTTHINGS_TOKEN }}" -o json/$id.json || true
-            ./smartthings capabilities:presentation $id $version -j --token "${{ env.SMARTTHINGS_TOKEN }}" -o json/${id}Presentation.json || true
-            ./smartthings capabilities:translations $id $version fr -j --token "${{ env.SMARTTHINGS_TOKEN }}" -o json/$id.i18n.fr.json || true
-            ./smartthings capabilities:translations $id $version en -j --token "${{ env.SMARTTHINGS_TOKEN }}" -o json/$id.i18n.en.json || true
-          }
-
-          jq -c '.[]' capabilities.json | while read capability; do
-            id=$(echo $capability | jq -r '.id')
-            version=$(echo $capability | jq -r '.version')
-            process_capability $id $version
-            count=$((count+1))
-          done
-
-          if [ -f extra_capabilities_fix.json ]; then
-            jq -c '.[]' extra_capabilities_fix.json | while read capa; do
-              id=$(echo $capa | jq -r '.id')
-              version=$(echo $capa | jq -r '.version')
-              process_capability $id $version
-              count=$((count+1))
-            done
-          fi
+      - name: "Upload capability discovery report"
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: capability-discovery
+          path: |
+            discovered_capabilities.json
+            capability_download_report.json
+          if-no-files-found: warn
 
       - name: "Generate README.md"
         run: |
           PRINT="## SmartThings Capabilities\n"
-          PRINT+="#### Last Update: "$(date -I)"\n"
+          PRINT+="#### Last Update: $(date -I)\n"
           PRINT+="#### Edited by Flobul for Jeedom solution\n\n"
           PRINT+="* [SmartThings Reference](https://smartthings.developer.samsung.com/docs/api-ref/capabilities.html)\n"
           PRINT+="* [SmartThings API](https://smartthings.developer.samsung.com/docs/api-ref/st-api.html#tag/capabilities)\n"
           PRINT+="* [SmartThings CLI](https://github.com/SmartThingsCommunity/smartthings-cli)\n"
           PRINT+="* [Create Personal Access Token](https://account.smartthings.com/tokens)\n"
           PRINT+="* [Plugin Documentation](https://flobul-domotique.fr/documentation-du-plugin-smartthings-pour-jeedom/)\n"
-          PRINT+="* [Plugin Jeedom Market](https://market.jeedom.com/index.php?v=d&p=market_display&id=4099)\n\n\n"
+          PRINT+="* [Plugin Jeedom Market](https://market.jeedom.com/index.php?v=d&p=market_display&id=4099)\n"
+          PRINT+="* [Capacités constructeur et découverte complémentaire](./docs/CAPABILITY_DISCOVERY.md)\n\n\n"
           PRINT+="| Capability | Version | Status | Capability Presentation | Translation i18n |\n"
           PRINT+="| ---- | ---- | ---- | ---- | ---- |\n\n"
 
@@ -169,10 +162,14 @@ jobs:
             git push origin "$branch_name" --force
 
             if [ -n "$pr_number" ]; then
+              # Markdown fences are literal, not shell command substitutions.
+              # shellcheck disable=SC2016
               body=$(printf 'Updated changes for %s\n\n```diff\n%s\n```' "$file" "$diff_output")
               gh pr edit "$pr_number" --body "$body" || true
               echo "Updated existing PR #$pr_number for $file"
             else
+              # Markdown fences are literal, not shell command substitutions.
+              # shellcheck disable=SC2016
               body=$(printf 'Automated update for %s\n\n```diff\n%s\n```' "$file" "$diff_output")
               gh pr create \
                 --title "Update $file" \

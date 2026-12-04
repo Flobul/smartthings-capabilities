@@ -1,0 +1,4580 @@
+{
+  "source": {
+    "repository": "pySmartThings/capabilities",
+    "commit": "0c2b03fe775be8b2717234d83a66cd96f90c28aa",
+    "archive_sha256": "ccfc5b881871ff76b9968e9f98a1bf459df40c89879ebc66e175a224c1ba0ff2"
+  },
+  "records": [
+    {
+      "id": "abateachieve62503.statelessAudioMute",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/abateachieve62503/abateachieve62503.statelessAudioMute.json",
+      "sha256": "e9bac65d38ee3e77cc2e731c7b29069a3050f5ae559b79f716d0b1491dddca00"
+    },
+    {
+      "id": "abateachieve62503.statelessAudioVolumeDown",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/abateachieve62503/abateachieve62503.statelessAudioVolumeDown.json",
+      "sha256": "55a7d2fd85092bdb06c04001603dd3160268869237437af77e50340253a7012d"
+    },
+    {
+      "id": "abateachieve62503.statelessAudioVolumeUp",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/abateachieve62503/abateachieve62503.statelessAudioVolumeUp.json",
+      "sha256": "395b2948fb3bf5c6e45c040332cdd3bbd5954772527b53333afca95eed4cb657"
+    },
+    {
+      "id": "abateachieve62503.statelessChannelDown",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/abateachieve62503/abateachieve62503.statelessChannelDown.json",
+      "sha256": "53e84f06e71001326bca66c57183277dc6950897c2eab6fe421821ff9403c715"
+    },
+    {
+      "id": "abateachieve62503.statelessChannelUp",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/abateachieve62503/abateachieve62503.statelessChannelUp.json",
+      "sha256": "a020aec4950a2a7e2648a7ac64ff145bc27ff0a34d896907911064963b6dbf90"
+    },
+    {
+      "id": "abateachieve62503.statelessFanspeedDecrease",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/abateachieve62503/abateachieve62503.statelessFanspeedDecrease.json",
+      "sha256": "cb1a6d5b6dd8708dcb2435960e696806cfa228ca4385ca511767ddcf5b4f5ad0"
+    },
+    {
+      "id": "abateachieve62503.statelessFanspeedIncrease",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/abateachieve62503/abateachieve62503.statelessFanspeedIncrease.json",
+      "sha256": "5c338cf7a5200ee08c536b63ad25584704509777e0607e8e71fc95b46d80be1e"
+    },
+    {
+      "id": "abateachieve62503.statelessPowerOff",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/abateachieve62503/abateachieve62503.statelessPowerOff.json",
+      "sha256": "ec7a6631e36e6054c71bd022a855f5c85e74b089b9f3e40a3ae7bf7ac0b5b601"
+    },
+    {
+      "id": "abateachieve62503.statelessPowerOn",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/abateachieve62503/abateachieve62503.statelessPowerOn.json",
+      "sha256": "ce85dd8cddf1190cc5c5b7eb34a82ac737692700715260730ef952d8ee78d4d3"
+    },
+    {
+      "id": "absoluteweather46907.languageSupport",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/absoluteweather46907/absoluteweather46907.languageSupport.json",
+      "sha256": "bc309f307d9e8820e47c826132f06dd8bfdca448ade0b8eb0cd4cddb12c244c5"
+    },
+    {
+      "id": "absoluteweather46907.lock",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/absoluteweather46907/absoluteweather46907.lock.json",
+      "sha256": "75132a2843954bd5e013fb19094ee0aa3e10e1cb35ec10ab5262357c1cb9934a"
+    },
+    {
+      "id": "absoluteweather46907.lockstaterelease",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/absoluteweather46907/absoluteweather46907.lockstaterelease.json",
+      "sha256": "b2617433cdea795be7aa3ed8129b7d2d33558ae3b44d674fcb132c5ebe3cc96b"
+    },
+    {
+      "id": "amberpiano10217.bindingInfo",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/amberpiano10217/amberpiano10217.bindingInfo.json",
+      "sha256": "c1cfa9ee907404d8b1dbd337cfd7154360025c77c92f656cbdea81b2cc78a9fe"
+    },
+    {
+      "id": "amberpiano10217.cluster",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/amberpiano10217/amberpiano10217.cluster.json",
+      "sha256": "030708ee4a29d8e7b574659e043f8a59117b6ab7671f8b9b67f1a16e488c8f45"
+    },
+    {
+      "id": "amberpiano10217.controllerStatus",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/amberpiano10217/amberpiano10217.controllerStatus.json",
+      "sha256": "80e2c6e2cac2e210f8bd6ec0a9f6560e80d136f9e952faafdac925f1a7230910"
+    },
+    {
+      "id": "amberpiano10217.detectionInterval",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/amberpiano10217/amberpiano10217.detectionInterval.json",
+      "sha256": "632e3c16665da0a7443d4eff10cd18bf754d18937cec84e549d67659412ae535"
+    },
+    {
+      "id": "amberpiano10217.deviceEui",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/amberpiano10217/amberpiano10217.deviceEui.json",
+      "sha256": "ac449cd3156eff9c6e49dacab3d24dcb182185964af35ccb39ec706e524880a9"
+    },
+    {
+      "id": "amberpiano10217.deviceinfo",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/amberpiano10217/amberpiano10217.deviceinfo.json",
+      "sha256": "282733f6397f76b2d6954cce707b53467e8945be67a843e8b622b5a805b99fdb"
+    },
+    {
+      "id": "amberpiano10217.groupAdd",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/amberpiano10217/amberpiano10217.groupAdd.json",
+      "sha256": "ca1c9a1c2a6419dc5a1f46c7097e1ee46f3682e08128e75cf7d5bf2e9a33d1b2"
+    },
+    {
+      "id": "amberpiano10217.groupInfo",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/amberpiano10217/amberpiano10217.groupInfo.json",
+      "sha256": "1128ee3f15283aa3ab618f89cdffa995bc79b8490ac4a2f20cf7a834ceecb7df"
+    },
+    {
+      "id": "amberpiano10217.groupRemove",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/amberpiano10217/amberpiano10217.groupRemove.json",
+      "sha256": "441391a39e39ffd6249b235ad03b764fef6f64fb44570cbb0e0d65f990b93153"
+    },
+    {
+      "id": "amberpiano10217.groupRemoveAll",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/amberpiano10217/amberpiano10217.groupRemoveAll.json",
+      "sha256": "082fbf5168a34be74f527e9054343891faa157fa464ae7159193c0099b980216"
+    },
+    {
+      "id": "amberpiano10217.monitoredApproachDistance",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/amberpiano10217/amberpiano10217.monitoredApproachDistance.json",
+      "sha256": "caf1910a5702780b37203f787987414274ba2063a827111d36d39e8fee554495"
+    },
+    {
+      "id": "amberpiano10217.object",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/amberpiano10217/amberpiano10217.object.json",
+      "sha256": "fab0b7a0fb595ca27ad683babac738dd982373be6b5bf631f87fcc6e52613611"
+    },
+    {
+      "id": "amberpiano10217.presenceDetectionStatus",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/amberpiano10217/amberpiano10217.presenceDetectionStatus.json",
+      "sha256": "b17124f7bb06fa2da8f1c2c0f64d797bb79078f2e5c562e5145b002045ec0e06"
+    },
+    {
+      "id": "amberpiano10217.sensorDetectionSensitivity",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/amberpiano10217/amberpiano10217.sensorDetectionSensitivity.json",
+      "sha256": "7de2ec9e64dff661752356a8b4f5f4eb1f68b2b7e70ba160a8472ee44c60fa65"
+    },
+    {
+      "id": "amberpiano10217.sensorMonitoringMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/amberpiano10217/amberpiano10217.sensorMonitoringMode.json",
+      "sha256": "0bdfb2b679d9ce03ee0d3f1b8c4d3b2674f7a352e3450ea17360eeb67826da54"
+    },
+    {
+      "id": "amberpiano10217.virtualThingType",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/amberpiano10217/amberpiano10217.virtualThingType.json",
+      "sha256": "45d42fd1d907cf0929045827e11c48c25928bbcf94021cbb07ec089607782d1a"
+    },
+    {
+      "id": "custom.accessibility",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.accessibility.json",
+      "sha256": "d949627782be41d2e57841ce06e815d66ee6ee5bf2f344960299a224466334fb"
+    },
+    {
+      "id": "custom.airConditionerOdorController",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.airConditionerOdorController.json",
+      "sha256": "63dd8d8138eeeb77df1342bc730cb6ae3fa29b802d284cd647cc02d7ab10527e"
+    },
+    {
+      "id": "custom.airConditionerOptionalMode",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.airConditionerOptionalMode.json",
+      "sha256": "ec465107bbd25ae8e49ae0e6260b23ae0e80541e2d8fbace2432be46f9818ed3"
+    },
+    {
+      "id": "custom.airConditionerTropicalNightMode",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.airConditionerTropicalNightMode.json",
+      "sha256": "7ccf16da88d6f79536316a12ca47f8c29e0690b3a14f9106d54a7f890c53223f"
+    },
+    {
+      "id": "custom.airPurifierOperationMode",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.airPurifierOperationMode.json",
+      "sha256": "53137dbfae5f97d9e69a03518c96fe8b646421023135cb4815e68ec1fd8fc1b0"
+    },
+    {
+      "id": "custom.airQualityMaxLevel",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.airQualityMaxLevel.json",
+      "sha256": "e672208b3de68f678e47997dde8f47ff8a5d95845e69aba7e3fd08c5a602bb5c"
+    },
+    {
+      "id": "custom.autoCleaningMode",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.autoCleaningMode.json",
+      "sha256": "4dcf7deb5ed300865f279cc9c7ef6c67b1879ef24f77a39762b757ea3706dc29"
+    },
+    {
+      "id": "custom.cooktopOperatingState",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.cooktopOperatingState.json",
+      "sha256": "c387e25620d093227bbcfaa39dc6549e306d5e8967f65d55a36ab5144e98f29a"
+    },
+    {
+      "id": "custom.deodorFilter",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.deodorFilter.json",
+      "sha256": "fbe3182b36febda3509df79ab90138efa5e9e058c09fb353961dc7e784654cb0"
+    },
+    {
+      "id": "custom.deviceDependencyStatus",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.deviceDependencyStatus.json",
+      "sha256": "8ecace2ffadc99f9ac0ce4c9484881777e3514689db2ecf4aa355886aedb60eb"
+    },
+    {
+      "id": "custom.deviceReportStateConfiguration",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.deviceReportStateConfiguration.json",
+      "sha256": "80737d88d74d7f7a67bead892d18b4e8976159ec54ba5ccbbc5a9e01b93dea2b"
+    },
+    {
+      "id": "custom.disabledCapabilities",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.disabledCapabilities.json",
+      "sha256": "e8fa94b2bdcdb1be8cb8d0cf82f491ae807d6f0f1cabf3f17d427059d2ed4f39"
+    },
+    {
+      "id": "custom.disabledComponents",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.disabledComponents.json",
+      "sha256": "7360e231338c1eac6484efa7fb04b504cad2e681183628d6a55469239ad5f26b"
+    },
+    {
+      "id": "custom.dishwasherDelayStartTime",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.dishwasherDelayStartTime.json",
+      "sha256": "367d8b9891a1e42ed3a56e31476d74dd899602ad010de3003b137217e459d4e2"
+    },
+    {
+      "id": "custom.dishwasherOperatingPercentage",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.dishwasherOperatingPercentage.json",
+      "sha256": "f1526fba00b655ad6e332d0a16e6bfacb48d19b41756d5965e1e0fd267b897b7"
+    },
+    {
+      "id": "custom.dishwasherOperatingProgress",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.dishwasherOperatingProgress.json",
+      "sha256": "e551615e36dfcf98b512b2cb07afa7b46245f0897adc76da701274839843a66d"
+    },
+    {
+      "id": "custom.doNotDisturbMode",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.doNotDisturbMode.json",
+      "sha256": "ffe9c2d53f91f53b2271149fdc3e86043369b436a797941536d9ff340e02e4b2"
+    },
+    {
+      "id": "custom.dryerDryLevel",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.dryerDryLevel.json",
+      "sha256": "f690811d78d99fa09305061d8884cfb3480b10c35a284cc068d859b37ec5825e"
+    },
+    {
+      "id": "custom.dryerWrinklePrevent",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.dryerWrinklePrevent.json",
+      "sha256": "aef79254e904085bae04906ff97aae3f7122a1d0ce171d0f8ef17757261c682f"
+    },
+    {
+      "id": "custom.dustFilter",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.dustFilter.json",
+      "sha256": "8aedf7e454cd69ee4044cf740a48bda49a756495524e09737a14a03419d7e9c8"
+    },
+    {
+      "id": "custom.electricHepaFilter",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.electricHepaFilter.json",
+      "sha256": "c5bae2a2ebe810c729806e07c30b09d35249aaeeb423a2e8b3ef158cf45ade9a"
+    },
+    {
+      "id": "custom.energyType",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.energyType.json",
+      "sha256": "4df63cdb5fa69911acac33b3315ce518b74b43b4f62762fec1cdb8e015b71988"
+    },
+    {
+      "id": "custom.error",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.error.json",
+      "sha256": "1916150a4bff22d877eca246f5bc3ddd4156000f4cb4352dfd2b2c7adffb4fa8"
+    },
+    {
+      "id": "custom.filterUsageTime",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.filterUsageTime.json",
+      "sha256": "6597d6eb3d0834a1b92ccea6898505afa443b867fc542747b2fcdf7cd4e3ba90"
+    },
+    {
+      "id": "custom.fridgeMode",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.fridgeMode.json",
+      "sha256": "ea5715984b7a92ee41fed7703b7cb617af99945992af8d02efd891042d736d76"
+    },
+    {
+      "id": "custom.hepaFilter",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.hepaFilter.json",
+      "sha256": "c30c8e60ebce0f2ef7ce4f164814e2f557ea6c7eb95221bce5db9db10465176c"
+    },
+    {
+      "id": "custom.jobBeginningStatus",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.jobBeginningStatus.json",
+      "sha256": "a49b96240bfd9c65c05c3f28e89e972c44fa07e205846691d7d251095144eb6f"
+    },
+    {
+      "id": "custom.launchapp",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.launchapp.json",
+      "sha256": "439d9bf820702bf20a718fe7422a496fe89b594ebb535656974e250561306364"
+    },
+    {
+      "id": "custom.lowerDevicePower",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.lowerDevicePower.json",
+      "sha256": "b7bab869e89b63ce4a0dea1464926e65bf56abfb18fce7fece2b8cdf1750a964"
+    },
+    {
+      "id": "custom.ocfResourceVersion",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/custom/custom.ocfResourceVersion.json",
+      "sha256": "3101341d3e817d55fad748839f242560858c11840c109cd03ce2ca5a9c30aee7"
+    },
+    {
+      "id": "custom.outingMode",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.outingMode.json",
+      "sha256": "00b8ef9e78a676d22a72492430866625728062e0b33e8e80c3137276df1839c5"
+    },
+    {
+      "id": "custom.ovenCavityStatus",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.ovenCavityStatus.json",
+      "sha256": "80e8343b0ba28e2a75b02932feaf137dc9a8aefa9d9d814ea640fdcef88091f5"
+    },
+    {
+      "id": "custom.periodicSensing",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.periodicSensing.json",
+      "sha256": "68de31505ef93636eda3a5e0c3902e8f40c7fa79dcd2b56bdc2d4d3200f69990"
+    },
+    {
+      "id": "custom.picturemode",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.picturemode.json",
+      "sha256": "92a03e0164091f41b0161731109790328871c2d91f2a63f769efa3a2507cd35c"
+    },
+    {
+      "id": "custom.recording",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.recording.json",
+      "sha256": "991e2c356e2b43cd846dbab5649baec903be4b0ce00513a594bff16d4255c6b4"
+    },
+    {
+      "id": "custom.soundmode",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.soundmode.json",
+      "sha256": "4761d5d58a47d30d4c0b42c6f9691511d44b14f5b7c66c6d2d301eec5ed2bead"
+    },
+    {
+      "id": "custom.spiMode",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.spiMode.json",
+      "sha256": "63e7e0fee8add23e231c729a60c90fd7bd951898960acc25b5b374aba6bda5f3"
+    },
+    {
+      "id": "custom.steamClosetOperatingState",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.steamClosetOperatingState.json",
+      "sha256": "af3bdf0abdcc0f0793b376fc0c7cad0bfd8cf9a7c4474ddaa3652de4ebb3502d"
+    },
+    {
+      "id": "custom.steamClosetWrinklePrevent",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.steamClosetWrinklePrevent.json",
+      "sha256": "96e06471f94d92dac93c57974e3cdb260aabcd0831d01b8c272179eef207f71d"
+    },
+    {
+      "id": "custom.supportedOptions",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.supportedOptions.json",
+      "sha256": "032010ab6baf86c11786e60831669a2061aa0aeae93b22fc5795c00a6eb522fd"
+    },
+    {
+      "id": "custom.thermostatSetpointControl",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.thermostatSetpointControl.json",
+      "sha256": "0487780507c5a3284b7c1053c29dc73d814cb5c1a00edc6d4e401880aae2cb3c"
+    },
+    {
+      "id": "custom.tvsearch",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.tvsearch.json",
+      "sha256": "b77269a50a8b9b0bb14e020713279a554f94796ed5f6460b878f2a418d19db6b"
+    },
+    {
+      "id": "custom.userNotification",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.userNotification.json",
+      "sha256": "e217d0a60bc8067c5289c14b43594919a71e9bf21cffbf885580609be79ca6d1"
+    },
+    {
+      "id": "custom.veryFineDustFilter",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.veryFineDustFilter.json",
+      "sha256": "1b5b362986a9e7bbfb9b1a5384cb8c6f6007e3490b051ac029c108d2240082f1"
+    },
+    {
+      "id": "custom.virusDoctorMode",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.virusDoctorMode.json",
+      "sha256": "15e298e2b88c083f3bce50977a3be2c1fe72dfa88daeecc37dcd8cc5a5d0675f"
+    },
+    {
+      "id": "custom.washerAutoDetergent",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.washerAutoDetergent.json",
+      "sha256": "0048631233ac90c78db710cdaff978d71f9d1cb1be5ec624fd40876b31179c51"
+    },
+    {
+      "id": "custom.washerAutoSoftener",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.washerAutoSoftener.json",
+      "sha256": "61c56c63cf522aac2025f7820be65534752c7757e70f693740bdfe587c3a5273"
+    },
+    {
+      "id": "custom.washerRinseCycles",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.washerRinseCycles.json",
+      "sha256": "97fc0628e9e299951b26c84674e1364897bcf8da1efb448e073b9c40f28b0db7"
+    },
+    {
+      "id": "custom.washerSoilLevel",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.washerSoilLevel.json",
+      "sha256": "fc86d6d215be88a8bd525a9b233196f22c6614d5998984ecd399e672ebb93ec7"
+    },
+    {
+      "id": "custom.washerSpinLevel",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.washerSpinLevel.json",
+      "sha256": "1b9161e83e1262c3b7fcaedf09a87f7a19e4da9abbf367505c4ee2a9be3e6b5c"
+    },
+    {
+      "id": "custom.washerWaterTemperature",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.washerWaterTemperature.json",
+      "sha256": "50423d650b9b83c47f3862954abf3ab6422fad97b3addebd8d7664604ab24542"
+    },
+    {
+      "id": "custom.waterFilter",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.waterFilter.json",
+      "sha256": "11caace306352585d791b038bf6bb7cfbd1b753fd7af3c7d5fde4ad492c37f95"
+    },
+    {
+      "id": "custom.welcomeCareMode",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/custom/custom.welcomeCareMode.json",
+      "sha256": "59ef8f42e27a31c2f71a292bd5142a79d8d67d9edfa2847e808fa65b44c38c0e"
+    },
+    {
+      "id": "eventflute36860.defaultLevelLocal",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/eventflute36860/eventflute36860.defaultLevelLocal.json",
+      "sha256": "a0f0a21b15d53d8c80a37c10a0486fa6761a14dc2186748454cbcddeab0b22a9"
+    },
+    {
+      "id": "eventflute36860.ledBarSwitchOff",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/eventflute36860/eventflute36860.ledBarSwitchOff.json",
+      "sha256": "710bde1a98b1a576e9b78a8e691b61597a9aa73a2512f1548851b312c906b072"
+    },
+    {
+      "id": "eventflute36860.ledBarSwitchOn",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/eventflute36860/eventflute36860.ledBarSwitchOn.json",
+      "sha256": "f91ff471df5499f2ed1238dd6d71874a833fb671303924581ed6ea2842e52b21"
+    },
+    {
+      "id": "eventflute36860.localControl",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/eventflute36860/eventflute36860.localControl.json",
+      "sha256": "ee5642e76483376458775d08fe54c0ef57409a00da7bb873ce01328af2155f99"
+    },
+    {
+      "id": "eventflute36860.log",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/eventflute36860/eventflute36860.log.json",
+      "sha256": "f3722d14a41adb738231a77f54e536a8584925d7cbc05a3abbf45256fa766c9d"
+    },
+    {
+      "id": "eventflute36860.notificationAll",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/eventflute36860/eventflute36860.notificationAll.json",
+      "sha256": "b4421c24d502e72c7f4d0f754e73434e0dc56499b467c41180b25ce880b23338"
+    },
+    {
+      "id": "eventflute36860.notificationLzw31sn",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/eventflute36860/eventflute36860.notificationLzw31sn.json",
+      "sha256": "4900920305d1cc9663f31a7758ef9b5be86aae55993e4ad02cdd2911b70a0def"
+    },
+    {
+      "id": "eventflute36860.notificationSingle",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/eventflute36860/eventflute36860.notificationSingle.json",
+      "sha256": "c1141343e5e96ab975c58acfc96c34d0464a2218dd05164506c41cd864805327"
+    },
+    {
+      "id": "eventflute36860.remoteControl",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/eventflute36860/eventflute36860.remoteControl.json",
+      "sha256": "4fb84e8958a429c87b0563a1825da6601cc5285c51403ff80154e83636436100"
+    },
+    {
+      "id": "hca.dryerMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/hca/hca.dryerMode.json",
+      "sha256": "75070dd20bd2ff1ca9135845403a2987b57ce4f4c8973661934b4b0515382508"
+    },
+    {
+      "id": "hca.washerMode",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/hca/hca.washerMode.json",
+      "sha256": "6f102862a6b512eb34e15007de4d482adc35b2cd425cbafb565922d9ef80a18f"
+    },
+    {
+      "id": "legendabsolute60149.actionbutton2",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.actionbutton2.json",
+      "sha256": "07755077162f3d169736781ed702860c6197b50220c37b2aad9fc13cee44a082"
+    },
+    {
+      "id": "legendabsolute60149.atmPressureRateChange",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.atmPressureRateChange.json",
+      "sha256": "6ff26fda5f43cb307b5607cb0efeb729a5b3bd218927b3d8f67a9d5f5ae8c3f3"
+    },
+    {
+      "id": "legendabsolute60149.atmosPressure",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.atmosPressure.json",
+      "sha256": "4df69e1f6deff607c5db2c427332b439c16f62a43b01286efafeb016ebb02185"
+    },
+    {
+      "id": "legendabsolute60149.bellSounds",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.bellSounds.json",
+      "sha256": "59abae3c26d120bda4cb0449a28b40ef3a917d7de1ebe8f3edf5204baf5c1d7b"
+    },
+    {
+      "id": "legendabsolute60149.circadian",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.circadian.json",
+      "sha256": "968f0f2cfea5d8daad04e8cc5ec7223439fbed583a2bad373b8af6466e04b53d"
+    },
+    {
+      "id": "legendabsolute60149.colorChangeMode1",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.colorChangeMode1.json",
+      "sha256": "d55456bc59cf32dc687bc904938229ed96a7c4f3fc9181da8e2a234dd4479d3c"
+    },
+    {
+      "id": "legendabsolute60149.colorChangeTimer",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.colorChangeTimer.json",
+      "sha256": "af45fd9abccc365ca80f26ee2c4976d49bd792376dbb9627e294ffb69b7bc89d"
+    },
+    {
+      "id": "legendabsolute60149.colorChanging",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.colorChanging.json",
+      "sha256": "a33be5554a9c3326f3498a66c4aabbbea7b6a5f8e95922d0d96f4a1528a72210"
+    },
+    {
+      "id": "legendabsolute60149.colorTemperatureSteps",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.colorTemperatureSteps.json",
+      "sha256": "02886e438a72b2d8095c360422f881444769b21408e2bac05b11d2b67bcaaf9b"
+    },
+    {
+      "id": "legendabsolute60149.commandClass",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.commandClass.json",
+      "sha256": "3ef3d87f223833d076513d3205cc152d1ecf1091655fe7216f1e0a6ff526e4fd"
+    },
+    {
+      "id": "legendabsolute60149.createDevice",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.createDevice.json",
+      "sha256": "e4f7d5f82301c60c8c22c66b9486e9207e15ee1a348495fb82a1652e073f01e6"
+    },
+    {
+      "id": "legendabsolute60149.createDevice2",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.createDevice2.json",
+      "sha256": "2d51a3966530048ee67864f90666d6488e138719607af6f6bc4aa5ea7d48d2dd"
+    },
+    {
+      "id": "legendabsolute60149.currentLoop",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.currentLoop.json",
+      "sha256": "9ae3dc507c296cbf92e950682ce071f98f95b521e45aef80601b6918e0eb1729"
+    },
+    {
+      "id": "legendabsolute60149.currentTimePeriod",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.currentTimePeriod.json",
+      "sha256": "c4a0045124154b9d5e2db0cf98d2af11c0b1f609e3e0e9e5ed3dedea78fb7456"
+    },
+    {
+      "id": "legendabsolute60149.currentTwilight",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.currentTwilight.json",
+      "sha256": "f4d4a6e9ccac0428b6d808a8f08b6d36ccc7979465d45f753e28ef3171b8cad4"
+    },
+    {
+      "id": "legendabsolute60149.dayLength",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.dayLength.json",
+      "sha256": "f13b60dc5cffa13c4425f14c5827fdf2554e265be83535b8b5ae578702d1755a"
+    },
+    {
+      "id": "legendabsolute60149.deviceAssociationType",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.deviceAssociationType.json",
+      "sha256": "814002bada92bfe02083d739537f148bdb3f6bac1041bedc2dea377669e18e9b"
+    },
+    {
+      "id": "legendabsolute60149.deviceInfo",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.deviceInfo.json",
+      "sha256": "7e67e0fcbd396c884e9a6c802717eaee96b0cee7052418dc12248ef56e4750ae"
+    },
+    {
+      "id": "legendabsolute60149.deviceName",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.deviceName.json",
+      "sha256": "13e12ff275faee5e6bfe699cf97499ec3bfa8dd293afca16466514ecef0b40b4"
+    },
+    {
+      "id": "legendabsolute60149.driverVersion1",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.driverVersion1.json",
+      "sha256": "4507f5ec20c77f8f32f14b9edd898e5c04b43522ad10eb8004db59334b2b05aa"
+    },
+    {
+      "id": "legendabsolute60149.effectsSetCommand",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.effectsSetCommand.json",
+      "sha256": "37d6fadfcde8ee52b6023a35ac307ed96fc788e80d0c703fba15a1f3cbf0413c"
+    },
+    {
+      "id": "legendabsolute60149.energyReset1",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.energyReset1.json",
+      "sha256": "dfe6ad91033602ee61baf067876f766530be3e58a69d57177914ec6434eb578b"
+    },
+    {
+      "id": "legendabsolute60149.evenOddDay",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.evenOddDay.json",
+      "sha256": "df06e4af88f61323e79439f8063fa8f4376606438f814ab09c3e254048dc84e4"
+    },
+    {
+      "id": "legendabsolute60149.executeRuleNumber",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.executeRuleNumber.json",
+      "sha256": "7bd0c39c199bdaeaa905c6357ce1477a3d59d1da9eaafc2c77c56f3957125c5d"
+    },
+    {
+      "id": "legendabsolute60149.fanCyclicMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.fanCyclicMode.json",
+      "sha256": "a91d03ebeb6215614302f858f5a66919b9926e3bcddbcc62b4db42732ab5ae23"
+    },
+    {
+      "id": "legendabsolute60149.fanNextChange",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.fanNextChange.json",
+      "sha256": "62a2e58fba0d8ce559556bfda03a6f47407957895c914a08dd218ec990f91380"
+    },
+    {
+      "id": "legendabsolute60149.forcedOnLevel",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.forcedOnLevel.json",
+      "sha256": "d6b12a2565be1a1161e249206c03b5d9d867fb62b93416ef450fa940334a1c3a"
+    },
+    {
+      "id": "legendabsolute60149.getGroups",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.getGroups.json",
+      "sha256": "85c82f552728fb64a1fcf7e3d5bee02d472fa254796a53ad051e4b1d65e80758"
+    },
+    {
+      "id": "legendabsolute60149.groupCommandOption",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.groupCommandOption.json",
+      "sha256": "beacd004dbd5e7fcadf4e71f6fab929154740b2c1458e8220f0d57eec82134f5"
+    },
+    {
+      "id": "legendabsolute60149.groupNumber",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.groupNumber.json",
+      "sha256": "5110fa7a43d1b29093a005c3f8fa804469339fcf3dafba22c0c7cf1e0afa0be2"
+    },
+    {
+      "id": "legendabsolute60149.hueSteps",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.hueSteps.json",
+      "sha256": "9c3251be4584a5aadfc3befc1a7de10beaea6a24595f5505ea23ac2f6057030c"
+    },
+    {
+      "id": "legendabsolute60149.humidityCondition",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.humidityCondition.json",
+      "sha256": "a08081e810c4806d154fcfbd71e982678828fca383d6154e3ee63e61cc0b2a43"
+    },
+    {
+      "id": "legendabsolute60149.humidityTarget",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.humidityTarget.json",
+      "sha256": "d7cac6ed01769fd352c4c94066e3fdab940b377894d5fbef9ef655d19950e034"
+    },
+    {
+      "id": "legendabsolute60149.infoPanel",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.infoPanel.json",
+      "sha256": "5d3810e9554c12c546be739b7a7cd8e0fc16fb33848908b8a0bec2985223ec0d"
+    },
+    {
+      "id": "legendabsolute60149.levelSteps",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.levelSteps.json",
+      "sha256": "a93bf1874a232b4cea1a4419ba462b4c96bf3ad3e27d76278b176b081177e42c"
+    },
+    {
+      "id": "legendabsolute60149.localDate",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.localDate.json",
+      "sha256": "bf8e9361dd981e619b4404eeb978493bac16570d437cc9ecc7fc86ff6f5613d1"
+    },
+    {
+      "id": "legendabsolute60149.localDateOne",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.localDateOne.json",
+      "sha256": "2c87a936219c0e4d97623d2984699b7893c77df8207c2f5cab834492625eda34"
+    },
+    {
+      "id": "legendabsolute60149.localDateTwo1",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.localDateTwo1.json",
+      "sha256": "3c2aa372d2cb13140c5a7070a55803b5a14db0e41c25a106f6950b1ea3512d14"
+    },
+    {
+      "id": "legendabsolute60149.localDay",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.localDay.json",
+      "sha256": "40a50e5c5a797585bdda94395fd387105c36417c33559636cd7db02c3fb0bb95"
+    },
+    {
+      "id": "legendabsolute60149.localDayTwo",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.localDayTwo.json",
+      "sha256": "3a01d351bb51ca81f3f86e261ae415d72157bd9884026b28f5f030c44ab88588"
+    },
+    {
+      "id": "legendabsolute60149.localHour",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.localHour.json",
+      "sha256": "1516b72c74813e48203605056b74287e01d8b4c15ddb248eb95c8c546e179125"
+    },
+    {
+      "id": "legendabsolute60149.localHourOffset",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.localHourOffset.json",
+      "sha256": "fa4a363b2aeb24b6ef35dcbac5312b447de9f63e1b8133016ffb08bc3eca8865"
+    },
+    {
+      "id": "legendabsolute60149.localHourTwo",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.localHourTwo.json",
+      "sha256": "2295dac92e95b85d2dbcc11d3293b42ff7fe2ffe3ed8f631ff78d72666a8a64d"
+    },
+    {
+      "id": "legendabsolute60149.localMonth",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.localMonth.json",
+      "sha256": "a8efa94bc467b56cd082bf6776463aa4469d58bf79ce0838c648a38fad0ca640"
+    },
+    {
+      "id": "legendabsolute60149.localMonthDayOne",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.localMonthDayOne.json",
+      "sha256": "55e8b7c38ae299a5c75e89deb9697171160999ff3b39a9795de10b74f96c2b59"
+    },
+    {
+      "id": "legendabsolute60149.localMonthDayTwo",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.localMonthDayTwo.json",
+      "sha256": "aa7e428a94ea895b34e2bdcf1fdf29bd69554b252f24f8fd96d9bf2f3bcd85bf"
+    },
+    {
+      "id": "legendabsolute60149.localMonthTwo",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.localMonthTwo.json",
+      "sha256": "56ab48cf5a7b7f309ab112867c39697780631205a95f879c2162a680e18d1910"
+    },
+    {
+      "id": "legendabsolute60149.localWeekDay",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.localWeekDay.json",
+      "sha256": "0ab43d3ad144fe2aee8b56e017978616178762cd925a5db7918b54c5001de8a8"
+    },
+    {
+      "id": "legendabsolute60149.localYear",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.localYear.json",
+      "sha256": "17717dfa6a0fd36a01a5bd018716b671c91b20027813f2a3a6700b4ff6cef06b"
+    },
+    {
+      "id": "legendabsolute60149.loopsNumber",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.loopsNumber.json",
+      "sha256": "3157e11400ef6b97eafbbf55984df1e0dab542c29c96a34b79c223f186430f16"
+    },
+    {
+      "id": "legendabsolute60149.manufacturer",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.manufacturer.json",
+      "sha256": "03bdb313392b8f944095b9ab30385b4660eb7a54e4912b42b16213bde3a2acb0"
+    },
+    {
+      "id": "legendabsolute60149.mirrorGroupFunction",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.mirrorGroupFunction.json",
+      "sha256": "24580932e8598175da6fc37aebb90ab11d193f1326e9196020d418d171b538ac"
+    },
+    {
+      "id": "legendabsolute60149.mirrorIn",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.mirrorIn.json",
+      "sha256": "a11bccc618f8ab4891ff255ec0ca72617e913fb1378b045307d8ed91af46a3be"
+    },
+    {
+      "id": "legendabsolute60149.mirrorOut",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.mirrorOut.json",
+      "sha256": "11897791be1b8640c3a7a7c783289852cee6017a974f52e2a75d0d4002327572"
+    },
+    {
+      "id": "legendabsolute60149.motionSensorEnable",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.motionSensorEnable.json",
+      "sha256": "c7c4835584bf0b48b31f368cb1af63588626658ee315b0e29ea17e4008ae9f9d"
+    },
+    {
+      "id": "legendabsolute60149.nodeEndPoint",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.nodeEndPoint.json",
+      "sha256": "013b11f293f4b15bce0399fbe733c11177e656915525ab14395799d1f29a16ef"
+    },
+    {
+      "id": "legendabsolute60149.nodeToWriteHex",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.nodeToWriteHex.json",
+      "sha256": "8bb74ebe85d982284ef0e592ea14c242bd7f6f56ee5a5b385dfbb5ffe38a6763"
+    },
+    {
+      "id": "legendabsolute60149.parameterStart",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.parameterStart.json",
+      "sha256": "ece0cfcb74ccbceb85cd358ab7ac9049de1306ad63d50d65be2cbbcffdd5fdc1"
+    },
+    {
+      "id": "legendabsolute60149.parameterend",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.parameterend.json",
+      "sha256": "a6ae9ad283d54acec046e5c91e517f8dcf22824dadbc7004dae1b68f73c8adee"
+    },
+    {
+      "id": "legendabsolute60149.productId",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.productId.json",
+      "sha256": "d4748b262c9bc2389069918a63cb4b3c7c6bda0db3164c57cb5a1561c15ed5f7"
+    },
+    {
+      "id": "legendabsolute60149.productType",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.productType.json",
+      "sha256": "9786af9833f2ac645d94b1e612496bb5cfd4f4f5ba939bda411f47469332f07b"
+    },
+    {
+      "id": "legendabsolute60149.progressiveOff1",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.progressiveOff1.json",
+      "sha256": "aa5e810cb2fb7ceb0b061af89d4f95d63a98cae4096ae53dce51a0e8e1533b85"
+    },
+    {
+      "id": "legendabsolute60149.progressiveOn1",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.progressiveOn1.json",
+      "sha256": "1db2ce96e97fef88076f0a6d9d1643429f874ae642082dfaa80dc73a8436a07f"
+    },
+    {
+      "id": "legendabsolute60149.randomMaximumTimer",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.randomMaximumTimer.json",
+      "sha256": "526503f650704ef377efb5fde9342255d0d1e50bed530cbd473d4cde884e46a7"
+    },
+    {
+      "id": "legendabsolute60149.randomMinimumTimer",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.randomMinimumTimer.json",
+      "sha256": "e7966ef2ed422b7ae3d995ff811ef12a29ce43aceba6e9534960a2e24d02091c"
+    },
+    {
+      "id": "legendabsolute60149.randomNextStep",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.randomNextStep.json",
+      "sha256": "efc2c68414ff4e802a23518cbb45deef44b0bb68d7cfd95074512656fa7dfbde"
+    },
+    {
+      "id": "legendabsolute60149.randomNextStep2",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.randomNextStep2.json",
+      "sha256": "7e81ff6369b96e2853900507eec0cf0be50026094971e2d213a35219896bf9da"
+    },
+    {
+      "id": "legendabsolute60149.randomOnOff1",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.randomOnOff1.json",
+      "sha256": "44a0341da3f052fec67f56b7f58ef39aa179b7246a1bfca61a1a02a2cde6af54"
+    },
+    {
+      "id": "legendabsolute60149.randomOnOff2",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.randomOnOff2.json",
+      "sha256": "17e927d654dc55679aa54c685ec34af8a57b497db43b1007551e054eb015221c"
+    },
+    {
+      "id": "legendabsolute60149.resetbutton",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.resetbutton.json",
+      "sha256": "cdde72b67de48eaf4ee941df63bed8a2c183065890b85f500a93fcab9d887154"
+    },
+    {
+      "id": "legendabsolute60149.signalMetrics",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.signalMetrics.json",
+      "sha256": "ee7eb78cbc5cbd1808433c7c47a1d93c6754fb39a40fae6e753addca8a0f02d9"
+    },
+    {
+      "id": "legendabsolute60149.sirenOrBellActive",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.sirenOrBellActive.json",
+      "sha256": "73171dcec8a58468257fe65944f849debe3e655c9a0c1839e7bd47f1f22a9e14"
+    },
+    {
+      "id": "legendabsolute60149.sirenSounds",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.sirenSounds.json",
+      "sha256": "2b84d1930c4004558e52f87149850a8205baaced6a1c3efd9fce19b61fede1c8"
+    },
+    {
+      "id": "legendabsolute60149.sunAzimuthAngle",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.sunAzimuthAngle.json",
+      "sha256": "15c468e48d67ec8628d85969536722c3f5b72c46ce86002219f3c5ae53c81e79"
+    },
+    {
+      "id": "legendabsolute60149.sunElevationAngle",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.sunElevationAngle.json",
+      "sha256": "5ab96fe79c99c575108f9a5cbee2b200552ab1446768fac10d3640095fda2192"
+    },
+    {
+      "id": "legendabsolute60149.sunRise",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.sunRise.json",
+      "sha256": "4ba6bd1ca4c6d5a356b8fe2499ecdf229610cd23611d5b65bc851ec8c3d3bc23"
+    },
+    {
+      "id": "legendabsolute60149.sunRiseOffset1",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.sunRiseOffset1.json",
+      "sha256": "cdd221ca2be844e11f10827e38e1eb568f1e847b6049a1a188ec890f715e0236"
+    },
+    {
+      "id": "legendabsolute60149.sunSet",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.sunSet.json",
+      "sha256": "bb9c9db3ec01bded301246ea8b6e6281ac293ea05c0ae75c05606d76189b536f"
+    },
+    {
+      "id": "legendabsolute60149.sunSetOffset1",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.sunSetOffset1.json",
+      "sha256": "be3530e43901ec7149020c01714b60a0f4d6e9e466bedfe82678dadd575f5ec9"
+    },
+    {
+      "id": "legendabsolute60149.switchAllOnOff1",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.switchAllOnOff1.json",
+      "sha256": "8add08efe294e99ba6b6795a0e98766f8d97ecc34da7e5c4c3d5d57f80c25de0"
+    },
+    {
+      "id": "legendabsolute60149.tempCondition2",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.tempCondition2.json",
+      "sha256": "614be6040ceb631a4459596fb774eee1ff1853f8077a573d8b4eb643a02f1756"
+    },
+    {
+      "id": "legendabsolute60149.tempTarget",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.tempTarget.json",
+      "sha256": "c67278edd734ca68405ed9768a503089864659cce982222e1cd32d2d908e9ddf"
+    },
+    {
+      "id": "legendabsolute60149.thermostatLocked",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.thermostatLocked.json",
+      "sha256": "80e5d253fe01d48d3817b83a87a63986b6bed2c8de88beff79b34116af991d7c"
+    },
+    {
+      "id": "legendabsolute60149.timerNextChange",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.timerNextChange.json",
+      "sha256": "3cb76c44b65c045a445d2eb8b94692c5b1198b42a4b195a3313019d512b91a6f"
+    },
+    {
+      "id": "legendabsolute60149.timerSeconds",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.timerSeconds.json",
+      "sha256": "050ba809eb626c16d1bae193cebfc72831204b4c5ec36997ca2f2a246f1c0a91"
+    },
+    {
+      "id": "legendabsolute60149.timerType",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/legendabsolute60149/legendabsolute60149.timerType.json",
+      "sha256": "446784e7a6ee5e4405399f0baff1914576d1f92bdb01d9384463b29f548e67b8"
+    },
+    {
+      "id": "mirrorhappy40050.copperWaterMeter",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/mirrorhappy40050/mirrorhappy40050.copperWaterMeter.json",
+      "sha256": "46823e94f9b8cbf8b0948bb21d45174b501fc5ce3e22dc6f68f0b447b04615f0"
+    },
+    {
+      "id": "musicahead43206.powermode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/musicahead43206/musicahead43206.powermode.json",
+      "sha256": "edbf5adcb7f8a2a597f48e3fed9a22350ccecdb4d4ef7dcb78361aee4b8a8acf"
+    },
+    {
+      "id": "musicahead43206.snooze",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/musicahead43206/musicahead43206.snooze.json",
+      "sha256": "408591c3d69d14b592b115cb71222532ce3889cdbdb6dedabed76f376bd97cd2"
+    },
+    {
+      "id": "musicahead43206.stage",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/musicahead43206/musicahead43206.stage.json",
+      "sha256": "966d8bf24d5689cb70a0ffe32a2fb42542958e145099059a6bbe20c6cf761a66"
+    },
+    {
+      "id": "orangebrook39927.hueAlerts",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/orangebrook39927/orangebrook39927.hueAlerts.json",
+      "sha256": "6dc8324d7458507e26b49a11634bcdd7787e8f25de6d4c5092eda07d93376521"
+    },
+    {
+      "id": "orangebrook39927.hueBridge",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/orangebrook39927/orangebrook39927.hueBridge.json",
+      "sha256": "76d247e3df92d9e721802950c1437f5c4342047fcafcc9b312567993032a36b6"
+    },
+    {
+      "id": "orangebrook39927.hueDiscovery",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/orangebrook39927/orangebrook39927.hueDiscovery.json",
+      "sha256": "cd061e5bc8cdec13e26c3a347e88482d0123b4b71509bd373cba88f3a53a1a7b"
+    },
+    {
+      "id": "orangebrook39927.hueGeofence",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/orangebrook39927/orangebrook39927.hueGeofence.json",
+      "sha256": "265ddce4af968c8b63d26abba71c83e7b4c006c2816b0e62d28511dda983734d"
+    },
+    {
+      "id": "orangebrook39927.hueGroup",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/orangebrook39927/orangebrook39927.hueGroup.json",
+      "sha256": "5c5b40c723e9f76733cb92e69ab5542db9685916d4a9b89a01a5dc82f1a9cd7f"
+    },
+    {
+      "id": "orangebrook39927.virtualFactory",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/orangebrook39927/orangebrook39927.virtualFactory.json",
+      "sha256": "b34cbfcaf3807516cbb806c0e25b8e78d83283b2e34f5fa3f150326de5511785"
+    },
+    {
+      "id": "orangebrook39927.virtualInventory",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/orangebrook39927/orangebrook39927.virtualInventory.json",
+      "sha256": "feb2e1c52190c753c52aa7d7247e0fc59ea90890899436d39e9a4d8a69ed0576"
+    },
+    {
+      "id": "partyvoice23922.add2",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.add2.json",
+      "sha256": "b77e78ff1bb37d655e20804cf858fea021b3190f7b91e5840fa345c216fa583c"
+    },
+    {
+      "id": "partyvoice23922.amperage",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.amperage.json",
+      "sha256": "ae83ee20df6d93e16ae7003e4c13fb19fbcedd26f6aa4ac9a508a7799b6baf0c"
+    },
+    {
+      "id": "partyvoice23922.apiwebrequest",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.apiwebrequest.json",
+      "sha256": "2c7ce2a7971af25e5b1b87cdac933a1efce89983f5d8a33b88274075a8a5e7a9"
+    },
+    {
+      "id": "partyvoice23922.barometer2",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.barometer2.json",
+      "sha256": "abf486d49ec47ddaa4ff4b8c9d34d459362c5dfbb3b45f947e80b5eddcbd89c1"
+    },
+    {
+      "id": "partyvoice23922.castmediacontrol",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.castmediacontrol.json",
+      "sha256": "f65d9a136332fdd5c04520e50ecada7826ce980d43bf43168007a7e1f493f9cb"
+    },
+    {
+      "id": "partyvoice23922.closeduration",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.closeduration.json",
+      "sha256": "79adac161b3a5778f6100b72756f19ea6e8775828ba29faf70f00ede11932df5"
+    },
+    {
+      "id": "partyvoice23922.cloudcover",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.cloudcover.json",
+      "sha256": "b389f984e855751a3dbb1033c0db6b9be35209c802f113ea30ff5c3a8b364605"
+    },
+    {
+      "id": "partyvoice23922.count",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.count.json",
+      "sha256": "ac60e30ced036e1b76e2c68be453c80304c65f2f7e2ce7a9b2c624a389d1dde6"
+    },
+    {
+      "id": "partyvoice23922.createanother",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.createanother.json",
+      "sha256": "4de07d5a0d4fed0f1ae5190143cd518b22b8488555e6a4b70090a0593c4d92e3"
+    },
+    {
+      "id": "partyvoice23922.createdev8",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.createdev8.json",
+      "sha256": "a3e1dd2d41b9fd9a22b5242d0f3e1cc0ca9aa3b121effa41b61483bbba892417"
+    },
+    {
+      "id": "partyvoice23922.createhttpdev2b",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.createhttpdev2b.json",
+      "sha256": "9dba469a0484cecb46e7febf19115ac8ae6065403f0b7c7ed9e6b403bff9ebcd"
+    },
+    {
+      "id": "partyvoice23922.createmqttdev9",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.createmqttdev9.json",
+      "sha256": "b23e8c61258b1100ad0f8be58fc64801ac438c51c16bd916b4a4f5bdc02b1fef"
+    },
+    {
+      "id": "partyvoice23922.createqty",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.createqty.json",
+      "sha256": "1d9366f395572246c979e517a5e1c6fa4f696ed02781d68aa743bb4089e404b4"
+    },
+    {
+      "id": "partyvoice23922.duration2",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.duration2.json",
+      "sha256": "97fdc298359951c07acab9d316cef104def10cd99a55c7a9f72f09045b48676d"
+    },
+    {
+      "id": "partyvoice23922.errorsensor",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.errorsensor.json",
+      "sha256": "31493d0f2126832f7c8f87ee64f4f04dbaf5842f0a26bdb84d89bdb8853c5d03"
+    },
+    {
+      "id": "partyvoice23922.errorstatus",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.errorstatus.json",
+      "sha256": "078ba68488eb5b92498e329047e9c944dd1fd58120a7ff8708af5ca9c6f9e73e"
+    },
+    {
+      "id": "partyvoice23922.errorstatuscv",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.errorstatuscv.json",
+      "sha256": "14002f3c45b8daf23971fffeff75ceb49bb14e16ff65f8b2cc0f8ee977b0a7b6"
+    },
+    {
+      "id": "partyvoice23922.httpcode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.httpcode.json",
+      "sha256": "7b70590026f94a326af34668f92c72d4b3811faec1ad7060e9c743370e0b0956"
+    },
+    {
+      "id": "partyvoice23922.httpresponse",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.httpresponse.json",
+      "sha256": "37161a0c3b02b69611b886d9bf732de2acf5cef62bd4c8d158c7048aa27a5212"
+    },
+    {
+      "id": "partyvoice23922.infotable",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.infotable.json",
+      "sha256": "ee4000aaa1ae3f76013c047ae3a426899b219bd78e4952e585ab437d170f7e21"
+    },
+    {
+      "id": "partyvoice23922.inputpercent",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.inputpercent.json",
+      "sha256": "08fe78a2d1438eec128247e716ebf8c7cdcb8b5ae6ce52fca3ac959f671433eb"
+    },
+    {
+      "id": "partyvoice23922.inputstate",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.inputstate.json",
+      "sha256": "8a55dda08eff54a07eae90130d8f4d46f09a7980b1f13618cfe79f68b031728d"
+    },
+    {
+      "id": "partyvoice23922.inventory8",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.inventory8.json",
+      "sha256": "097b8b620c44af3770d6d95de367735d140eba16c85caedb5066bd55bedfb928"
+    },
+    {
+      "id": "partyvoice23922.keynumvalue",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.keynumvalue.json",
+      "sha256": "43e12314d2ad565bdbf036293d4ebd847f0bb0ae3c6838211f1fc3ed1835e2e7"
+    },
+    {
+      "id": "partyvoice23922.keyvalue2",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.keyvalue2.json",
+      "sha256": "a8f009cb59ac69791005f850941e9ba83e00053779cf90d3488d9d76fa5d413a"
+    },
+    {
+      "id": "partyvoice23922.location",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.location.json",
+      "sha256": "0fa56ae1c4a94132d04878564c437b90590ef4a97533f8861aad790b4faaf297"
+    },
+    {
+      "id": "partyvoice23922.mediasubtitle",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.mediasubtitle.json",
+      "sha256": "2d44c0d2db624ff1c8598df36409267921ad215f36273d2753f31104a43115e3"
+    },
+    {
+      "id": "partyvoice23922.mediatitle",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.mediatitle.json",
+      "sha256": "1a5418a2d8cbc876c0efa269195ccc30f38ed38b5086a5fefc7bf6aae0e29471"
+    },
+    {
+      "id": "partyvoice23922.mqttpublish",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.mqttpublish.json",
+      "sha256": "3e1775a189ffb8424d8145596bef53f8756666075da82e034040223660b453ef"
+    },
+    {
+      "id": "partyvoice23922.nameinput",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.nameinput.json",
+      "sha256": "15c306cd4f0c8e72cde0b89f2282decde11630d0809ea7d86a553b4af2dfe2fd"
+    },
+    {
+      "id": "partyvoice23922.onvifinfo",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.onvifinfo.json",
+      "sha256": "bdae96127ca5c3ea0ba213450fb35eb8be0c31b35e44f866af81b1708af48620"
+    },
+    {
+      "id": "partyvoice23922.onvifstatus",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.onvifstatus.json",
+      "sha256": "00edd846ec54ac9267a3b9420da292d114f5bd7fc0694b41734e2c374959215f"
+    },
+    {
+      "id": "partyvoice23922.openduration",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.openduration.json",
+      "sha256": "5715858e44d0422325bde2df22468baff1220882c260393f6dd692af478de21d"
+    },
+    {
+      "id": "partyvoice23922.powerfactor2",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.powerfactor2.json",
+      "sha256": "9fffb7023336afc02a240557ebfa99ee39d625234c55b975ec6ebad403a9f073"
+    },
+    {
+      "id": "partyvoice23922.precipprob",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.precipprob.json",
+      "sha256": "75a305adb89f8bcc65528e84c9a5f24a93bde66b1f3404ca611ba4d5a532534f"
+    },
+    {
+      "id": "partyvoice23922.preciprate",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.preciprate.json",
+      "sha256": "136205762818910a10b4a6caf99b32b6cc672ac0a451b93d82af32a7a5447c24"
+    },
+    {
+      "id": "partyvoice23922.reactivepower",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.reactivepower.json",
+      "sha256": "65a330a396447406213b2c4ce630f69a352dae1af01f7de960fb181360e5a754"
+    },
+    {
+      "id": "partyvoice23922.refresh",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.refresh.json",
+      "sha256": "5583f590d93e564d7d7a91fda20fa22cc6adee8cc2864233399d8df3814d23db"
+    },
+    {
+      "id": "partyvoice23922.resetalt",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.resetalt.json",
+      "sha256": "25e74f43fa886461c47a1bc8481549666707b0cce65d83d8c638efdfff0d73e7"
+    },
+    {
+      "id": "partyvoice23922.resetselect",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.resetselect.json",
+      "sha256": "f40ef9a683af5b577218e2443b6063220ddb8b88cfddc5bca082217ffa61aba3"
+    },
+    {
+      "id": "partyvoice23922.rokucurrentapp",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.rokucurrentapp.json",
+      "sha256": "a67a8bd795dd46e19edcb93546cd4d9e18e1f4a288d2db7671377e8a432bc472"
+    },
+    {
+      "id": "partyvoice23922.rokukeys2",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.rokukeys2.json",
+      "sha256": "f213d01c71725edf6988da04f6b553c23d7bbc61c341734fcbc87b2d699f20a7"
+    },
+    {
+      "id": "partyvoice23922.rokumediastatus",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.rokumediastatus.json",
+      "sha256": "3f0a7b73172830ce9de3cfa1f272dea0c9175dfc80e5c107106b23d99728a2e0"
+    },
+    {
+      "id": "partyvoice23922.rokupower",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.rokupower.json",
+      "sha256": "c84a75ce51928008cc0a6f78ef04f863ae029d8011524d79fa5c25e1b8e934f4"
+    },
+    {
+      "id": "partyvoice23922.rokutvkeys2",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.rokutvkeys2.json",
+      "sha256": "47e805bc8970da881ad6d281feb57a92cd555f0469f2fd959a4d97da6678a396"
+    },
+    {
+      "id": "partyvoice23922.setilluminance",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.setilluminance.json",
+      "sha256": "9d4d25f763c80af685fdd940cdb31034ef720107a6b2c5069384503b71ed85c3"
+    },
+    {
+      "id": "partyvoice23922.shadepause",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.shadepause.json",
+      "sha256": "37e48732c641759425c731e357df5f20cd9f16ff817c21c256d4dbb0b931af8c"
+    },
+    {
+      "id": "partyvoice23922.shellydevs4",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.shellydevs4.json",
+      "sha256": "ab2698df8dd42be4c561432b2e2d9a99eb7271a7a1174b8a55caf1484187330b"
+    },
+    {
+      "id": "partyvoice23922.statefield2",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.statefield2.json",
+      "sha256": "253e1e974fa5bf39320a49c533a3fd0b374adb94e0f767cfa3feedb144e4f088"
+    },
+    {
+      "id": "partyvoice23922.status",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.status.json",
+      "sha256": "3d95d6ec3fb5c266c4ca8645eb6a7d4152a0750863191dcf2008dc7732e605ef"
+    },
+    {
+      "id": "partyvoice23922.subtract2",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.subtract2.json",
+      "sha256": "1294986f36f6871976afd5c30fa7cfc722355c9fc652c68e35316204139e4901"
+    },
+    {
+      "id": "partyvoice23922.summary",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.summary.json",
+      "sha256": "25cd65fcafc76fb88dd55262191c5421cb016ece57ae0b8b793094a07f99a3ea"
+    },
+    {
+      "id": "partyvoice23922.tempmax",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.tempmax.json",
+      "sha256": "ceb92ec41c7be31c535366e7c9f81c258ca65daf01b16b674d0920fad3f38e9f"
+    },
+    {
+      "id": "partyvoice23922.tempmin",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.tempmin.json",
+      "sha256": "a6e5f5b61edaeabe7a721fe92d8923897911d7a15c08d2a7c735b1a8b32da7b4"
+    },
+    {
+      "id": "partyvoice23922.textfield",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.textfield.json",
+      "sha256": "85e3310d165bd642d0aaa33580fb4eb3097b5f8567295cb87b869018f6045e8d"
+    },
+    {
+      "id": "partyvoice23922.topiclist",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.topiclist.json",
+      "sha256": "9e713a33045b982f2ebbffffb5eb7932cc32d35d9d4947c710b005da4bca5c53"
+    },
+    {
+      "id": "partyvoice23922.tvchannel",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.tvchannel.json",
+      "sha256": "5b203b71496d4fc2c7d9bac2be78ca99abc3f212e4db1845495576cc31b77bc7"
+    },
+    {
+      "id": "partyvoice23922.vhumidityset",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.vhumidityset.json",
+      "sha256": "0d10214b3335945924ebd12985d1c3d006d69df7b0ccd6326e397ded6b20dc89"
+    },
+    {
+      "id": "partyvoice23922.volumedown",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.volumedown.json",
+      "sha256": "4925d6e3d5000a4c5fdc27f0452c7f9db23523520ce5ae8fb3567234db56c53a"
+    },
+    {
+      "id": "partyvoice23922.volumeup",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.volumeup.json",
+      "sha256": "cbbbb4d29e339b5b7a616fe9295eef9d88b8b866435d148fd292726c8be08f39"
+    },
+    {
+      "id": "partyvoice23922.vtempset",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.vtempset.json",
+      "sha256": "20f8559d4ec633ea5dfe43f0bdf54944aa55e0feae840368c9bab0d2169e21ff"
+    },
+    {
+      "id": "partyvoice23922.wattage4",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.wattage4.json",
+      "sha256": "2b5077f6aa0390942662fd3289b5f4c33e942d2d8c7382ad17555757a1c0db65"
+    },
+    {
+      "id": "partyvoice23922.webrequest",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.webrequest.json",
+      "sha256": "371cefc1ffb9fc0f22be6520b3a2fc321d29a3768b1612a3749b9245abd17cde"
+    },
+    {
+      "id": "partyvoice23922.webrequestselect",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.webrequestselect.json",
+      "sha256": "f0f30f725d5f53c1e1eabb52cf980d33d5f2207d1feb11d8fdb05ba0da2dfb4d"
+    },
+    {
+      "id": "partyvoice23922.winddirdeg",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.winddirdeg.json",
+      "sha256": "7d2ce01b3f02b663073f36e4c97fea336afaafb22a2fc40e453117bb7a4f5d34"
+    },
+    {
+      "id": "partyvoice23922.winddirection2",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.winddirection2.json",
+      "sha256": "10b67c7e055e726c4b3eb6a20471d711ed5dc88a560d1a22c45ff267dd09591c"
+    },
+    {
+      "id": "partyvoice23922.windgust",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.windgust.json",
+      "sha256": "edd53e25219da819f3d5d4111f613ce522faea58adb8b2cd5041c20e3917f376"
+    },
+    {
+      "id": "partyvoice23922.windspeed5",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.windspeed5.json",
+      "sha256": "51b0e5f346dbe731b6736a57f1efdac7ac73bb1fb5060e17ec730a7e9b92a87f"
+    },
+    {
+      "id": "partyvoice23922.wledeffectmode2",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/partyvoice23922/partyvoice23922.wledeffectmode2.json",
+      "sha256": "ea686ecc97d64bf91891b90ceb6a36824172944cf7a0125fa78a95e90240c56a"
+    },
+    {
+      "id": "platemusic11009.amperageMeasurement",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.amperageMeasurement.json",
+      "sha256": "a13dcd9a6fbdf6fa18f5952bd161a1e1b7e09bbf68d78792b984d1a25f4747f3"
+    },
+    {
+      "id": "platemusic11009.associationGroupFour",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.associationGroupFour.json",
+      "sha256": "1043c476072dc1a174e19abc0eb59102cbd181548a913185ca2c28e98890ba87"
+    },
+    {
+      "id": "platemusic11009.associationGroupThree",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.associationGroupThree.json",
+      "sha256": "2009b87a6c2c4596658993be91fcac99177ba9e7b6660a6769342397eb41529b"
+    },
+    {
+      "id": "platemusic11009.associationGroupTwo",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.associationGroupTwo.json",
+      "sha256": "3ef1e94c90b3780cf60045f9e12872cf9bb2cda71a4d5cafea87175640ebf4b8"
+    },
+    {
+      "id": "platemusic11009.basicSetAssociationGroup",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.basicSetAssociationGroup.json",
+      "sha256": "4bee67272e1779f94c0337c2057afc94e18be187ca02b4b75925811c9a2720ee"
+    },
+    {
+      "id": "platemusic11009.deviceNetworkId",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.deviceNetworkId.json",
+      "sha256": "f5c4ecab0e5a5bd7a6910db1cef88722f18bdaee4e1135425e94a3e0182bc0ac"
+    },
+    {
+      "id": "platemusic11009.firmware",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.firmware.json",
+      "sha256": "a78701a63845a8cfb098f9042f61926715bb9902f7a34159a7453991ef4ee191"
+    },
+    {
+      "id": "platemusic11009.hsLedMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.hsLedMode.json",
+      "sha256": "814e48343a3db25019b5c5c0e9b9f8564a282dcaf1254e4aecfb022f27cb7e9c"
+    },
+    {
+      "id": "platemusic11009.hsNormalLedColor",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.hsNormalLedColor.json",
+      "sha256": "1d2733ee525cf60d25cbec9da83027ad632772c5ea38f9450645c2fd1099ee81"
+    },
+    {
+      "id": "platemusic11009.hsStatusLedBlinkingColor",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.hsStatusLedBlinkingColor.json",
+      "sha256": "227caee94254e29b09199222319e02baf315fd3e391c5b3b7697e0311dd6669f"
+    },
+    {
+      "id": "platemusic11009.hsStatusLedBlinkingFreq",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.hsStatusLedBlinkingFreq.json",
+      "sha256": "b8b9bde8c91799741551dc984286e7de149b1ce84b3dd49f7715f3cb2a7fc234"
+    },
+    {
+      "id": "platemusic11009.hsStatusLedFiveColor",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.hsStatusLedFiveColor.json",
+      "sha256": "58728839a6ed63fdf2ce50ffa4973212c4b2ae31388d96a2f9574a947f6a8056"
+    },
+    {
+      "id": "platemusic11009.hsStatusLedFourColor",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.hsStatusLedFourColor.json",
+      "sha256": "4d2b6063d909035fc469cb1a062edbe860b1074e98d37ede93cd4b5e96f0d61b"
+    },
+    {
+      "id": "platemusic11009.hsStatusLedOneColor",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.hsStatusLedOneColor.json",
+      "sha256": "76c9be1f32a4450dd3c3ae845563f65bcc611cf96afc3839e2be29c41f793fa9"
+    },
+    {
+      "id": "platemusic11009.hsStatusLedSevenColor",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.hsStatusLedSevenColor.json",
+      "sha256": "e2507a582d6d29fe00d7d61714c108501e7cf41c22fef751eff01879bccaf196"
+    },
+    {
+      "id": "platemusic11009.hsStatusLedSixColor",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.hsStatusLedSixColor.json",
+      "sha256": "13321b807e76c5277858b62041dd40c12f079a3362ad42eebc9037e7b7312727"
+    },
+    {
+      "id": "platemusic11009.hsStatusLedThreeColor",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.hsStatusLedThreeColor.json",
+      "sha256": "69eb2fcb22f8b1b1a435a2b808282049da134f90519dde33b70710e8324aa568"
+    },
+    {
+      "id": "platemusic11009.hsStatusLedTwoColor",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.hsStatusLedTwoColor.json",
+      "sha256": "1802ae035e47fc66dd7c42fdccc3e66b6f067c0633d712cd47038b0edfe3d61f"
+    },
+    {
+      "id": "platemusic11009.humidityAlarm",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.humidityAlarm.json",
+      "sha256": "fe5565ca99e42c926021a83646366690582feab531456bd5ea95eef47e7a0451"
+    },
+    {
+      "id": "platemusic11009.syncStatus",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.syncStatus.json",
+      "sha256": "6a5ba5f3dfe40c8c4e3680f080e8ed522ba6c3f136ed2b54b607484b1eeb9e6a"
+    },
+    {
+      "id": "platemusic11009.temperatureHumiditySensor",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.temperatureHumiditySensor.json",
+      "sha256": "b11bb55293396c7d022dcf22fe9aa30f163f6dce2d7fd8bf8086acdbae2484a3"
+    },
+    {
+      "id": "platemusic11009.zoozLedBrightness",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.zoozLedBrightness.json",
+      "sha256": "b288c6a5c6599dab075f1cbb89ab94eb991749486e0df55505574eb45be75e91"
+    },
+    {
+      "id": "platemusic11009.zoozLedColor",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.zoozLedColor.json",
+      "sha256": "64f030e8722aad7d6096784c0cb2d9b44a37e26bda7536e823cbc11cd3420949"
+    },
+    {
+      "id": "platemusic11009.zoozLedColor2",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.zoozLedColor2.json",
+      "sha256": "460a9f64ebad34095bec20a26ba11c81a9f67f3cbe99d3688dbbb5c23ae83d05"
+    },
+    {
+      "id": "platemusic11009.zoozLedMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platemusic11009/platemusic11009.zoozLedMode.json",
+      "sha256": "548a1267b3a73f127d725af53e61dde968e0eea8c3b6f4d96d6f7fd64fa96042"
+    },
+    {
+      "id": "platinummassive43262.autoLock",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platinummassive43262/platinummassive43262.autoLock.json",
+      "sha256": "a48cf8756f2a21b1b27d94be191b8bbf7a8fd4602c1d01381a4e766c7df13da5"
+    },
+    {
+      "id": "platinummassive43262.homeButton",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platinummassive43262/platinummassive43262.homeButton.json",
+      "sha256": "c8e8cc176cb747e8d8a70a86381d441ba97edc5cfedf5ec39d2f324653f30106"
+    },
+    {
+      "id": "platinummassive43262.jascoDefaultLevel",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platinummassive43262/platinummassive43262.jascoDefaultLevel.json",
+      "sha256": "53d46083053931e19b4277134e50fe874d83cc05cabdf4feb05cd46ec1929489"
+    },
+    {
+      "id": "platinummassive43262.jascoLightSensing",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platinummassive43262/platinummassive43262.jascoLightSensing.json",
+      "sha256": "3c90d082b56fca2c69508bc5525322411acd0ee9109b7702a381cf57d053fe80"
+    },
+    {
+      "id": "platinummassive43262.jascoMotionSensitivity",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platinummassive43262/platinummassive43262.jascoMotionSensitivity.json",
+      "sha256": "5b3085af101545f6b49a869f6ef29a1ebf62c31c167f99f78e9063d27d0801d7"
+    },
+    {
+      "id": "platinummassive43262.jascoOperationMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platinummassive43262/platinummassive43262.jascoOperationMode.json",
+      "sha256": "38c6520f7590a7cd6a02e565c72264d0362a884b90e419b987c7712790222dd5"
+    },
+    {
+      "id": "platinummassive43262.jascoTimeoutDuration",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platinummassive43262/platinummassive43262.jascoTimeoutDuration.json",
+      "sha256": "f08a62a462f71ebb1454344bc9ac3774badd95e89116e215213e7cb11d8b470b"
+    },
+    {
+      "id": "platinummassive43262.keypadBeep",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platinummassive43262/platinummassive43262.keypadBeep.json",
+      "sha256": "d08e5b4d37fabd1e31120837945282af6cfd7ddb5c888133c993f34ad4619db4"
+    },
+    {
+      "id": "platinummassive43262.lockAndLeave",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platinummassive43262/platinummassive43262.lockAndLeave.json",
+      "sha256": "8567ee103221c32f898f268bafe27a4d0bf956062947e1c8167ba5c474810ff2"
+    },
+    {
+      "id": "platinummassive43262.onkyoInputSource",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platinummassive43262/platinummassive43262.onkyoInputSource.json",
+      "sha256": "ff08ef44f24de62dca4a650fe277c3c8642b90420506909a01e00b0f7176b7d4"
+    },
+    {
+      "id": "platinummassive43262.onkyoRawCommand",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platinummassive43262/platinummassive43262.onkyoRawCommand.json",
+      "sha256": "c5ccdd3632137a9ca9c8db57dd1747c572c93bfb1088b6e17c8510822724fe31"
+    },
+    {
+      "id": "platinummassive43262.pictureMute",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platinummassive43262/platinummassive43262.pictureMute.json",
+      "sha256": "0ffc9813c897837eb4025d97c1bba3d9f1ff632897298ae57051a119ac68a86a"
+    },
+    {
+      "id": "platinummassive43262.schlageInteriorButton",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platinummassive43262/platinummassive43262.schlageInteriorButton.json",
+      "sha256": "4c58ff0aa90ab55133a9034f22670f0fc91d8716b0d8b01de801b06bc5767abf"
+    },
+    {
+      "id": "platinummassive43262.schlageLockAlarm",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platinummassive43262/platinummassive43262.schlageLockAlarm.json",
+      "sha256": "1cd4c649c6d413db20f16e0619c389ebd887ee3bc4f174bda6294f5d827a5794"
+    },
+    {
+      "id": "platinummassive43262.statusMessage",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platinummassive43262/platinummassive43262.statusMessage.json",
+      "sha256": "c1fe873a1c290106cfeeba43977cabfe5bac92420a33966d85334d0f615d8cb7"
+    },
+    {
+      "id": "platinummassive43262.tvChannel",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platinummassive43262/platinummassive43262.tvChannel.json",
+      "sha256": "9f59830bc17d5c6e938ae5fee8f0e3556445db817e897d440488d71e89fc0994"
+    },
+    {
+      "id": "platinummassive43262.unlockCodeName",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platinummassive43262/platinummassive43262.unlockCodeName.json",
+      "sha256": "3e23fd73903df2d614bb6818cdeef5517a0417fdeaec5a6f6b50164f4984033c"
+    },
+    {
+      "id": "platinummassive43262.vacationMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/platinummassive43262/platinummassive43262.vacationMode.json",
+      "sha256": "16fa71003af3a113428a24e9c6094ca47f9a7ac834ced8b37a35ba0a3126de8b"
+    },
+    {
+      "id": "rboyapps.lockAudio",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/rboyapps/rboyapps.lockAudio.json",
+      "sha256": "9a00764d621ad6e7a7a538fb7dce640e7267e2e25120cd6a9609bccc0eae3113"
+    },
+    {
+      "id": "rboyapps.lockAutolock",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/rboyapps/rboyapps.lockAutolock.json",
+      "sha256": "7b26bc2c63df3b32d7399dfc5b52148aaea0549464bad34f0c0a736cbbd8bf89"
+    },
+    {
+      "id": "rboyapps.lockExtended",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/rboyapps/rboyapps.lockExtended.json",
+      "sha256": "0562dbfd9990f82967b3310ae0a46cea8dce519414ca39a32180e2a858c244ce"
+    },
+    {
+      "id": "rboyapps.lockKeypad",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/rboyapps/rboyapps.lockKeypad.json",
+      "sha256": "f96dd978b964d9f719e7b15a419c244c536470177de49c14603ca641d2a3a956"
+    },
+    {
+      "id": "rboyapps.lockOneTouchLock",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/rboyapps/rboyapps.lockOneTouchLock.json",
+      "sha256": "ec2496a14804b85c65d8e2b6c71a8722c9c6ce439a22028ba184245525f43d3c"
+    },
+    {
+      "id": "rboyapps.lockTamper",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/rboyapps/rboyapps.lockTamper.json",
+      "sha256": "51170c8fbe07853e35e3cd7b70ada7e57cd26c2f0d7f02cc9d3a9708f4abad9d"
+    },
+    {
+      "id": "rboyapps.lockTamperSensitivity",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/rboyapps/rboyapps.lockTamperSensitivity.json",
+      "sha256": "d75276968766b744a781944c83c8b9c47ce3e23e8f52896023803a1e4395408c"
+    },
+    {
+      "id": "rivertalent14263.adaptiveEnergyUsageState",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/rivertalent14263/rivertalent14263.adaptiveEnergyUsageState.json",
+      "sha256": "8d33c4981c2cfeb6c8808d6442fe8a7b954e654fc5f62feb5453f47ba8050625"
+    },
+    {
+      "id": "rivertalent14263.batchGasConsumptionReport",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/rivertalent14263/rivertalent14263.batchGasConsumptionReport.json",
+      "sha256": "67f7e861dd74bf60b74658ed98225bff41aaa32785cfde11b92c537b53969082"
+    },
+    {
+      "id": "rivertalent14263.batchPowerConsumptionReport",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/rivertalent14263/rivertalent14263.batchPowerConsumptionReport.json",
+      "sha256": "71e6890fc3647255aeb61decb4ff48addf8d6aacd3edc72971da26492651d72b"
+    },
+    {
+      "id": "rivertalent14263.energyMeterProperties",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/rivertalent14263/rivertalent14263.energyMeterProperties.json",
+      "sha256": "8dae20ef2c7d335699db00090dcfd4f0166b8fb26c845724323afd319939f3a8"
+    },
+    {
+      "id": "rivertalent14263.gasConsumptionReport",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/rivertalent14263/rivertalent14263.gasConsumptionReport.json",
+      "sha256": "6eeda7006b97d3ce4d3833413ac3ae2fb5f18fb7ebbda88dfd96334ca343fd9e"
+    },
+    {
+      "id": "safe.panicButton",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/safe/safe.panicButton.json",
+      "sha256": "4eed44ac24dd58b40eddafa50086c99e3f1da47ee0c67c9c1aca45ad806e3fbe"
+    },
+    {
+      "id": "safe.users",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/safe/safe.users.json",
+      "sha256": "de669568dadf307b9ab91b537cd1802a3a1f22aa17d551f954217d14bda9ddd9"
+    },
+    {
+      "id": "samsungce.absenceDetection",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.absenceDetection.json",
+      "sha256": "75a1e01895ef5f53ace2b55ec5be9138157108f1f1199b2c39c900e8238847c3"
+    },
+    {
+      "id": "samsungce.accessibility",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.accessibility.json",
+      "sha256": "afdd0ff8170d3c16d0b46288c77548be1c6fe0a29917068734d8c2301a3534a7"
+    },
+    {
+      "id": "samsungce.activationState",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.activationState.json",
+      "sha256": "6c8d2b657a7f5eed614228db3ddc2e3fba812d3dd2e0f0d4b5a8e857fd2ba3b6"
+    },
+    {
+      "id": "samsungce.aiMotionWind",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.aiMotionWind.json",
+      "sha256": "8738150e25bb9cc74aa3859402edd03e6934d8438795a4d60455d65a407f9012"
+    },
+    {
+      "id": "samsungce.aiPreciseCooling",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.aiPreciseCooling.json",
+      "sha256": "9340e37f1f8306902824b1e33b7bbeebeac11f71c9898fd953a5a36a9169b6be"
+    },
+    {
+      "id": "samsungce.airConditionerAirFlowDirection",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.airConditionerAirFlowDirection.json",
+      "sha256": "c42e35f40e828933458a691de9f83ce6ea17d33d809ab1a8fc3f5616bb8da709"
+    },
+    {
+      "id": "samsungce.airConditionerAudioFeedback",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.airConditionerAudioFeedback.json",
+      "sha256": "8dd9963e889b229ee5a038f95f3d1c1d3ccdb28f878351d16c2d0acaf38a46c9"
+    },
+    {
+      "id": "samsungce.airConditionerBeep",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.airConditionerBeep.json",
+      "sha256": "db430aab54e446a7da531a6a5f3dd8f475c661bb4b9954f2dc6bfe3427147572"
+    },
+    {
+      "id": "samsungce.airConditionerDisplay",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.airConditionerDisplay.json",
+      "sha256": "338a2e3f2d0a2cb47f0c7c5f253faff215c29b0e2e96662ea1a2f49f630da70e"
+    },
+    {
+      "id": "samsungce.airConditionerLighting",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.airConditionerLighting.json",
+      "sha256": "083dad0c36e5438c62109ecc67f5f8dd1cae88d9db25d0967a5a4edd75d32dd0"
+    },
+    {
+      "id": "samsungce.airPurifierLighting",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.airPurifierLighting.json",
+      "sha256": "04d5d23cd8fc67f3203495305365b54e6d3286c696a04da5bc6f1a76e8dddaaf"
+    },
+    {
+      "id": "samsungce.airQualityHealthConcern",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.airQualityHealthConcern.json",
+      "sha256": "d5474a9af81991f9a3e91df8ddecc032d621573eb97daa95db4a1cb85eaa6ff8"
+    },
+    {
+      "id": "samsungce.alwaysOnSensing",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.alwaysOnSensing.json",
+      "sha256": "fab910e8f7ba60cc03179ede885347a918d0d4deab1c3f57cdcda34b6362245d"
+    },
+    {
+      "id": "samsungce.audioMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.audioMode.json",
+      "sha256": "13ec94938a984059d318e5482dfe75c874daa1ef2cb2a9534ba7b86780b6dfef"
+    },
+    {
+      "id": "samsungce.audioMute",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.audioMute.json",
+      "sha256": "c74bccd94695fca692f1cdcd071ff88d44bcbc6f9a6506feb7780b62595498b8"
+    },
+    {
+      "id": "samsungce.audioOutput",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.audioOutput.json",
+      "sha256": "9ce1d9290e4d5c4f8cf8a24afd5ef23bc2811e27abf7716d1744fe7ca7606d5a"
+    },
+    {
+      "id": "samsungce.audioVolumeLevel",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.audioVolumeLevel.json",
+      "sha256": "cb29d3a3a2e1396699d3788e43c249c9b77f0393f658bb791d9b03f878c3d294"
+    },
+    {
+      "id": "samsungce.autoDispenseDetergent",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.autoDispenseDetergent.json",
+      "sha256": "a6477f58a4cab4861dc16df6944a41ff95ff4b9c32904f4518ff2e7657b78d50"
+    },
+    {
+      "id": "samsungce.autoDispenseSoftener",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.autoDispenseSoftener.json",
+      "sha256": "97dfa6a7056bec15e6ae4907949dc4c0f9e9c570bb0b5ae5b22469f3371095f4"
+    },
+    {
+      "id": "samsungce.autoDoorControl",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.autoDoorControl.json",
+      "sha256": "5d45771e314c52d8563003ce8968e491187f75a945c482c4bfba0ee1dfad3cd4"
+    },
+    {
+      "id": "samsungce.autoDoorRelease",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.autoDoorRelease.json",
+      "sha256": "8b5a89e9720231dc9dfdf71ba0b9a51e9509a1d608bd5989e70eda12b9574ef0"
+    },
+    {
+      "id": "samsungce.autoFillPitcher",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.autoFillPitcher.json",
+      "sha256": "b8535a4e36ebc7e96ae07e25add8c5fbec5528b6d46c6e1701222308a388165c"
+    },
+    {
+      "id": "samsungce.autoOpenDoor",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.autoOpenDoor.json",
+      "sha256": "a29f4b688f12643dbe16d32705032d44f3ed7f80d05c39da59acdd081cda07d8"
+    },
+    {
+      "id": "samsungce.autoVentilation",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.autoVentilation.json",
+      "sha256": "a033a5c80cd5e6883b4b0743acc597ebbc88b14c876fb3b08e6d43e026ffcd84"
+    },
+    {
+      "id": "samsungce.bixbyAdvancedSettings",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.bixbyAdvancedSettings.json",
+      "sha256": "b17bbbd47eac804025a51e6162c76c7949dcaf91892e508ae70ef42b5f4dcb34"
+    },
+    {
+      "id": "samsungce.bixbyDebug",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.bixbyDebug.json",
+      "sha256": "0d33be478e5d705da5999276b37c2ef61fe6038ae3d3d18145bcb34592deb162"
+    },
+    {
+      "id": "samsungce.bixbyPlaylist",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.bixbyPlaylist.json",
+      "sha256": "c07d3ea38e150f0d0b43ffbd87474fd78bfaad8428d75207d50c6c73196d16bc"
+    },
+    {
+      "id": "samsungce.bixbyPrivacyPermissionManagement",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.bixbyPrivacyPermissionManagement.json",
+      "sha256": "6109e5ac7927baa148f5589d450052ba300142ee3b5a31732236fd95894ee369"
+    },
+    {
+      "id": "samsungce.bixbySettings",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.bixbySettings.json",
+      "sha256": "861aa49f0bf53be1502728e86af12cfdf3bfb0b934ce875d7d4420b2f6d91613"
+    },
+    {
+      "id": "samsungce.bladeFilter",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.bladeFilter.json",
+      "sha256": "6153a73d2b1c3372815d3fb2e538e2479dda72c714d41ed70a8551956880fd52"
+    },
+    {
+      "id": "samsungce.burnerInfo",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.burnerInfo.json",
+      "sha256": "04ca58575a0e8918729dff03970fcd1955db06412cc98edbdb54674ed72dc7ed"
+    },
+    {
+      "id": "samsungce.buttonDisplayCondition",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.buttonDisplayCondition.json",
+      "sha256": "10c4178fe622c09dc4c38986227dadd414c475dd3562168b79a2345dea1104c1"
+    },
+    {
+      "id": "samsungce.cameraStreaming",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.cameraStreaming.json",
+      "sha256": "78ee47b0572d6cb68e73765b86bc527739736210028349f2d6a231499180ebaf"
+    },
+    {
+      "id": "samsungce.cleanStationStickStatus",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.cleanStationStickStatus.json",
+      "sha256": "714074d7b921fd289bf24e9dc1c4287583871511feb8736fdee37187a3adde03"
+    },
+    {
+      "id": "samsungce.cleanStationUvCleaning",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.cleanStationUvCleaning.json",
+      "sha256": "e0dcc9b57f7e887e19f095332691962149cc46e5ce9604bcc8472938bf5bfcc2"
+    },
+    {
+      "id": "samsungce.clothingExtraCare",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.clothingExtraCare.json",
+      "sha256": "31229fef40888e16591dbda4c2265dcd9125674cb516595bd4468853a053213b"
+    },
+    {
+      "id": "samsungce.coffeeBrewingRecipe",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.coffeeBrewingRecipe.json",
+      "sha256": "ca6fb353c02c102cda39acadcf70c529e5dcd05566e336d314cce8524e0610f7"
+    },
+    {
+      "id": "samsungce.colorPreset",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.colorPreset.json",
+      "sha256": "360c3e8fa3a589f4d80c4a38068f8aaa8a71e0f802d91e1ac69ea49868f19988"
+    },
+    {
+      "id": "samsungce.colorTemperature",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.colorTemperature.json",
+      "sha256": "8040fc6822f7c1a805584d3d6b933e921d018997d88ae1dfd134f701f2b5c195"
+    },
+    {
+      "id": "samsungce.connectionState",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.connectionState.json",
+      "sha256": "7cce37adb2458a35587a95e8df84f0ac12a9ea7e88607cd7568b61f253d11816"
+    },
+    {
+      "id": "samsungce.consumedEnergy",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.consumedEnergy.json",
+      "sha256": "b233d82c6678b199d9d5a663c39b81e8be3f303feffa63011248c94de79a9711"
+    },
+    {
+      "id": "samsungce.cookRecipe",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.cookRecipe.json",
+      "sha256": "02a55dd76531e3998aab095fde6924ae3efa2c3344b039d57045401ed652f8d0"
+    },
+    {
+      "id": "samsungce.cooktopBurnerMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.cooktopBurnerMode.json",
+      "sha256": "1aeddc0e524bf0ce7f87661490fe056a057e563142824d9809222401a87acc7f"
+    },
+    {
+      "id": "samsungce.cooktopCookRecipe",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.cooktopCookRecipe.json",
+      "sha256": "69ab8a65a87550e6660ae52feb68cf7eaa9648f45b6042d7ffe28545a9bd4f94"
+    },
+    {
+      "id": "samsungce.cooktopFlexZone",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.cooktopFlexZone.json",
+      "sha256": "839cb62f705746b7945fa9f4bb2c4f5d093d71781c0e920f53321740b1a03ac6"
+    },
+    {
+      "id": "samsungce.cooktopHeatingPower",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.cooktopHeatingPower.json",
+      "sha256": "cb5ec72a3bc7a59c0e014981b87e9f63f06ec2ee8717d22190e74b0023e4e4c2"
+    },
+    {
+      "id": "samsungce.cooktopPanDetection",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.cooktopPanDetection.json",
+      "sha256": "e346d5eb4c12c5682b3acdb04cc0f4384c4b19701e1bd9a00411b59ad560fa1e"
+    },
+    {
+      "id": "samsungce.countDownTimer",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.countDownTimer.json",
+      "sha256": "c7545a44986a4759a4f74f2aef46a75a9b550c69a64be5308944a0660d085667"
+    },
+    {
+      "id": "samsungce.curdMakerMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.curdMakerMode.json",
+      "sha256": "3058eb5b7b1ea1eb19a177c52b4c36a4b38e10c1d6f3c1861c45de5f12845f65"
+    },
+    {
+      "id": "samsungce.customRecipe",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.customRecipe.json",
+      "sha256": "26fd99f915394567e6c507984595316c6b71e7c29f793b78a3f4dce691ae16db"
+    },
+    {
+      "id": "samsungce.ddmsMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.ddmsMode.json",
+      "sha256": "aecfee3f4fcdbb46ad35a65d78d9beb6afdd88ad2e77ec3effecdd61d6173e2c"
+    },
+    {
+      "id": "samsungce.definedRecipe",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.definedRecipe.json",
+      "sha256": "e221a4169c05e60cb6f61acaffb3df21dd680dbb21d191cc3f9ef33f3f012265"
+    },
+    {
+      "id": "samsungce.defrostDelay",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.defrostDelay.json",
+      "sha256": "8e308bf1b0fcf2ac76d2ceda6e9af2fc5885ec7fab28d23a273d2639f8115629"
+    },
+    {
+      "id": "samsungce.dehumidifierBeep",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.dehumidifierBeep.json",
+      "sha256": "e9ad70944715853e73fda9eda33ce616bf1e95522927e76397272e66c714927c"
+    },
+    {
+      "id": "samsungce.dehumidifierDisplay",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.dehumidifierDisplay.json",
+      "sha256": "3423ae8d8d04b4cbbb2d105c31d7cde300bb048a1fc971e0ad37d955e29c444f"
+    },
+    {
+      "id": "samsungce.dehumidifierMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.dehumidifierMode.json",
+      "sha256": "80a226398cced92f2261794b19477f4799c363fdeb3dd3eb8fe35a1c36ea9b9f"
+    },
+    {
+      "id": "samsungce.detergentAutoReplenishment",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.detergentAutoReplenishment.json",
+      "sha256": "0e9f1495549148638c03c5c5af46d92090247e1ab8f967830928c4b50dc91a6c"
+    },
+    {
+      "id": "samsungce.detergentOrder",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.detergentOrder.json",
+      "sha256": "77bbeda50b884f34d7a544c50a835dc88c411a3aabdefc8eb68f3a41432f0271"
+    },
+    {
+      "id": "samsungce.detergentState",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.detergentState.json",
+      "sha256": "0f0a461ecae455b93ea9ce7e75432595f62d9b5b49e00f9220b321b6002add55"
+    },
+    {
+      "id": "samsungce.deviceApplicationsAndSettings",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.deviceApplicationsAndSettings.json",
+      "sha256": "ea1569ad42415fb35c8007dbdf555b4f305b1ff941b004979e884595347f8a6d"
+    },
+    {
+      "id": "samsungce.deviceConfiguration",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.deviceConfiguration.json",
+      "sha256": "2d247fb13ac391a3066245a6b0d7bc6f5f96a3617806d04a34e8423ab970419d"
+    },
+    {
+      "id": "samsungce.deviceGuard",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.deviceGuard.json",
+      "sha256": "b0a550007a62c90909a73061d9f876e4728f0a03df3f806db8e6bf0ab1ff9ebf"
+    },
+    {
+      "id": "samsungce.deviceIdentification",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.deviceIdentification.json",
+      "sha256": "0fee84cb396634054bee4cdc541a9bf475aba884d8f85b0fc5289d23db22b2f3"
+    },
+    {
+      "id": "samsungce.dishwasherJobState",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.dishwasherJobState.json",
+      "sha256": "5c2bf4e96b62e2722977da1ed5ca0fbc2c42ab212dd88042c533e3c4d4a0eec3"
+    },
+    {
+      "id": "samsungce.dishwasherOperation",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.dishwasherOperation.json",
+      "sha256": "9450840e71cd64445eb4cb10cdb3f0b8125cb668f5287436f5e0378d7c18b2cb"
+    },
+    {
+      "id": "samsungce.dishwasherWashingCourse",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.dishwasherWashingCourse.json",
+      "sha256": "74e318a8bbfc9134d16ee944a6df790f88776563b3bd9d57462a569329ef5821"
+    },
+    {
+      "id": "samsungce.dishwasherWashingCourseDetails",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.dishwasherWashingCourseDetails.json",
+      "sha256": "e2bc4f970a0d0d93864c2da9253edc50b505292b97d3eed7d41b4b3c292a0473"
+    },
+    {
+      "id": "samsungce.dishwasherWashingOptions",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.dishwasherWashingOptions.json",
+      "sha256": "adb75a15ef77670c7087943daa135887801d16c9727c0da95b79c318ab914ba1"
+    },
+    {
+      "id": "samsungce.doNotDisturb",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.doNotDisturb.json",
+      "sha256": "f9e4f4c08eb5fd235fc6a1f6f3033be3171aca49731cb378cc68fad275b3e62f"
+    },
+    {
+      "id": "samsungce.dongleSoftwareInstallation",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.dongleSoftwareInstallation.json",
+      "sha256": "d797051afae275a0303b5dcb3d5d21e1586d397bc298ae25cc426fd855f31274"
+    },
+    {
+      "id": "samsungce.doorAlarm",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.doorAlarm.json",
+      "sha256": "76bffd12cc2180c10dc03ed7b3a39d5a5eabdabf8637bb0782ab5368b57c1cd6"
+    },
+    {
+      "id": "samsungce.doorState",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.doorState.json",
+      "sha256": "3c7040d65c7eb610b80687af8259d8d9a2f1bb0e927e12dcae88e9ad5b3fa37b"
+    },
+    {
+      "id": "samsungce.drainFilter",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.drainFilter.json",
+      "sha256": "3f4ff3f1cc5f39876686c375e764a0bc7557d02d356fa91cf41a78840dfab54a"
+    },
+    {
+      "id": "samsungce.driverState",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.driverState.json",
+      "sha256": "133cc0f025c9fbd5685057a3050f7fe8467a7ffe963e8e70c2ba67b9810137e3"
+    },
+    {
+      "id": "samsungce.driverVersion",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.driverVersion.json",
+      "sha256": "1bbd337b2e6ac152d0531dc42dcd4d515163ecc69f67578988f08f72ee55c693"
+    },
+    {
+      "id": "samsungce.drumSelfCleaning",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.drumSelfCleaning.json",
+      "sha256": "118478f14d80e0f66e426ba6b5f2aecc4de53808d6dff83dc24d218f184f5117"
+    },
+    {
+      "id": "samsungce.dryerAutoCycleLink",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.dryerAutoCycleLink.json",
+      "sha256": "d5c99306d165c2d1bcbbac859999176f36bbe116d8a150c535a59c8f59b3114d"
+    },
+    {
+      "id": "samsungce.dryerCycle",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.dryerCycle.json",
+      "sha256": "b6c90ff939c2b6f79c64c39b48a39dd095e6fd901db031bb880116439fef2438"
+    },
+    {
+      "id": "samsungce.dryerCyclePreset",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.dryerCyclePreset.json",
+      "sha256": "70a876fa6a9455d51d72bfeeb552f8511a0cc44120cdd434d47a384c430ee7c9"
+    },
+    {
+      "id": "samsungce.dryerDelayEnd",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.dryerDelayEnd.json",
+      "sha256": "84e1585c7730f09aa60cad8b3d695ccbb193938cfc9ed329e12a89c21b6bde02"
+    },
+    {
+      "id": "samsungce.dryerDryingTemperature",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.dryerDryingTemperature.json",
+      "sha256": "5c650464dd06601536b85138874beffbe7c94fcd6afa1386e7214f07382e6500"
+    },
+    {
+      "id": "samsungce.dryerDryingTime",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.dryerDryingTime.json",
+      "sha256": "cb08679adc14b8498ae1b35246478bccacccd49c5b86291335413856c285fb5d"
+    },
+    {
+      "id": "samsungce.dryerFreezePrevent",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.dryerFreezePrevent.json",
+      "sha256": "f4b8e4ba3f106f87967594d939823fd2d85e10b2d09e575d4210dd9b647efa18"
+    },
+    {
+      "id": "samsungce.dryerLabelScanCyclePreset",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.dryerLabelScanCyclePreset.json",
+      "sha256": "62ecd453c933dc29ac01211c91afb452c47ed318b0feb21b3cb0e88e14e7abb6"
+    },
+    {
+      "id": "samsungce.dryerOperatingState",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.dryerOperatingState.json",
+      "sha256": "948eed12478f53ac9cee56e8919e57768869dc9fed54cab473b09de711bf0a71"
+    },
+    {
+      "id": "samsungce.dustFilterAlarm",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.dustFilterAlarm.json",
+      "sha256": "51c9556f6363ec4f25e139e4c8419ac0df604935299428c3217e3c535928f98d"
+    },
+    {
+      "id": "samsungce.ehsBoosterHeater",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.ehsBoosterHeater.json",
+      "sha256": "b42220f5997486bfde41ae316e3eaf79633e0b4580b8252dae1366c128430fa3"
+    },
+    {
+      "id": "samsungce.ehsCycleData",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.ehsCycleData.json",
+      "sha256": "24f967a507bede4758d6c068d9703febcc381369ea21f5de450fe30675744158"
+    },
+    {
+      "id": "samsungce.ehsDefrostMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.ehsDefrostMode.json",
+      "sha256": "e091824c975a85d5dd415a4aa5d48cf4be82aafee0e36cd265dbadfe322161c4"
+    },
+    {
+      "id": "samsungce.ehsDiverterValve",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.ehsDiverterValve.json",
+      "sha256": "280099cebe45b8a4ad860e73f6ab2b9c801a2aae55ea61533baf467af5fd85a7"
+    },
+    {
+      "id": "samsungce.ehsFsvSettings",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.ehsFsvSettings.json",
+      "sha256": "cac7655711894f120714272c34e9480388d4b98ac495f4467441a85eb2f32cd2"
+    },
+    {
+      "id": "samsungce.ehsTemperatureReference",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.ehsTemperatureReference.json",
+      "sha256": "4d5eec06a3e9071f9b7cf91e93205c8ad1b43b47b74ccf398872fb0f32b3c735"
+    },
+    {
+      "id": "samsungce.ehsThermostat",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.ehsThermostat.json",
+      "sha256": "b5daeee3f806fb647324ec2f22d0ad6515a0e0260fde763db63a9ac1e14a69e3"
+    },
+    {
+      "id": "samsungce.energyManagement",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.energyManagement.json",
+      "sha256": "a379f96327302aa0b53121f95dc0dc76d9bcf1aebe5e2329e12b7e148bcb9a18"
+    },
+    {
+      "id": "samsungce.energyPlanner",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.energyPlanner.json",
+      "sha256": "b7abb88060dfa247fa2647002529a836b968b623c7db14fa5b8f86fca0f22aae"
+    },
+    {
+      "id": "samsungce.errorAndAlarmState",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.errorAndAlarmState.json",
+      "sha256": "fa53c6aa3cf7262c10ffebd9173dac4a6eb4ce1aed0bd7477e9cc0dd8bbad771"
+    },
+    {
+      "id": "samsungce.fileTransfer",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.fileTransfer.json",
+      "sha256": "4c9bb3028279917934feacd2bffb22a4b54c7988c5c9f77e26b3bf40bc649e67"
+    },
+    {
+      "id": "samsungce.flexibleAutoDispenseDetergent",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.flexibleAutoDispenseDetergent.json",
+      "sha256": "bdf525e23ff13e7e9520d8e68285c4c046d7b677e724775a7bcbff806308a2c7"
+    },
+    {
+      "id": "samsungce.foodDefrost",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.foodDefrost.json",
+      "sha256": "d01d5c8d383b209b44ed88ab5889ef496c388f1d01289ef211124ada7bbc6acc"
+    },
+    {
+      "id": "samsungce.freezerConvertMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.freezerConvertMode.json",
+      "sha256": "f90ad3c312d31ee069f988e7def79cbc7bf52dba931ffc077cdd833ff7a3f9a3"
+    },
+    {
+      "id": "samsungce.fridgeFoodList",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.fridgeFoodList.json",
+      "sha256": "e7174522595532f7a5614f4f7200f9abea12483b0bb5991dfd03021b8ad289d3"
+    },
+    {
+      "id": "samsungce.fridgeIcemakerInfo",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.fridgeIcemakerInfo.json",
+      "sha256": "ed911b257ab18997df6f0def0399addb24ee8273283a7d482c65cc6ae11f2e9b"
+    },
+    {
+      "id": "samsungce.fridgeIcemakerOperatingState",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.fridgeIcemakerOperatingState.json",
+      "sha256": "aa53f2b91bd467ad6ebab4da4b468b7f2565adf663b95f72415d8755f22fbe82"
+    },
+    {
+      "id": "samsungce.fridgeInteriorLighting",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.fridgeInteriorLighting.json",
+      "sha256": "f83459f156395ac1bbf2083cd30860efe0a24be4100b03c676d103865e1e1786"
+    },
+    {
+      "id": "samsungce.fridgePantryInfo",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.fridgePantryInfo.json",
+      "sha256": "e85d917efad09e40a0db8cb924a0ec7a5870b5644b8a4d819b80d5bcac2b4e7d"
+    },
+    {
+      "id": "samsungce.fridgePantryMode",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.fridgePantryMode.json",
+      "sha256": "ff33fc594cfb0d96414cf13f037ddb2889dcfe0e4e4d7c11aebcc3327dc1697e"
+    },
+    {
+      "id": "samsungce.fridgeVacationMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.fridgeVacationMode.json",
+      "sha256": "c52a262969e6931d8c1535acc722261daa626c6fe896fd8b10d7f386b94e6555"
+    },
+    {
+      "id": "samsungce.fridgeWelcomeLighting",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.fridgeWelcomeLighting.json",
+      "sha256": "affeec166617ca97d36d39734bb0fe83f995a47647d9fabe272cb4934356e461"
+    },
+    {
+      "id": "samsungce.fridgeZoneInfo",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.fridgeZoneInfo.json",
+      "sha256": "2c572ad676104c2f9d0f1d56793c89bf812dd02847ee47e4889e3bb0c54e1d14"
+    },
+    {
+      "id": "samsungce.hoodFanSpeed",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.hoodFanSpeed.json",
+      "sha256": "4e9e6253ffe6b20a48c6d18c204aa8ad52f955a374c963d3386b9245e36a7ab5"
+    },
+    {
+      "id": "samsungce.hoodFilter",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.hoodFilter.json",
+      "sha256": "89cb1d51d918afa4a7232c7863693e7f58e01bc10f97448071789a5ae62958c1"
+    },
+    {
+      "id": "samsungce.hoodLampAutomation",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.hoodLampAutomation.json",
+      "sha256": "b0e2feead8b1d830f1fce97b9e2d8f9f9ab214c203e99b2fcb4b0638a8a72c96"
+    },
+    {
+      "id": "samsungce.hybridPreciseCooling",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.hybridPreciseCooling.json",
+      "sha256": "a6df6eeb7b312522ffc2a702184350bb538ae7523b05cac1c3a150009f927cf4"
+    },
+    {
+      "id": "samsungce.icemakerNightMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.icemakerNightMode.json",
+      "sha256": "3841f6316136ca7f919f14cd0c68839daa6a39c1d720965797026b421b6964ca"
+    },
+    {
+      "id": "samsungce.individualControlLock",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.individualControlLock.json",
+      "sha256": "27130da42f6c9217f223838b9195a34a196a92193fe21c433ca3998963ab98db"
+    },
+    {
+      "id": "samsungce.kidsLock",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.kidsLock.json",
+      "sha256": "514582269d4af49deb1916b63cdea38c428882c613760d5a6a75442b827b9bc2"
+    },
+    {
+      "id": "samsungce.kidsLockControl",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.kidsLockControl.json",
+      "sha256": "886feae9098dabec65919fff4576c55df5bbec82443c759c8fb5a961c78ca12f"
+    },
+    {
+      "id": "samsungce.kimchiLabelScanMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.kimchiLabelScanMode.json",
+      "sha256": "d1539032fed0153fdd8eb48552f21f86d5c47a839bc3c6025243d29c0b1c4210"
+    },
+    {
+      "id": "samsungce.kimchiRefrigeratorOperatingState",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.kimchiRefrigeratorOperatingState.json",
+      "sha256": "e9fb19508c6141abd6de3affe6ad340090715e35747b0e135fed209c925680ad"
+    },
+    {
+      "id": "samsungce.kitchenDeviceDefaults",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.kitchenDeviceDefaults.json",
+      "sha256": "0ab63658da6a0390625ea7a748c9775e8bf32f245e74d82360fd12e68cbf80e9"
+    },
+    {
+      "id": "samsungce.kitchenDeviceIdentification",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.kitchenDeviceIdentification.json",
+      "sha256": "adac4392d097ff45773948640434b43446c3fb8c8fd6b6a115714c002e010bdb"
+    },
+    {
+      "id": "samsungce.kitchenModeSpecification",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.kitchenModeSpecification.json",
+      "sha256": "d14aeeb37725a26a889351ead1026f0b17d483e9f04fd148b201f93c08c6b2e7"
+    },
+    {
+      "id": "samsungce.lamp",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.lamp.json",
+      "sha256": "10b57dbbd799cc8d086306845328a4c1e004d00b4bc7e5a9c0d1f9872acfa3d0"
+    },
+    {
+      "id": "samsungce.maintenanceMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.maintenanceMode.json",
+      "sha256": "fa5735b565d670ae619b9d907b84823e39318a64f7acbb5f38d00226dfce9ce6"
+    },
+    {
+      "id": "samsungce.meatAging",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.meatAging.json",
+      "sha256": "7827c358d418ff8228253533d60ae1ac92608059306eb6506f9e7a419cb3f0e9"
+    },
+    {
+      "id": "samsungce.meatProbe",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.meatProbe.json",
+      "sha256": "ae1b789cf7248a47b3ede7336466ccdadc2b04a31cdea2a0dec1ed4f3f2634a6"
+    },
+    {
+      "id": "samsungce.microfiberFilterOperatingState",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.microfiberFilterOperatingState.json",
+      "sha256": "be1e9041fe5b4771b9f9da1bbae5be3c6206281ffef574651ac6868dd896a01c"
+    },
+    {
+      "id": "samsungce.microfiberFilterSettings",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.microfiberFilterSettings.json",
+      "sha256": "9329d4be99f1db4a2923dd663b4ddabe00565da5dbaea15da6fdf8cfda9d622c"
+    },
+    {
+      "id": "samsungce.microfiberFilterStatus",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.microfiberFilterStatus.json",
+      "sha256": "6e643fe4689625cc6d163f920bc711364ea8ee59425327dd0e4f76f4bec8c5b1"
+    },
+    {
+      "id": "samsungce.microphoneSettings",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.microphoneSettings.json",
+      "sha256": "55e8d0e0b13992b8117e960ac256f543e7c0e68ab971923bf2788346b6a2904a"
+    },
+    {
+      "id": "samsungce.microwavePower",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.microwavePower.json",
+      "sha256": "cda5b18a5d6d75c364062e4dc38fbc38b5f80ae3650fb4eabcc850f086bb9cc2"
+    },
+    {
+      "id": "samsungce.musicPlaylist",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.musicPlaylist.json",
+      "sha256": "2eb3a0631987ecbf966d7293120057565d39c1ec0c22125264742c50363922e5"
+    },
+    {
+      "id": "samsungce.notification",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.notification.json",
+      "sha256": "c3e70fdfe65337ad6085caf24c60be99ce167f3d40d7fce03aa8c35e094a4321"
+    },
+    {
+      "id": "samsungce.openAutomatedDemandResponse2",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.openAutomatedDemandResponse2.json",
+      "sha256": "36ec81422efa7a023ec4efa717603c62f6d55e3d7dee5c9237cf775ddf321d22"
+    },
+    {
+      "id": "samsungce.operationOrigin",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.operationOrigin.json",
+      "sha256": "e532a7871f676b365b277756e9b564dce1562223edcba8cb0e34f51da070289e"
+    },
+    {
+      "id": "samsungce.ovenDrainageRequirement",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.ovenDrainageRequirement.json",
+      "sha256": "e79eac3a39c7356bda46e694098c767288312e05b061ba57600cfba3fbf73c03"
+    },
+    {
+      "id": "samsungce.ovenMode",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.ovenMode.json",
+      "sha256": "266de50a22aff56d439881381f3c00925305c4615e8b4fe8a80cf7ee3216e630"
+    },
+    {
+      "id": "samsungce.ovenOperatingState",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.ovenOperatingState.json",
+      "sha256": "ae5511e0be3c4af2685f4c8fc0dc9b9227d04962c4075b2b8072bd45bb17576a"
+    },
+    {
+      "id": "samsungce.powerConsumptionRecord",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.powerConsumptionRecord.json",
+      "sha256": "63472f445b2e3bead8711728895d73ef0a9ef30714070d151b3c199c2acbc166"
+    },
+    {
+      "id": "samsungce.powerCool",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.powerCool.json",
+      "sha256": "d2b2bdb268b3f25f39a62d6f56d0171b8dadf6c63638ef222eb42af256b8208e"
+    },
+    {
+      "id": "samsungce.powerFreeze",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.powerFreeze.json",
+      "sha256": "9ddf10d41d1d3914584b05244eb5582d5dd29794b3a05000be3b38f556bc6590"
+    },
+    {
+      "id": "samsungce.powerSavingWhileAway",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.powerSavingWhileAway.json",
+      "sha256": "d8320fda1f749e2bec521126115ec69af802c105551068838062505494923a39"
+    },
+    {
+      "id": "samsungce.quickControl",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.quickControl.json",
+      "sha256": "16527563066571877e95098a24b538dfc010326bebd7fd16ae14bed52a293d8d"
+    },
+    {
+      "id": "samsungce.rechargeableBattery",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.rechargeableBattery.json",
+      "sha256": "5c43c34e7fd3d6a3cb05a3ede1d7121486f395b3fe1a40bb33b79f7860548e58"
+    },
+    {
+      "id": "samsungce.refresh",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.refresh.json",
+      "sha256": "b2ea36f90bc08ff0690fd7304f42ba5efe27b588672606d6f4e7d75c53e04e04"
+    },
+    {
+      "id": "samsungce.relativeHumidityLevel",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.relativeHumidityLevel.json",
+      "sha256": "0812b21401401c6ef770731c77ec94bae612a4bbb75b2b4124e966025eadea90"
+    },
+    {
+      "id": "samsungce.remoteManagementData",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.remoteManagementData.json",
+      "sha256": "a82cb3d8b0cd4981a4d62d01d4a9a80db9aaa7c54e23a98b3c56d400c13c9c9a"
+    },
+    {
+      "id": "samsungce.robotCleanerAudioClip",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.robotCleanerAudioClip.json",
+      "sha256": "a0e08ed9c3f44107d4d001fe3d6f43c403539a3245e67c28cdad86142dc714a2"
+    },
+    {
+      "id": "samsungce.robotCleanerAvpRegistration",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.robotCleanerAvpRegistration.json",
+      "sha256": "79ee8c5f0a022ab20bcb31fa1a0e37dee3d2f5b85172f21e105cd780c072ea89"
+    },
+    {
+      "id": "samsungce.robotCleanerCleaningMode",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.robotCleanerCleaningMode.json",
+      "sha256": "aa93882d92ef6d0660c2cafe27efe863af8bde67b00e565770633dd9c4f00f1a"
+    },
+    {
+      "id": "samsungce.robotCleanerCleaningType",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.robotCleanerCleaningType.json",
+      "sha256": "8ff898166de2f4fa009d3d6948c64ea7cefc75bbe1be04865a8a04dc835db716"
+    },
+    {
+      "id": "samsungce.robotCleanerDrivingMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.robotCleanerDrivingMode.json",
+      "sha256": "6b96fca52b0ed0fceb23fcb5f2178b8ae07ceaa1b0b5f12b3f86c3118a37be69"
+    },
+    {
+      "id": "samsungce.robotCleanerDustBag",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.robotCleanerDustBag.json",
+      "sha256": "65dd61732d95218b5deef4d322b05e6a950ae600454987bed993325ea3f0af2b"
+    },
+    {
+      "id": "samsungce.robotCleanerFeatureVisibility",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.robotCleanerFeatureVisibility.json",
+      "sha256": "cfff1efa3fb85ac3f89f61fcbbd0a968e1e19e787b13ce4b7698cd7fad795668"
+    },
+    {
+      "id": "samsungce.robotCleanerGuidedPatrol",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.robotCleanerGuidedPatrol.json",
+      "sha256": "adb39bcdcd1252f46e660d78afb77cfc523e27a566587e7fd1217bc3b5b31a78"
+    },
+    {
+      "id": "samsungce.robotCleanerMapAreaInfo",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.robotCleanerMapAreaInfo.json",
+      "sha256": "df4925b8e7a021a5c3ab0bce53dfeebf48ca8eb4b372525d70eb5adec259050f"
+    },
+    {
+      "id": "samsungce.robotCleanerMapCleaningInfo",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.robotCleanerMapCleaningInfo.json",
+      "sha256": "d820298c82a03421680cf78ff94c436ee53db2dfd052715bc45a8b26bcb4b331"
+    },
+    {
+      "id": "samsungce.robotCleanerMapList",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.robotCleanerMapList.json",
+      "sha256": "dd741c5c6d28abdd70a6ce0202a955dec1fb342e5af5a6e6cbb9b607be9f97d4"
+    },
+    {
+      "id": "samsungce.robotCleanerMapMetadata",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.robotCleanerMapMetadata.json",
+      "sha256": "c42163358d7e23bc9bfdef27e731c8f13d382fb7b365f561e0bd283447b42245"
+    },
+    {
+      "id": "samsungce.robotCleanerMonitoringAutomation",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.robotCleanerMonitoringAutomation.json",
+      "sha256": "28c8084183aa587dc630283622846cc0e11491ceaf030a74b2b73488e017cbb7"
+    },
+    {
+      "id": "samsungce.robotCleanerMotorFilter",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.robotCleanerMotorFilter.json",
+      "sha256": "8916dc0fea9b4f1b4abf92a49882e043c18f64f9804a9d45fda740c58931dc8b"
+    },
+    {
+      "id": "samsungce.robotCleanerOperatingState",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.robotCleanerOperatingState.json",
+      "sha256": "ce1a6011a169af9abf18ed9f965cef57afb34424990a4d74236228f3cd6c766d"
+    },
+    {
+      "id": "samsungce.robotCleanerPatrol",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.robotCleanerPatrol.json",
+      "sha256": "0efbe88f15f76adbaf104d39f618c18e9e6b46d7a50224581e3e791af7f9a554"
+    },
+    {
+      "id": "samsungce.robotCleanerPetCleaningSchedule",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.robotCleanerPetCleaningSchedule.json",
+      "sha256": "dfb49d3013f4dcc5287575bf4967514d8881f6daead1e773661a5c81e751bba3"
+    },
+    {
+      "id": "samsungce.robotCleanerPetMonitor",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.robotCleanerPetMonitor.json",
+      "sha256": "712921b4f0a8980a202f5536d4c1bcc87232984c490fd8e8f1cd63d0948189f9"
+    },
+    {
+      "id": "samsungce.robotCleanerPetMonitorReport",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.robotCleanerPetMonitorReport.json",
+      "sha256": "358ad488e1027bc53ab58c526d3c891efd63ec3a83a12bb6031d197d863821ea"
+    },
+    {
+      "id": "samsungce.robotCleanerRelayCleaning",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.robotCleanerRelayCleaning.json",
+      "sha256": "6e524aa6776df4e32d25166e972f489ef7fb86492fd50e90fa3fe6a7f1abd447"
+    },
+    {
+      "id": "samsungce.robotCleanerReservation",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.robotCleanerReservation.json",
+      "sha256": "762d0cbd315ebc71cb40a6d6960bf966eb5301b7412856c062ea1881eaa8537f"
+    },
+    {
+      "id": "samsungce.robotCleanerSafetyPatrol",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.robotCleanerSafetyPatrol.json",
+      "sha256": "bd72ec7a383a8fb430508e1a4604bd87b060b6368a2746446dc448c481261c73"
+    },
+    {
+      "id": "samsungce.robotCleanerSystemSoundMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.robotCleanerSystemSoundMode.json",
+      "sha256": "04d8ffa5043f2c795607830b797c69531921d14bbc798118f196d12f705adb57"
+    },
+    {
+      "id": "samsungce.robotCleanerWaterSprayLevel",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.robotCleanerWaterSprayLevel.json",
+      "sha256": "8e57754cb84e8adda01aa34b8064034a9bc613d4bc2ea5c1bc51f35f3302c77f"
+    },
+    {
+      "id": "samsungce.robotCleanerWelcome",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.robotCleanerWelcome.json",
+      "sha256": "0f55e269cfc0ac92778e7857d779f1c1c65a3624d6c29b722634cf672d5c5844"
+    },
+    {
+      "id": "samsungce.runestoneHomeContext",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.runestoneHomeContext.json",
+      "sha256": "979d6d9f6c1dd6f1c76ae4d2f2c2072d41033773a2c9cdf68479129a384e040d"
+    },
+    {
+      "id": "samsungce.sabbathMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.sabbathMode.json",
+      "sha256": "11cda8bbd48c492b867e9f34f0ac9e1d47cdb9e917d627e594c1ccfda4caae1e"
+    },
+    {
+      "id": "samsungce.sacDisplayCondition",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.sacDisplayCondition.json",
+      "sha256": "e5dfbf1a406eb5eff5f118d0291d68712517bc21e8fa757eb5e7116c6ade6b8a"
+    },
+    {
+      "id": "samsungce.scaleSettings",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.scaleSettings.json",
+      "sha256": "8e710bfb1edd99286ac4c79aefff30822b6ce900d54b17e7262cdefca6e6930a"
+    },
+    {
+      "id": "samsungce.selfCheck",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.selfCheck.json",
+      "sha256": "6bfa266bc0826d0eb22e60a04e295b98c6248eeda299ca81b086e240aceecc15"
+    },
+    {
+      "id": "samsungce.sendContents",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.sendContents.json",
+      "sha256": "7cfd1d2b8c0777ea226b80098f37098db76e747d421d1ef780bc199bacff767e"
+    },
+    {
+      "id": "samsungce.sensingOnSuspendMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.sensingOnSuspendMode.json",
+      "sha256": "ebfc38b2c6bc975f5a3500c33479fdc9f4140a771fa3f0ac9f84d315833ce7d6"
+    },
+    {
+      "id": "samsungce.silentAction",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.silentAction.json",
+      "sha256": "d4b8ce7ecc730c0c5248dacb8d44831d2c7d7353655fe599c8bdc7737092c7ea"
+    },
+    {
+      "id": "samsungce.sleepDataInteroperation",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.sleepDataInteroperation.json",
+      "sha256": "b30018e7ea3f7890772ebffb10401a1b7566b92fe7d091cb2b916f72160108d0"
+    },
+    {
+      "id": "samsungce.softenerAutoReplenishment",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.softenerAutoReplenishment.json",
+      "sha256": "c7974f185a1a214a8600b7efd3b9d036ffb5d4f386a9dfe00f6d328a22c64816"
+    },
+    {
+      "id": "samsungce.softenerOrder",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.softenerOrder.json",
+      "sha256": "7951875a7da453c09fdd3e2256c122954a78fb24a1519f328e7146b7e265eb80"
+    },
+    {
+      "id": "samsungce.softenerState",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.softenerState.json",
+      "sha256": "f2a4aac7300ca5ff3562621c5c2683cc214f103a1c9bd4da0dd4bd016b18c93f"
+    },
+    {
+      "id": "samsungce.softwareUpdate",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.softwareUpdate.json",
+      "sha256": "d33f4debd82734bdb340fb66e92e3ce2e883bc26c095d93dccfaa7a881e4f907"
+    },
+    {
+      "id": "samsungce.softwareVersion",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.softwareVersion.json",
+      "sha256": "19e90d12fc61416be83e2d1798bb85618dc13edca421afdc946e2fca689d55f4"
+    },
+    {
+      "id": "samsungce.soundDetectionSensitivity",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.soundDetectionSensitivity.json",
+      "sha256": "e782ddfb467732f042e46b947dfceef5a3979edaf891ea905355e9e4df24b3c6"
+    },
+    {
+      "id": "samsungce.soundTheme",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.soundTheme.json",
+      "sha256": "76a4ab364506fa0cf5979c498b238e832c9d4aaf089f7fa99c474b82a7278199"
+    },
+    {
+      "id": "samsungce.statefulLamp",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.statefulLamp.json",
+      "sha256": "d2d56c5ebd0c4aa8c8788c54d64e4e61a36ed1a052281917572077da56c26086"
+    },
+    {
+      "id": "samsungce.steamClosetAutoCycleLink",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.steamClosetAutoCycleLink.json",
+      "sha256": "b054439cc7fa9a7eb44eb6ff8bb1f33040477e5bbd04e99c08a32517f8c0fc09"
+    },
+    {
+      "id": "samsungce.steamClosetCycle",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.steamClosetCycle.json",
+      "sha256": "999026814853f9bd3a6d82120e9f2a8a372b4a29160eaf3d2a2f0daa3ca1bc14"
+    },
+    {
+      "id": "samsungce.steamClosetCyclePreset",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.steamClosetCyclePreset.json",
+      "sha256": "3051ad86ffe9a7c779f4164617a2295fd5903ac8fb4c3332de77920b278a7caa"
+    },
+    {
+      "id": "samsungce.steamClosetDelayEnd",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.steamClosetDelayEnd.json",
+      "sha256": "3a103eb663c4221a94a8dd3a0e126a851992f3be062c7da5f0b2d2ca9098e407"
+    },
+    {
+      "id": "samsungce.steamClosetKeepFreshMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.steamClosetKeepFreshMode.json",
+      "sha256": "c2431d678fb61b408229f66f80e556aefbeb1d3c86df25cf61314410c528eaa6"
+    },
+    {
+      "id": "samsungce.steamClosetSanitizeMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.steamClosetSanitizeMode.json",
+      "sha256": "5d4892f99be4c19f7debe7d6af79845870cab13cd2228f116249054c829a619d"
+    },
+    {
+      "id": "samsungce.stickCleanerDustBag",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.stickCleanerDustBag.json",
+      "sha256": "499b8daace40fb6df781878d1bdf4ab8e43f1188319fe8142180d166e126cd3f"
+    },
+    {
+      "id": "samsungce.stickCleanerDustbinStatus",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.stickCleanerDustbinStatus.json",
+      "sha256": "610864fcfd875fc9d6bac1ab9fcbf750754a4ad3d767adb270472f29a59b016b"
+    },
+    {
+      "id": "samsungce.stickCleanerStatus",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.stickCleanerStatus.json",
+      "sha256": "686a5010318a098644bef4d8623c0efa385c0565080baeb30f5b2129308c6ec4"
+    },
+    {
+      "id": "samsungce.stickCleanerStickStatus",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.stickCleanerStickStatus.json",
+      "sha256": "7fbd2165662227a9ac537c2a015ad338c5da56e9bb90b0d98d11734e3cfb43db"
+    },
+    {
+      "id": "samsungce.surfaceResidualHeat",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.surfaceResidualHeat.json",
+      "sha256": "9c56bb59526b65223e435788e19e1a5b74806271a008cfd62ed82ac7dc5f8e73"
+    },
+    {
+      "id": "samsungce.switch",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.switch.json",
+      "sha256": "34d6f67618e287243f7c383e998a0d65dcd308e038996e767cb91701affad651"
+    },
+    {
+      "id": "samsungce.systemAirConditionerReservation",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.systemAirConditionerReservation.json",
+      "sha256": "815c461cfe5023f034ff5273e6cf6993d815550b00d843291788aea4666c3c12"
+    },
+    {
+      "id": "samsungce.temperatureSetting",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.temperatureSetting.json",
+      "sha256": "31222ae16085a16c96cb72df857148e33bc81be9e65f702877c1b53e495916f1"
+    },
+    {
+      "id": "samsungce.timeZone",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.timeZone.json",
+      "sha256": "cf368f37822a0580ec7aa2d1729a8c6e8c201f1407a69b7055b68ca6b6752e6b"
+    },
+    {
+      "id": "samsungce.toggleSwitch",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.toggleSwitch.json",
+      "sha256": "0a0b3c939d206ef869da23a46390b64e62a9aa90e1538395009e6fc7283d681b"
+    },
+    {
+      "id": "samsungce.unavailableCapabilities",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.unavailableCapabilities.json",
+      "sha256": "bd3dc26a0fdfe9eaf553f69ffb12b0dad46f876e6c1e2dde9788b17f89ae7abb"
+    },
+    {
+      "id": "samsungce.uvDeodorizing",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.uvDeodorizing.json",
+      "sha256": "40e17eca0e3fad9b429e70bbafc4a9d42fd8f33280e52629b4fd3d73ef9ad05c"
+    },
+    {
+      "id": "samsungce.viewInside",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.viewInside.json",
+      "sha256": "7288829e5c9fd66a6a16e4ac1849c5e4227fcde05d21ccf8a901834d09e16ca1"
+    },
+    {
+      "id": "samsungce.voiceStyle",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.voiceStyle.json",
+      "sha256": "c3d27b399e54a6dd42cf80c7ec8df77dc135365efff9da0ba218eb8da2248e06"
+    },
+    {
+      "id": "samsungce.washerBubbleSoak",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.washerBubbleSoak.json",
+      "sha256": "cd627fee518fb6d53e55eefbdecaec1a39cf17edaf88b76c7702608b11d6a7da"
+    },
+    {
+      "id": "samsungce.washerCycle",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.washerCycle.json",
+      "sha256": "104b6b6516d7251931eb4012aacd28adb8d475724ca57b2049b1c35430957025"
+    },
+    {
+      "id": "samsungce.washerCyclePreset",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.washerCyclePreset.json",
+      "sha256": "58aca37f574b05e1bc76f0048569554e40c3f46c76dab407eec104fa3fd676a4"
+    },
+    {
+      "id": "samsungce.washerDelayEnd",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.washerDelayEnd.json",
+      "sha256": "9b9b286ce454b3e7cfab0b77b03f397e2ed14d82033ec592e708600bddb6604f"
+    },
+    {
+      "id": "samsungce.washerFreezePrevent",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.washerFreezePrevent.json",
+      "sha256": "82f99f0fbfa86fa4be4aede5e85f4b3b3ccb6d659c47490b0ff464113b6039f6"
+    },
+    {
+      "id": "samsungce.washerLabelScanCyclePreset",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.washerLabelScanCyclePreset.json",
+      "sha256": "6dbe25b49a5ad6a63e4251b209b638e5844144be8cad5615d54a684889b35cd6"
+    },
+    {
+      "id": "samsungce.washerOperatingState",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.washerOperatingState.json",
+      "sha256": "c9960c455cd940be633ea109e7716f3636918dcd3ebf22276f8818d1f7d84c91"
+    },
+    {
+      "id": "samsungce.washerWashingTime",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.washerWashingTime.json",
+      "sha256": "cc8922a2de0d7ede1d855e84fdb4830fb88196bf4ed0cf59e8e6bf38fe630614"
+    },
+    {
+      "id": "samsungce.washerWaterLevel",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.washerWaterLevel.json",
+      "sha256": "e4993d0a0774b568cce22d95153de78dc8ee16768238f35ce17885e745e12d7a"
+    },
+    {
+      "id": "samsungce.washerWaterValve",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.washerWaterValve.json",
+      "sha256": "87ddf0c88e615f103af6ebdefbe941b6d3b963f921200e0e8a192ef9753bb3c9"
+    },
+    {
+      "id": "samsungce.waterConsumptionReport",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.waterConsumptionReport.json",
+      "sha256": "07538aef81bcd56a1d36b8e76bbad5ad8980153108a6e674db797ac6f3f0b4d6"
+    },
+    {
+      "id": "samsungce.waterDispenser",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.waterDispenser.json",
+      "sha256": "bb448d3a53360673fdfad86f8d944ba84561b8668f009016c49079479d2dbbd8"
+    },
+    {
+      "id": "samsungce.waterPurifierColdWaterLock",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.waterPurifierColdWaterLock.json",
+      "sha256": "8e99117259da572d8188efa2f2e50da27e0cbe924abf909443abd93a6a856b27"
+    },
+    {
+      "id": "samsungce.waterPurifierHotWaterLock",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.waterPurifierHotWaterLock.json",
+      "sha256": "c1ba00f8901cdef2804d5aea37eadacea349ddff3a74ec645d652ac28db75010"
+    },
+    {
+      "id": "samsungce.waterPurifierMedicationMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.waterPurifierMedicationMode.json",
+      "sha256": "453b2e009cad18b4b346d63bc73f5b671c019f59f0eb3a438660a73dd2dedc6b"
+    },
+    {
+      "id": "samsungce.waterPurifierOperatingState",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.waterPurifierOperatingState.json",
+      "sha256": "63497f38221dc1bcb4584c650731a3d4a5d2dce833086a1a429491d51d7c7f31"
+    },
+    {
+      "id": "samsungce.waterReservoir",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.waterReservoir.json",
+      "sha256": "8400a2f99ea9050e09af08443968a96fe2bedb8927973e11bfef919c6eac7d5f"
+    },
+    {
+      "id": "samsungce.waterSterilizationOperatingState",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.waterSterilizationOperatingState.json",
+      "sha256": "28f92d5b03a00a69c1905503157aa0c648db0d4c5793ff3135c17799b65599ef"
+    },
+    {
+      "id": "samsungce.waterSterilizationSchedule",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.waterSterilizationSchedule.json",
+      "sha256": "2c06b88b59b435c77c47cfb89d185fcbaedfb0be5a61653041cd4f4157e97064"
+    },
+    {
+      "id": "samsungce.weightMeasurement",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.weightMeasurement.json",
+      "sha256": "cdfba10b0db51d77f7dc28523b677760237b74708eb0e71405589fc592b5bdb7"
+    },
+    {
+      "id": "samsungce.weightMeasurementCalibration",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.weightMeasurementCalibration.json",
+      "sha256": "35430fee11a4d79df3b5f912bbe0927fc3f07cc2614b1ee01c75b7f52dcfe7ae"
+    },
+    {
+      "id": "samsungce.welcomeCooling",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.welcomeCooling.json",
+      "sha256": "d2cd48d5aff324e0692f3544f18fa89c4e1398b1348e4d94b6ccba1979fa291a"
+    },
+    {
+      "id": "samsungce.welcomeHumidity",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.welcomeHumidity.json",
+      "sha256": "efa3273cb471d277785e8eedbb859a24251c03883c71aeb82eb9d0838cc9f98b"
+    },
+    {
+      "id": "samsungce.welcomeMessage",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungce/samsungce.welcomeMessage.json",
+      "sha256": "d804aa6c89361be49736f391f4f54def589009d3a488f70a7b2314567165e9cc"
+    },
+    {
+      "id": "samsungce.wifiConnectionInfo",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.wifiConnectionInfo.json",
+      "sha256": "acebf912a04d16a84344c8752eacbea9dc397101653e97c4bdc6db9d9a1c91f4"
+    },
+    {
+      "id": "samsungce.wifiKitSubDevices",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungce/samsungce.wifiKitSubDevices.json",
+      "sha256": "81dd42947cd9b7f08c93fb798e897ce4dba00893241bfd555ac11515d11f8109"
+    },
+    {
+      "id": "samsungim.announcement",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungim/samsungim.announcement.json",
+      "sha256": "90a1ef1598fee215d553fa75ad2eae28a7060464c4565156d93724e27ec9a2c6"
+    },
+    {
+      "id": "samsungim.bixbyContent",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungim/samsungim.bixbyContent.json",
+      "sha256": "6b6227bcea8484a932ca09fdde42ee1d18a23a15424e1ccebd445744fd7884eb"
+    },
+    {
+      "id": "samsungim.chargerFirmware",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungim/samsungim.chargerFirmware.json",
+      "sha256": "13bff384457775d47933ff1488360d3f1d2fa03c0ef671c2fc0d5eec4aaf59a6"
+    },
+    {
+      "id": "samsungim.chargingStatus",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungim/samsungim.chargingStatus.json",
+      "sha256": "7eb8a0d516b9e86d7988d8d49301203fa504b6caa06467b8f6a34145d04a1cad"
+    },
+    {
+      "id": "samsungim.devicestatus",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungim/samsungim.devicestatus.json",
+      "sha256": "1f03159a60f756c0d59292237b7d9d4ebb83b2e44e0eea3a94b9557d2660539d"
+    },
+    {
+      "id": "samsungim.findNode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungim/samsungim.findNode.json",
+      "sha256": "1ec402b9da8c6aca62ff284511bf2273a1e9d758f8081d70363f40fafcba527f"
+    },
+    {
+      "id": "samsungim.findNodeGeolocation",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungim/samsungim.findNodeGeolocation.json",
+      "sha256": "d145f7e5a35651e7df565ec9e9cc6de63a47617a195873df395e16a29aee0e51"
+    },
+    {
+      "id": "samsungim.firmwareAutoUpdate",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungim/samsungim.firmwareAutoUpdate.json",
+      "sha256": "ce4a47dba878f8daffb8e392a6e41234248e9f116abb2f47ba2521a6cd44e444"
+    },
+    {
+      "id": "samsungim.firmwareServer",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungim/samsungim.firmwareServer.json",
+      "sha256": "e2b3bd885b4c93451a3ea0afb5df0a2dfc762e826b3519a117bd44167bf1b08a"
+    },
+    {
+      "id": "samsungim.fixedFindNode",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungim/samsungim.fixedFindNode.json",
+      "sha256": "daf2eb891bb0c3422eaca6d9d3b8e21327c5f55f1245eec9df6819b28bb22a97"
+    },
+    {
+      "id": "samsungim.hubOnboarding",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungim/samsungim.hubOnboarding.json",
+      "sha256": "fcd02351a5ffe42abf542c165a17eac40d723f98d20d401c2bcc8d7ee93a1c1a"
+    },
+    {
+      "id": "samsungim.hueSyncMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungim/samsungim.hueSyncMode.json",
+      "sha256": "75ac90b75bfe1bd89e02f6e5a237baa4d0827a3fc9689a17e61662be5f8ed78d"
+    },
+    {
+      "id": "samsungim.ledNotification",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungim/samsungim.ledNotification.json",
+      "sha256": "d5db9b597c8c11c69ff7cbd97ac367b8738693a7e6f8855946735e4b9e511e14"
+    },
+    {
+      "id": "samsungim.nearbyDetection",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungim/samsungim.nearbyDetection.json",
+      "sha256": "08ed1b86b4333a9042957e17403f1cf010e607ab9c5f1ae66966d193600b9561"
+    },
+    {
+      "id": "samsungim.networkAudioGroupInfo",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungim/samsungim.networkAudioGroupInfo.json",
+      "sha256": "61acb86fb6543b2d1c7734ac88c6f751b20cba44731ed586dcad0ea6d02cb5ba"
+    },
+    {
+      "id": "samsungim.networkAudioMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungim/samsungim.networkAudioMode.json",
+      "sha256": "c06622bbb5dde8ae227c7676fde5d7737818b5ab5cf22734048c039fc51741f3"
+    },
+    {
+      "id": "samsungim.networkAudioTrackData",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungim/samsungim.networkAudioTrackData.json",
+      "sha256": "fe2516a50048b68efa52372c3a5af5d9492db58bd883a4bf4671f07798baf378"
+    },
+    {
+      "id": "samsungim.requestInvitation",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungim/samsungim.requestInvitation.json",
+      "sha256": "32c1ae0f607c502470865729fdc3810de69aa32cf7bbc9d988371be220d1563d"
+    },
+    {
+      "id": "samsungim.ringMobile",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungim/samsungim.ringMobile.json",
+      "sha256": "b493a030b2e1f8def7cf926db12be106ceabed77a81eb461b02e0c12d08e5aac"
+    },
+    {
+      "id": "samsungim.samsungaccount",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungim/samsungim.samsungaccount.json",
+      "sha256": "95fed767021a9f2ef09679ab99e49b4b37a397c62f5ea5413a24f8473e70e036"
+    },
+    {
+      "id": "samsungim.selfTest",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungim/samsungim.selfTest.json",
+      "sha256": "65c6a0989d1849eb48a48b3c351057df70d65d52e74497ec60c08e0c40083d4b"
+    },
+    {
+      "id": "samsungim.sthubeui",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungim/samsungim.sthubeui.json",
+      "sha256": "be715b47c3e3f7ae7d0db1ebb240dd2bb5e54dcb7ebc7ee95af5a5264a31517b"
+    },
+    {
+      "id": "samsungim.wifi",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungim/samsungim.wifi.json",
+      "sha256": "ebb41f7ea081055385ef472b7b1663ff3b22a218cdb277970c3e3d09a49b7396"
+    },
+    {
+      "id": "samsungvd.aiAction",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungvd/samsungvd.aiAction.json",
+      "sha256": "bc29779338bc383c082363cc134023ae490a6c4d2eef346cd36e6a84834bcb62"
+    },
+    {
+      "id": "samsungvd.ambient",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungvd/samsungvd.ambient.json",
+      "sha256": "6706060b5ae7ce431ce94597d8a2a3f10300730bb7664485c50811d88f746450"
+    },
+    {
+      "id": "samsungvd.ambient18",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungvd/samsungvd.ambient18.json",
+      "sha256": "dfa4de0edd6f3ec611d49d4fd90c24793a2b94755a4dc20d30037a6f428a2f70"
+    },
+    {
+      "id": "samsungvd.ambientContent",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungvd/samsungvd.ambientContent.json",
+      "sha256": "f22c5377552eabdecbfabc74707bd0978d57c6d80378a8b962a7b00136c9ff50"
+    },
+    {
+      "id": "samsungvd.art",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungvd/samsungvd.art.json",
+      "sha256": "6c1614ed8f3068a657b72b6fba8b591ef9f7425d2da06180967f87ab905675aa"
+    },
+    {
+      "id": "samsungvd.audioGroupInfo",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungvd/samsungvd.audioGroupInfo.json",
+      "sha256": "c7c7859cd11b12dcfd9c452dfe6ecb00274c84007f7ec700e776f87f66f438e7"
+    },
+    {
+      "id": "samsungvd.audioInputSource",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungvd/samsungvd.audioInputSource.json",
+      "sha256": "928a1f0c4d8583de3677a5dafd5ea9381fae65bb165e11fd87cec7ca05c4ea8d"
+    },
+    {
+      "id": "samsungvd.audioSoundMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungvd/samsungvd.audioSoundMode.json",
+      "sha256": "bf6c1a944823eebb25e58133d078bad838be2501f1e944cf7903e76b1707fff5"
+    },
+    {
+      "id": "samsungvd.deviceCategory",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungvd/samsungvd.deviceCategory.json",
+      "sha256": "3b5850b467182f409e26aee47a8d80b2e647d6dd5f2ae684a51a9c9b96f865c3"
+    },
+    {
+      "id": "samsungvd.firmwareVersion",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungvd/samsungvd.firmwareVersion.json",
+      "sha256": "6c67e343251fe8c6773ce448ab0f0e7e5ff81bb85e2f3e51d2173283c06686ce"
+    },
+    {
+      "id": "samsungvd.groupInfo",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungvd/samsungvd.groupInfo.json",
+      "sha256": "8ea6394866fccc21221927605a9069157d213bb029380a84716200b3ea6259c7"
+    },
+    {
+      "id": "samsungvd.homeApp",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungvd/samsungvd.homeApp.json",
+      "sha256": "be0359b2c4f5c04ea2c25d8c718388bae0b083bc21bbf197729677ce44a7532e"
+    },
+    {
+      "id": "samsungvd.launchService",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungvd/samsungvd.launchService.json",
+      "sha256": "33ec5e132edb0cd29ad8c2191e1fa44837daf26e2e6099da275b97dc5a3a40c6"
+    },
+    {
+      "id": "samsungvd.lightControl",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungvd/samsungvd.lightControl.json",
+      "sha256": "4d8125689a89ac8d34c4d4ca4efab3d3fd760b902940d0ae1bc3da046aa1ef0b"
+    },
+    {
+      "id": "samsungvd.mediaInputSource",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungvd/samsungvd.mediaInputSource.json",
+      "sha256": "c96bb4d5b32431c5bf2371ea6d52ea71a6ae49e8699dadb79674df6f781d24a3"
+    },
+    {
+      "id": "samsungvd.multiview",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungvd/samsungvd.multiview.json",
+      "sha256": "2b57839be078ba67058d4922252d645e5647109410ad68d1a674611d6abbba7a"
+    },
+    {
+      "id": "samsungvd.pictureMode",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungvd/samsungvd.pictureMode.json",
+      "sha256": "23002700bc323280ed516e59eb44f3127d2ba6c04d7cdf1642b5c00771deac7a"
+    },
+    {
+      "id": "samsungvd.refresh",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungvd/samsungvd.refresh.json",
+      "sha256": "5dcd5b20bc5d2cbff6e03bb4660ca1f06fa2b008b1a62e6fa14510db6400d3c0"
+    },
+    {
+      "id": "samsungvd.remoteControl",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungvd/samsungvd.remoteControl.json",
+      "sha256": "ff3cb988b5e6b03e7262a81a61172fbcc256838bf6cb167e5d4e5da972b15376"
+    },
+    {
+      "id": "samsungvd.soundDetection",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungvd/samsungvd.soundDetection.json",
+      "sha256": "524d1ccf946ee4734cf54c90c318734be034f9c1229bb63fc91a73f06133e0ea"
+    },
+    {
+      "id": "samsungvd.soundFrom",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungvd/samsungvd.soundFrom.json",
+      "sha256": "fbdc10532e4d15be6ccbe82d9f14d649ab6abff468fc2120e607c7b14c2558e7"
+    },
+    {
+      "id": "samsungvd.soundMode",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungvd/samsungvd.soundMode.json",
+      "sha256": "9ff8f7eeab9570784bb2861d50304075b50ef7144485c9134c0ea22ecf924826"
+    },
+    {
+      "id": "samsungvd.supportsFeatures",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungvd/samsungvd.supportsFeatures.json",
+      "sha256": "d04efd3055d9634c9d9a17a8a85f7d339e64f8329ae6d930c915300ef279a0ec"
+    },
+    {
+      "id": "samsungvd.supportsPowerOnByOcf",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungvd/samsungvd.supportsPowerOnByOcf.json",
+      "sha256": "507ff09def8b4f9ca998dd125bd5eee7437e80d09f3606e970b720930abb2d66"
+    },
+    {
+      "id": "samsungvd.thingStatus",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/samsungvd/samsungvd.thingStatus.json",
+      "sha256": "3792dfa830dace41bef51ba2ffdfd421facf39ea9e6e61703e99a75a2bb1d332"
+    },
+    {
+      "id": "samsungvd.tvChannel",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/samsungvd/samsungvd.tvChannel.json",
+      "sha256": "b455d2b65c161c0fdf264223629ac010981335ccafa1e8b8b5b9002d25a8c83a"
+    },
+    {
+      "id": "sec.appliedHubGroupMemberState",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/sec/sec.appliedHubGroupMemberState.json",
+      "sha256": "5dc2fe2eb2bee1ffdda47ca545c302206a377ab4d4ddfb6693537c82b3595163"
+    },
+    {
+      "id": "sec.calmConnectionCare",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/sec/sec.calmConnectionCare.json",
+      "sha256": "7078e34f442a180adb001a94361104449c00b1f2860a7acbf02b603aabf8896c"
+    },
+    {
+      "id": "sec.deviceConnectionState",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/sec/sec.deviceConnectionState.json",
+      "sha256": "096373c027d2d3e87def77bdb94e78e53d4bb8e15baa1bc70f79c7ec684ce288"
+    },
+    {
+      "id": "sec.diagnosticsInformation",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/sec/sec.diagnosticsInformation.json",
+      "sha256": "6f95d66688f2e4eb2486e92325d82162db9df442c015abb9d4398c97923e64af"
+    },
+    {
+      "id": "sec.networkConfiguration",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/sec/sec.networkConfiguration.json",
+      "sha256": "174da9a5b48951a0c011b7ed054a6bfe1543b7a668aced01d1b6fed10f29c770"
+    },
+    {
+      "id": "sec.smartthingsHub",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/sec/sec.smartthingsHub.json",
+      "sha256": "2d29f49568e0b7c2dbafc4759697f1eefadacc290a8137be8434bf75d14738ab"
+    },
+    {
+      "id": "sec.wifiConfiguration",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/sec/sec.wifiConfiguration.json",
+      "sha256": "3b8bad070adbac30436e6b541c61f75fd96109b945b1666c7367a69fc775fddc"
+    },
+    {
+      "id": "signalahead13665.applianceoperationstatesv2",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/signalahead13665/signalahead13665.applianceoperationstatesv2.json",
+      "sha256": "0f45d465e705c8998ea2ed0582cdb9b25e2bf48fa5b0df0801ae790b6aa95881"
+    },
+    {
+      "id": "signalahead13665.coffeemakerprogramsv2",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/signalahead13665/signalahead13665.coffeemakerprogramsv2.json",
+      "sha256": "336f74a52f71eb72861deb102589644fe68277012a71a1e4e2e35a8214efc907"
+    },
+    {
+      "id": "signalahead13665.dishwasherprogramsv2",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/signalahead13665/signalahead13665.dishwasherprogramsv2.json",
+      "sha256": "70906feec383167d4a41afacbd5d141e214d00cb9f647e2e12e5fe854ad018f2"
+    },
+    {
+      "id": "signalahead13665.dryerprogramsv2",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/signalahead13665/signalahead13665.dryerprogramsv2.json",
+      "sha256": "c302a6b87129c7627924b22041a21919fa6bb092cd227494a4f0e40a6824033b"
+    },
+    {
+      "id": "signalahead13665.ovenprogramsv2",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/signalahead13665/signalahead13665.ovenprogramsv2.json",
+      "sha256": "739bc2439417f990bd4f72ddf2dc980b2f355457533fef8a9f6d814f467feadd"
+    },
+    {
+      "id": "signalahead13665.pauseresumev2",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/signalahead13665/signalahead13665.pauseresumev2.json",
+      "sha256": "4eb08212dd1efdf08cc6e6b562dd680531c3355f8d062c8c9916fe2f52dd35aa"
+    },
+    {
+      "id": "signalahead13665.programdurationv2",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/signalahead13665/signalahead13665.programdurationv2.json",
+      "sha256": "4a325bb7a326b43cbb781d3d6a7216506f6a4761509f89ce3caf4f6627d47820"
+    },
+    {
+      "id": "signalahead13665.startstopprogramv2",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/signalahead13665/signalahead13665.startstopprogramv2.json",
+      "sha256": "c50723f474b186c1823ef9cc30e71e604e7dd9f186e29fb39f56a60cfe6920fc"
+    },
+    {
+      "id": "signalahead13665.washerprogramsv2",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/signalahead13665/signalahead13665.washerprogramsv2.json",
+      "sha256": "bbec0d4c6c1daf665c3dfee387541619ff58120873a36af5d4580fd700d85dba"
+    },
+    {
+      "id": "stse.cubeAction",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/stse/stse.cubeAction.json",
+      "sha256": "ba012e8d6dc9ccaa4ed8d6279b9bf8bbfb793fe76a11a5b7a38ac2e8ce8b54a5"
+    },
+    {
+      "id": "stse.cubeFace",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/stse/stse.cubeFace.json",
+      "sha256": "4c47ce351fa75b061c80f046be64d43d5ee88e30c12605f2e3f0338da9735c24"
+    },
+    {
+      "id": "stse.deviceMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/stse/stse.deviceMode.json",
+      "sha256": "f73783fc09eabc991a45f798f32fd91805fd7e7e7cec08cecb8a4fe7f61439e1"
+    },
+    {
+      "id": "stse.invisibleCapabilities",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/stse/stse.invisibleCapabilities.json",
+      "sha256": "835b14a371b56aeb1adc7243a794ddab0975b66b2eb0d5e4e599c7882da4ef8e"
+    },
+    {
+      "id": "stsolutions.demandResponseMode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/stsolutions/stsolutions.demandResponseMode.json",
+      "sha256": "ffe76b166dfd55b7a98308315fdaa6f2bebb24c39fb1792ee2b4878e1be13b63"
+    },
+    {
+      "id": "stsolutions.demandResponseStatus",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/stsolutions/stsolutions.demandResponseStatus.json",
+      "sha256": "c8c1ab2b0694318c768de3fb4b8bb136a0b10518bda7b6ebaa8071778302b24f"
+    },
+    {
+      "id": "stsolutions.message",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/stsolutions/stsolutions.message.json",
+      "sha256": "ee967c0cffcef0716b77309313dd23c644db4cc2fcd2df664ffd90ed70f88a41"
+    },
+    {
+      "id": "stus.softwareGeneration",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/stus/stus.softwareGeneration.json",
+      "sha256": "c608c06898f252ff03a4cce93c986ce6d3850afcb7ef578da27a67e02f075d2e"
+    },
+    {
+      "id": "synthetic.lightingEffectCircadian",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/synthetic/synthetic.lightingEffectCircadian.json",
+      "sha256": "839da6e041560fd4d3171ce75c0a7c6c35249d416acb4eebd634b0ea4796a57c"
+    },
+    {
+      "id": "synthetic.lightingEffectFade",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/synthetic/synthetic.lightingEffectFade.json",
+      "sha256": "f51d20bd91318d9e6d6242553fc447f8a214715cb47a6bc629da906738d0f902"
+    },
+    {
+      "id": "tag.e2eEncryption",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/tag/tag.e2eEncryption.json",
+      "sha256": "a851ab956beeba16af971cdb8539b6794718bc0cba5ce70b47497c0c354da156"
+    },
+    {
+      "id": "tag.factoryReset",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/tag/tag.factoryReset.json",
+      "sha256": "1e43f247ad40ae2f745a6c1c72619cc27c194313e9160a0d44eda6759aa4b726"
+    },
+    {
+      "id": "tag.searchingStatus",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/tag/tag.searchingStatus.json",
+      "sha256": "c1a66c7f3e8a9a0c104db3f8da6b39b8272fc6dbb5b8c7af1dcb2cc5d0423fab"
+    },
+    {
+      "id": "tag.tagButton",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/tag/tag.tagButton.json",
+      "sha256": "1380494fdad5168a38efd9747ed82eeb1a8161f4cf344f95c8e606e4c8eb0445"
+    },
+    {
+      "id": "tag.tagStatus",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/tag/tag.tagStatus.json",
+      "sha256": "cdc1f87922cb94c567df4d786e461d314dd3f812211e0f1ae4ceeae3ccaae538"
+    },
+    {
+      "id": "tag.updatedInfo",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/tag/tag.updatedInfo.json",
+      "sha256": "a7600ea15d58e8c476a5ad1ead7e086c0cbfcd97e1bc8765ebe13500188431bc"
+    },
+    {
+      "id": "tag.uwbActivation",
+      "version": 1,
+      "status": "existing",
+      "source_path": "json/tag/tag.uwbActivation.json",
+      "sha256": "64d9cf6b4acc4bbee10221c94da3ec0363a1710b273c5e35b3aabd9131994b8d"
+    },
+    {
+      "id": "valleyboard16460.debug",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/valleyboard16460/valleyboard16460.debug.json",
+      "sha256": "04ab25aed46559f260af932dfb84ad3791057244b113cfb0b0038173d54d558d"
+    },
+    {
+      "id": "valleyboard16460.httprequestpath",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/valleyboard16460/valleyboard16460.httprequestpath.json",
+      "sha256": "ba2c103a77afb49435eca181cd54b8f82f30b0cd1fe451b2409b6306ab37dc43"
+    },
+    {
+      "id": "valleyboard16460.info",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/valleyboard16460/valleyboard16460.info.json",
+      "sha256": "0d8a29c801604c4fae6e15427a2630832b7ae3ff524031ad8cdd6dc68b9a3d6d"
+    },
+    {
+      "id": "watchdigit58804.actualfanspeed",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/watchdigit58804/watchdigit58804.actualfanspeed.json",
+      "sha256": "d07fca5a6240f956483142ebce7c5d4688ca95f591a9d7c10f17df2ed2ae7e67"
+    },
+    {
+      "id": "watchdigit58804.automode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/watchdigit58804/watchdigit58804.automode.json",
+      "sha256": "d7a62dab46c972033a5ec13f5aef39fab7e63fa7d13a12fccde70921d34a3384"
+    },
+    {
+      "id": "watchdigit58804.errorstring",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/watchdigit58804/watchdigit58804.errorstring.json",
+      "sha256": "53240fe2155170b794d5d5970e494de093f5dde42f8b7a870239b461218d5449"
+    },
+    {
+      "id": "watchdigit58804.filterchangeneeded",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/watchdigit58804/watchdigit58804.filterchangeneeded.json",
+      "sha256": "2fa81acca75ba6d8cf9bf0fb9ab955aded8c8e21127be1cafa0f9f775824f1fb"
+    },
+    {
+      "id": "watchdigit58804.outdoorunitdefrosting",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/watchdigit58804/watchdigit58804.outdoorunitdefrosting.json",
+      "sha256": "6f9e2e7cc0c4ef8b6071eb28c7148ca27ad44a843252f944409964128694f809"
+    },
+    {
+      "id": "watchdigit58804.standbymode",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/watchdigit58804/watchdigit58804.standbymode.json",
+      "sha256": "fa3557ab7b5efb21445f292b41b3b58c61871de266225e447724f3e17b8c4946"
+    },
+    {
+      "id": "watchdigit58804.systempreheating",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/watchdigit58804/watchdigit58804.systempreheating.json",
+      "sha256": "83ce46e8198122baf441ba20df317b665c9442ca8ce6b5e3e9664008738fecc3"
+    },
+    {
+      "id": "watchdigit58804.thermostatfansetting",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/watchdigit58804/watchdigit58804.thermostatfansetting.json",
+      "sha256": "178da5c41baa3bfe85c9fa7ae61cef7b2d37be87784fd9f2ff9723fba97c5379"
+    },
+    {
+      "id": "watchforge35799.averagePower",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/watchforge35799/watchforge35799.averagePower.json",
+      "sha256": "268bd124d21451b61e47051d22a8bb11decebf7aa96673f869445639d98c4f6e"
+    },
+    {
+      "id": "watchforge35799.dailyCost",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/watchforge35799/watchforge35799.dailyCost.json",
+      "sha256": "587ba8e601f834a6e3f491acb22e06d182527383ec61a28f4f38b16582620197"
+    },
+    {
+      "id": "watchforge35799.dailyEnergy",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/watchforge35799/watchforge35799.dailyEnergy.json",
+      "sha256": "9160af710d004b1bfe76cd1d6741e58de756abe803811b7f83e7486190d7f6e8"
+    },
+    {
+      "id": "watchforge35799.eyedroLicense",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/watchforge35799/watchforge35799.eyedroLicense.json",
+      "sha256": "bfe47d4481a5bfd01e3d9482b2494d96ccb8cf77b024a4ed68daad375f62a8a2"
+    },
+    {
+      "id": "watchforge35799.manual",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/watchforge35799/watchforge35799.manual.json",
+      "sha256": "80255fb2369746bfa59e746776d54c0ba6aee8fb364684b3ea249ea904d29e13"
+    },
+    {
+      "id": "watchforge35799.monthlyCost",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/watchforge35799/watchforge35799.monthlyCost.json",
+      "sha256": "43527826a1901bffa297d2ee6db791a0d3ffef3513f73bbd954269dca18d2cf7"
+    },
+    {
+      "id": "watchforge35799.monthlyEnergy",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/watchforge35799/watchforge35799.monthlyEnergy.json",
+      "sha256": "60b7cd0994d896ed809afcd955dceaef5ef4ab7393d5a638b49142801da9d131"
+    },
+    {
+      "id": "watchforge35799.refreshRate",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/watchforge35799/watchforge35799.refreshRate.json",
+      "sha256": "2931423b206edef34ea40d06c3bb2bcffbff0ac04fc0a52dc0339f93003031a4"
+    },
+    {
+      "id": "watchpanel55613.lccthermostat",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/watchpanel55613/watchpanel55613.lccthermostat.json",
+      "sha256": "0d3cdf69f23bddd83a77e6af9d078e802235834a914a71fb42ffb5d1b721333a"
+    },
+    {
+      "id": "watchpanel55613.tccthermostat",
+      "version": 1,
+      "status": "imported",
+      "source_path": "json/watchpanel55613/watchpanel55613.tccthermostat.json",
+      "sha256": "f7a9df7a381ccc2e85d869f41f79c58a4a4e3690f0b5f6c8d2a14c054a7d89f6"
+    }
+  ]
+}

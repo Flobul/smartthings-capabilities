@@ -1,0 +1,21 @@
+{
+  "id": "samsungce.cleanStationStickStatus",
+  "version": 1,
+  "status": "proposed",
+  "name": "Clean Station Stick Status",
+  "ephemeral": false,
+  "attributes": {
+    "status": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "value": { "type": "string", "enum": ["attached", "detached"] }
+        },
+        "additionalProperties": false,
+        "required": ["value"]
+      },
+      "enumCommands": []
+    }
+  },
+  "commands": {}
+}

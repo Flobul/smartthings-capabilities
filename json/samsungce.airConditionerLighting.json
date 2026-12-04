@@ -1,0 +1,86 @@
+{
+  "id": "samsungce.airConditionerLighting",
+  "version": 1,
+  "status": "proposed",
+  "name": "Air Conditioner Lighting",
+  "ephemeral": false,
+  "attributes": {
+    "supportedLightingLevels": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "on",
+                "dim",
+                "bright",
+                "off",
+                "smart",
+                "high",
+                "medium",
+                "low"
+              ]
+            }
+          }
+        },
+        "additionalProperties": false,
+        "required": ["value"]
+      },
+      "enumCommands": []
+    },
+    "lighting": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "enum": [
+              "on",
+              "dim",
+              "bright",
+              "off",
+              "smart",
+              "high",
+              "medium",
+              "low"
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "required": ["value"]
+      },
+      "setter": "setLightingLevel",
+      "enumCommands": []
+    }
+  },
+  "commands": {
+    "setLightingLevel": {
+      "name": "setLightingLevel",
+      "arguments": [
+        {
+          "name": "lightingLevel",
+          "optional": false,
+          "schema": {
+            "type": "string",
+            "enum": [
+              "on",
+              "dim",
+              "bright",
+              "off",
+              "smart",
+              "high",
+              "medium",
+              "low"
+            ]
+          }
+        }
+      ],
+      "sensitive": false
+    },
+    "off": { "name": "off", "arguments": [], "sensitive": false },
+    "on": { "name": "on", "arguments": [], "sensitive": false }
+  }
+}
