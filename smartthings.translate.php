@@ -125,7 +125,8 @@ class smartthings_translate
                 "highTemperature"       => __("Température haute", __FILE__),
                 "attemptsExceeded"      => __("Nombre de tentatives dépassées", __FILE__),
                 "physicalImpact"        => __("Impact physique", __FILE__),
-                "failedOpeningAttempt"  => __("Impossible de déverrouiller.", __FILE__)
+                "failedOpeningAttempt"  => __("Impossible de déverrouiller.", __FILE__),
+                "forcedUser" => __("Déverrouillage sous contrainte détecté", __FILE__)
             ],
             "alarmSensorState" => [
                 "off"        => __("Éteint", __FILE__),
@@ -306,7 +307,9 @@ class smartthings_translate
                 "map"             => __("Cartographie", __FILE__),
                 "pet"             => __("Animal", __FILE__),
                 "uncleanedObject" => __("Objet non nettoyé", __FILE__),
-                "patternMap"      => __("patternMap", __FILE__)
+                "patternMap"      => __("patternMap", __FILE__),
+                "cancel" => __("Annuler", __FILE__),
+                "updateMap" => __("Mettre à jour la carte", __FILE__)
             ],
             "cleaningStep" => [
                 "oneStepCleaning" => __("Nettoyage", __FILE__),
@@ -1054,7 +1057,8 @@ class smartthings_translate
                 "none"              => __("Aucun", __FILE__),
                 "relocalFailed"     => __("Erreur de localisation", __FILE__),
                 "supplyingWater"    => __("Approvisionnement en eau", __FILE__),
-                "washingMop"        => __("Lavage de la serpillière", __FILE__)
+                "washingMop"        => __("Lavage de la serpillière", __FILE__),
+                "completeVacuuming" => __("Aspiration terminée", __FILE__)
             ],
             "humidifierMode" => [
                 "auto"   => __("Automatique", __FILE__),
@@ -1459,7 +1463,12 @@ class smartthings_translate
                 "waterTankEmpty"                 => __("Réservoir d'eau vide", __FILE__),
                 "waterTankMissing"               => __("Réservoir d'eau manquant", __FILE__),
                 "waterTankLidOpen"               => __("Couvercle du réservoir d'eau ouvert", __FILE__),
-                "welcoming"                      => __("Bienvenue", __FILE__)
+                "welcoming"                      => __("Bienvenue", __FILE__),
+                "standby" => __("En veille", __FILE__),
+                "creatingMap" => __("Création de la carte", __FILE__),
+                "mopWashingStopped" => __("Lavage des serpillières arrêté", __FILE__),
+                "mopWashingStoppedWithoutDrying" => __("Lavage des serpillières arrêté sans séchage", __FILE__),
+                "mopWashingResumed" => __("Lavage des serpillières repris", __FILE__)
             ],
             "operationMode" => [
                 "normal"       => __("Normal", __FILE__),
@@ -3022,7 +3031,47 @@ class smartthings_translate
             "wirelessOperatingMode" => [
                 "whenNeeded" => __("Si nécessaire", __FILE__),
                 "alwaysOn"   => __("Toujours activé", __FILE__)
-            ]
+            ],
+            "lockOperatingMode" => [
+                "normal" => __("Normal", __FILE__),
+                "vacation" => __("Vacances", __FILE__),
+                "privacy" => __("Confidentialité", __FILE__),
+                "noRemoteLockUnlock" => __("Sans verrouillage ni déverrouillage à distance", __FILE__),
+                "passage" => __("Passage", __FILE__),
+                "securityLockedOut" => __("Blocage de sécurité", __FILE__)
+            ],
+            "approachDirection" => [
+                "front" => __("Avant", __FILE__),
+                "frontLeft" => __("Avant et gauche", __FILE__),
+                "frontRight" => __("Avant et droite", __FILE__),
+                "frontLeftRight" => __("Avant, gauche et droite", __FILE__)
+            ],
+            "unlockMode" => [
+                "approach" => __("Déverrouillage à l’approche", __FILE__),
+                "arrival" => __("Déverrouillage à l’arrivée", __FILE__),
+                "interaction" => __("Déverrouillage lors d’une interaction", __FILE__)
+            ],
+            "pantryType" => [
+                "singlePantry" => __("Compartiment unique", __FILE__),
+                "kimchiRipeZone" => __("Zone de maturation du kimchi", __FILE__),
+                "oldPantry" => __("Ancien compartiment", __FILE__)
+            ],
+            "extraCleaningInfo" => [
+                "none" => __("Aucun", __FILE__),
+                "stain" => __("Tache", __FILE__),
+                "liquid" => __("Liquide", __FILE__)
+            ],
+            "avoidanceCleaningInfo" => [
+                "none" => __("Aucun", __FILE__),
+                "avoidance" => __("Évitement", __FILE__),
+                "following" => __("Suivi", __FILE__)
+            ],
+            "flexChargingPlan" => [
+                "avoidPeak" => __("Éviter les heures de pointe", __FILE__),
+                "onlyOffPeak" => __("Uniquement en heures creuses", __FILE__),
+                "carbonReducing" => __("Réduction des émissions de carbone", __FILE__),
+                "none" => __("Aucun", __FILE__)
+            ],
         ];
 
         $this->cmdName = [
@@ -4496,7 +4545,10 @@ class smartthings_translate
                 "nightVision"         => __("Vision nocturne", __FILE__),
                 "supportedAttributes" => __("Attributs de vision nocturne pris en charge", __FILE__),
                 "setIllumination"     => __("Régler l'éclairage", __FILE__),
-                "setNightVision"      => __("Régler la vision nocturne", __FILE__)
+                "setNightVision"      => __("Régler la vision nocturne", __FILE__),
+                "nightVisionMode" => __("Mode de vision nocturne", __FILE__),
+                "setNightVisionModeColor" => __("Activer la vision nocturne en couleur", __FILE__),
+                "setNightVisionModeBlackAndWhite" => __("Activer la vision nocturne en noir et blanc", __FILE__)
             ],
             "nitrogenDioxideHealthConcern" => [
                 "nitrogenDioxideHealthConcern"   => __("Niveau de dioxyde d'azote", __FILE__),
@@ -4669,7 +4721,8 @@ class smartthings_translate
                 "supportedRadonValues" => __("Valeurs de radon prises en charge", __FILE__)
             ],
             "radonMeasurement" => [
-                "radonLevel" => __("Radon", __FILE__)
+                "radonLevel" => __("Radon", __FILE__),
+                "radonLevelRange" => __("Plage du niveau de radon", __FILE__)
             ],
             "rapidCooling" => [
                 "rapidCooling"       => __("Refroidissement rapide 1", __FILE__),
@@ -4736,7 +4789,15 @@ class smartthings_translate
             ],
             "samsungce.robotCleanerOperatingState" => [
                 "supportedOperatingState"      => __("États de fonctionnement pris en charge", __FILE__),
-                "operatingState"               => __("État de fonctionnement", __FILE__)
+                "operatingState"               => __("État de fonctionnement", __FILE__),
+                "powerSavingReason" => __("Motif d’économie d’énergie", __FILE__),
+                "wheelsLiftedUp" => __("Roues soulevées", __FILE__),
+                "supportedOptionalFeatures" => __("Fonctionnalités optionnelles prises en charge", __FILE__),
+                "showLiveMapOnSuspend" => __("Afficher la carte en direct pendant la suspension", __FILE__),
+                "batteryOverheating" => __("Surchauffe de la batterie", __FILE__),
+                "flexChargingPlan" => __("Plan de recharge flexible", __FILE__),
+                "redrawMap" => __("Redessiner la carte", __FILE__),
+                "drawMap" => __("Dessiner la carte", __FILE__)
             ],
             "rainSensor" => [
                 "rain" => __("Capteur de pluie", __FILE__)
@@ -4929,7 +4990,8 @@ class smartthings_translate
                 "events" => __("Événements pour les états d'erreur et d'alarme", __FILE__)
             ],
             "samsungce.fridgePantryInfo" => [
-                "name" => __("Nom du garde-manger", __FILE__)
+                "name" => __("Nom du garde-manger", __FILE__),
+                "pantryType" => __("Type de compartiment", __FILE__)
             ],
             "samsungce.fridgePantryMode" => [
                 "mode"           => __("Mode du garde-manger", __FILE__),
@@ -4956,7 +5018,8 @@ class smartthings_translate
             "samsungce.kidsLockControl" => [
                 "lock"      => __("Activer le contrôle de la sécurité enfant", __FILE__),
                 "unlock"    => __("Désactiver le contrôle de la sécurité enfant", __FILE__),
-                "lockState" => __("Statut de contrôle de la sécurité enfant", __FILE__)
+                "lockState" => __("Statut de contrôle de la sécurité enfant", __FILE__),
+                "allowedActionsWhileLocked" => __("Actions autorisées pendant le verrouillage", __FILE__)
             ],
             "samsungce.kitchenDeviceDefaults" => [
                 "defaultOperationTime" => __("Temps de fonctionnement par défaut", __FILE__),
@@ -5032,7 +5095,8 @@ class smartthings_translate
                 "cleaningMode"          => __("Mode de nettoyage", __FILE__),
                 "setCleaningMode"       => __("Changer le mode de nettoyage", __FILE__),
                 "disableRepeatMode"     => __("Désactiver le mode de répétition", __FILE__),
-                "enableRepeatMode"      => __("Activer le mode de répétition", __FILE__)
+                "enableRepeatMode"      => __("Activer le mode de répétition", __FILE__),
+                "supportSpotSuctionPowerControl" => __("Prise en charge du réglage de la puissance d’aspiration ciblée", __FILE__)
             ],
             "samsungce.robotCleanerDustBag" => [
                 "supportedStatus" => __("États du sac à poussière pris en charge", __FILE__),
@@ -5045,7 +5109,19 @@ class smartthings_translate
                 "area"          => __("Zone de nettoyage", __FILE__),
                 "cleanedExtent" => __("Superficie néttoyée", __FILE__),
                 "nearObject"    => __("Objet proche", __FILE__),
-                "remainingTime" => __("Temps de nettoyage restant", __FILE__)
+                "remainingTime" => __("Temps de nettoyage restant", __FILE__),
+                "drawingMapArea" => __("Zone de cartographie", __FILE__),
+                "objectCleaningDetails" => __("Détails du nettoyage des objets", __FILE__),
+                "cleanedArea" => __("Surface nettoyée", __FILE__),
+                "spotCleaningDetails" => __("Détails du nettoyage ciblé", __FILE__),
+                "moppingArea" => __("Surface lavée", __FILE__),
+                "areaCleaningDetails" => __("Détails du nettoyage par zone", __FILE__),
+                "extraCleaningInfo" => __("Informations de nettoyage supplémentaire", __FILE__),
+                "stainCleaningDetails" => __("Détails du nettoyage des taches", __FILE__),
+                "obstacleCleaningDetails" => __("Détails du nettoyage autour des obstacles", __FILE__),
+                "mapId" => __("Identifiant de la carte", __FILE__),
+                "avoidanceCleaningInfo" => __("Informations de nettoyage avec évitement", __FILE__),
+                "elapsedTime" => __("Temps écoulé", __FILE__)
             ],
             "samsungce.robotCleanerMapList" => [
                 "maps" => __("Liste des cartographies", __FILE__)
@@ -5068,7 +5144,15 @@ class smartthings_translate
                 "start"                        => __("Démarrer", __FILE__),
                 "pause"                        => __("Mettre en pause", __FILE__),
                 "isMapBasedOperationAvailable" => __("Fonctionnement sur carte disponible ?", __FILE__),
-                "cancelRemainingJob"           => __("Annuler nettoyage", __FILE__)
+                "cancelRemainingJob"           => __("Annuler nettoyage", __FILE__),
+                "powerSavingReason" => __("Motif d’économie d’énergie", __FILE__),
+                "wheelsLiftedUp" => __("Roues soulevées", __FILE__),
+                "supportedOptionalFeatures" => __("Fonctionnalités optionnelles prises en charge", __FILE__),
+                "showLiveMapOnSuspend" => __("Afficher la carte en direct pendant la suspension", __FILE__),
+                "batteryOverheating" => __("Surchauffe de la batterie", __FILE__),
+                "flexChargingPlan" => __("Plan de recharge flexible", __FILE__),
+                "redrawMap" => __("Redessiner la carte", __FILE__),
+                "drawMap" => __("Dessiner la carte", __FILE__)
             ],
             "samsungce.robotCleanerPetCleaningSchedule" => [
                 "dayOfWeek"          => __("Jour de la semaine", __FILE__),
@@ -5115,7 +5199,10 @@ class smartthings_translate
                 "addReservation"          => __("Ajouter une réservation", __FILE__),
                 "deleteReservations"      => __("Supprimer des réservations", __FILE__),
                 "editReservation"         => __("Éditer une réservation", __FILE__),
-                "deleteReservation"       => __("Supprimer une réservation", __FILE__)
+                "deleteReservation"       => __("Supprimer une réservation", __FILE__),
+                "allowOverlapReservation" => __("Autoriser le chevauchement des programmations", __FILE__),
+                "supportedOptionalFeatures" => __("Fonctionnalités optionnelles prises en charge", __FILE__),
+                "supportedReservationTypes" => __("Types de programmation pris en charge", __FILE__)
             ],
             "samsungce.robotCleanerWelcome" => [
                 "coordinates"    => __("Coordonnées", __FILE__),
@@ -5177,10 +5264,17 @@ class smartthings_translate
                 "targetModule"        => __("Module cible", __FILE__),
                 "lastUpdatedDate"     => __("Date de dernière mise à jour", __FILE__),
                 "operatingState"      => __("Statut de la mise à jour", __FILE__),
-                "progress"            => __("Progression", __FILE__)
+                "progress"            => __("Progression", __FILE__),
+                "schedule" => __("Programmation", __FILE__),
+                "availableModuleDetails" => __("Détails des modules disponibles", __FILE__),
+                "protocolVersion" => __("Version du protocole", __FILE__),
+                "moduleUpdateCounts" => __("Nombre de mises à jour des modules", __FILE__),
+                "setSchedule" => __("Définir la programmation", __FILE__),
+                "cancelSchedule" => __("Annuler la programmation", __FILE__)
             ],
             "samsungce.softwareVersion" => [
-                "versions" => __("Versions du logiciel", __FILE__)
+                "versions" => __("Versions du logiciel", __FILE__),
+                "platformVersion" => __("Version de la plateforme", __FILE__)
             ],
             "samsungce.soundDetectionSensitivity" => [
                 "level"           => __("Niveau de sensibilité de détection sonore", __FILE__),
@@ -5295,7 +5389,8 @@ class smartthings_translate
                 "setTypescannedRegularDetergent"              => __("Utiliser le produit de lavage scanné", __FILE__),
                 "setRecommendedAmountregularDetergent"        => __("Changer la quantité recommandée de produit de lavage classique", __FILE__),
                 "setRecommendedAmountscannedRegularDetergent" => __("Changer la quantité recommandée de produit de lavage classique", __FILE__),
-                "unsetRecommendedAmount"                      => __("Retirer la quantité recommandée de produit de lavage", __FILE__)
+                "unsetRecommendedAmount"                      => __("Retirer la quantité recommandée de produit de lavage", __FILE__),
+                "supportedTypes" => __("Types pris en charge", __FILE__)
             ],
             "samsungce.autoDispenseSoftener" => [
                 "supportedDensity" => __("Densités du distributeur d'adoucissant prises en charge", __FILE__),
@@ -5446,7 +5541,8 @@ class smartthings_translate
                 "mobileCamSupported"    => __("Caméral mobile supportée", __FILE__),
                 "wifiUpdateSupport"     => __("Support de mise à jour wifi", __FILE__),
                 "mediaOutputSupported"  => __("Sortie média prise en charge", __FILE__),
-                "executableServiceList" => __("Liste des services exécutables", __FILE__)
+                "executableServiceList" => __("Liste des services exécutables", __FILE__),
+                "data" => __("Données", __FILE__)
             ],
             "samsungvd.supportsPowerOnByOcf" => [
                 "supportsPowerOnByOcf" => __("Allumage par OCF pris en charge", __FILE__)
@@ -6018,7 +6114,13 @@ class smartthings_translate
                 "supportedFeatures"   => __("Fonctionnalités prises en charge", __FILE__),
                 "videoStreams"         => __("Flux vidéo", __FILE__),
                 "supportedResolutions" => __("Résolutions prises en charge", __FILE__),
-                "setStream"           => __("Définir le flux", __FILE__)
+                "setStream"           => __("Définir le flux", __FILE__),
+                "globalOnScreenDisplay" => __("Affichage global à l’écran", __FILE__),
+                "globalWatermark" => __("Filigrane global", __FILE__),
+                "setGlobalWatermarkenabled" => __("Activer le filigrane global", __FILE__),
+                "setGlobalWatermarkdisabled" => __("Désactiver le filigrane global", __FILE__),
+                "setGlobalOnScreenDisplayenabled" => __("Activer l’affichage global à l’écran", __FILE__),
+                "setGlobalOnScreenDisplaydisabled" => __("Désactiver l’affichage global à l’écran", __FILE__)
             ],
             "voltageMeasurement" => [
                 "voltage" => __("Tension", __FILE__)
@@ -6188,7 +6290,59 @@ class smartthings_translate
                 "epInfo"         => __("Informations sur le point de terminaison", __FILE__),
                 "enableEpEvents" => __("Activer les événement de point de terminaison", __FILE__),
                 "epCmd"          => __("Commander le point de terminaison", __FILE__)
-            ]
+            ],
+            "clipDuration" => [
+                "clipDuration" => __("Durée du clip", __FILE__),
+                "supportedMaxDuration" => __("Durée maximale du clip prise en charge", __FILE__),
+                "setClipDuration" => __("Régler la durée du clip", __FILE__)
+            ],
+            "lockOperatingMode" => [
+                "supportedLockOperatingModes" => __("Modes de fonctionnement de la serrure pris en charge", __FILE__),
+                "lockOperatingMode" => __("Mode de fonctionnement de la serrure", __FILE__),
+                "setLockOperatingMode" => __("Régler le mode de fonctionnement de la serrure", __FILE__)
+            ],
+            "lockUwbApproachSettings" => [
+                "supportedApproachDirections" => __("Directions d’approche prises en charge", __FILE__),
+                "approachDirection" => __("Direction d’approche", __FILE__),
+                "setApproachDirection" => __("Régler la direction d’approche", __FILE__)
+            ],
+            "lockUwbModeSettings" => [
+                "supportedUnlockModes" => __("Modes de déverrouillage pris en charge", __FILE__),
+                "unlockMode" => __("Mode de déverrouillage", __FILE__),
+                "setUnlockMode" => __("Régler le mode de déverrouillage", __FILE__)
+            ],
+            "motionTracking" => [
+                "enabledTargets" => __("Cibles activées", __FILE__),
+                "supportedTargets" => __("Cibles prises en charge", __FILE__),
+                "setTrackingTargets" => __("Régler les cibles du suivi", __FILE__)
+            ],
+            "onDeviceTriggers" => [
+                "visionTriggersEnabled" => __("État des déclencheurs visuels", __FILE__),
+                "supportedTriggers" => __("Déclencheurs pris en charge", __FILE__),
+                "triggers" => __("Déclencheurs", __FILE__),
+                "soundTriggersEnabled" => __("État des déclencheurs sonores", __FILE__),
+                "addOrUpdateTriggers" => __("Ajouter ou mettre à jour les déclencheurs", __FILE__),
+                "removeTriggers" => __("Supprimer les déclencheurs", __FILE__),
+                "setVisionTriggersEnabledenabled" => __("Activer les déclencheurs visuels", __FILE__),
+                "setVisionTriggersEnableddisabled" => __("Désactiver les déclencheurs visuels", __FILE__),
+                "setSoundTriggersEnabledenabled" => __("Activer les déclencheurs sonores", __FILE__),
+                "setSoundTriggersEnableddisabled" => __("Désactiver les déclencheurs sonores", __FILE__)
+            ],
+            "powerFactor" => [
+                "powerFactor" => __("Facteur de puissance", __FILE__)
+            ],
+            "reboot" => [
+                "rebootState" => __("État du redémarrage", __FILE__),
+                "reboot" => __("Redémarrer", __FILE__)
+            ],
+            "selfDiagnosis" => [
+                "result" => __("Résultat", __FILE__),
+                "state" => __("État", __FILE__),
+                "run" => __("Démarrer", __FILE__)
+            ],
+            "statelessWindowShadeLevelStep" => [
+                "stepShadeLevel" => __("Régler les stores", __FILE__)
+            ],
         ];
 
         $this->cycles = [
