@@ -1,5 +1,5 @@
 ## SmartThings Capabilities
-#### Last Update: 2026-12-02
+#### Last Update: 2026-12-04
 #### Edited by Flobul for Jeedom solution
 
 * [SmartThings Reference](https://smartthings.developer.samsung.com/docs/api-ref/capabilities.html)
