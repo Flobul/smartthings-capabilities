@@ -1,0 +1,74 @@
+{
+    "tag": "en",
+    "label": "Lock UWB mode settings",
+    "description": "Allows configuring the UWB unlock mode that determines when a lock unlocks as a user approaches.",
+    "attributes": {
+        "supportedUnlockModes": {
+            "label": "Supported unlock modes",
+            "description": "Unlock modes supported by the lock for UWB unlocking.",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {
+                "value": {
+                    "arrival": {
+                        "label": "Unlock upon arrival"
+                    },
+                    "interaction": {
+                        "label": "Unlock upon interaction"
+                    },
+                    "approach": {
+                        "label": "Unlock upon approach"
+                    }
+                }
+            }
+        },
+        "unlockMode": {
+            "label": "Unlock mode",
+            "description": "The currently configured UWB unlock behavior.",
+            "displayTemplate": "{{device.label}} {{attribute}} is {{value}}",
+            "i18n": {
+                "value": {
+                    "arrival": {
+                        "label": "Unlock upon arrival"
+                    },
+                    "interaction": {
+                        "label": "Unlock upon interaction"
+                    },
+                    "approach": {
+                        "label": "Unlock upon approach"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setUnlockMode": {
+            "label": "Set unlock mode",
+            "description": "Configure the UWB unlock mode for the lock.",
+            "arguments": {
+                "unlockMode": {
+                    "i18n": {
+                        "arrival": {
+                            "label": "Unlock upon arrival"
+                        },
+                        "approach description": {
+                            "label": "Automatically unlocks when the user approaches the lock with a valid digital key."
+                        },
+                        "interaction": {
+                            "label": "Unlock upon interaction"
+                        },
+                        "interaction description": {
+                            "label": "Unlocks only when the user interacts with the lock after arriving in front of the lock."
+                        },
+                        "approach": {
+                            "label": "Unlock upon approach"
+                        },
+                        "arrival description": {
+                            "label": "Unlocks after a short delay once the user arrives in front of the lock."
+                        }
+                    },
+                    "description": "The UWB unlock mode to set."
+                }
+            }
+        }
+    }
+}

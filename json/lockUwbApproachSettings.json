@@ -1,0 +1,79 @@
+{
+    "id": "lockUwbApproachSettings",
+    "version": 1,
+    "status": "proposed",
+    "name": "Lock Uwb Approach Settings",
+    "ephemeral": false,
+    "attributes": {
+        "supportedApproachDirections": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "LockUwbApproachDirection",
+                            "type": "string",
+                            "enum": [
+                                "front",
+                                "frontLeft",
+                                "frontRight",
+                                "frontLeftRight"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "approachDirection": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "LockUwbApproachDirection",
+                        "type": "string",
+                        "enum": [
+                            "front",
+                            "frontLeft",
+                            "frontRight",
+                            "frontLeftRight"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setApproachDirection",
+            "enumCommands": []
+        }
+    },
+    "commands": {
+        "setApproachDirection": {
+            "name": "setApproachDirection",
+            "arguments": [
+                {
+                    "name": "approachDirection",
+                    "optional": false,
+                    "schema": {
+                        "title": "LockUwbApproachDirection",
+                        "type": "string",
+                        "enum": [
+                            "front",
+                            "frontLeft",
+                            "frontRight",
+                            "frontLeftRight"
+                        ]
+                    }
+                }
+            ],
+            "sensitive": false
+        }
+    }
+}

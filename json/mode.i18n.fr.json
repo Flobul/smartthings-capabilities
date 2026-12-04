@@ -16,8 +16,9 @@
             "i18n": {}
         },
         "supportedArguments": {
-            "label": "supportedArguments",
-            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "label": "supported arguments",
+            "description": "Supported arguments for this device to be in",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
             "i18n": {}
         }
     },

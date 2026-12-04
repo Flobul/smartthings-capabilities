@@ -29,10 +29,17 @@
                         "whenNeeded": {
                             "label": "When needed"
                         },
+                        "whenneeded description": {
+                            "label": "the wireless mode of a device is only on when needed"
+                        },
                         "alwaysOn": {
                             "label": "Always on"
+                        },
+                        "alwayson description": {
+                            "label": "the wireless mode of a device is always on"
                         }
-                    }
+                    },
+                    "description": "Set the wireless operating mode of a device"
                 }
             }
         }

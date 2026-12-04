@@ -102,11 +102,13 @@
                                 "type": "string"
                             },
                             "userType": {
+                                "title": "LockUserType",
                                 "type": "string",
                                 "enum": [
                                     "adminMember",
                                     "controlOnlyMember",
-                                    "guest"
+                                    "guest",
+                                    "programmingUser"
                                 ]
                             },
                             "timeout": {

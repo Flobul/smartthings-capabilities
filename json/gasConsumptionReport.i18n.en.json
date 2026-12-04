@@ -1,10 +1,12 @@
 {
     "tag": "en",
     "label": "Gas Consumption Report",
+    "description": "Allows periodically reporting the gas consumption. it's only for SmartThings Energy use.",
     "attributes": {
         "gasConsumption": {
-            "label": "gasConsumption",
-            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "label": "Gas consumption",
+            "description": "The amount of gas used. The \"deltausage\" value is the additional gas used during the reporting period and \"cumulativeUsage\" is the running total. The \"usageSaved\" value is the additional amount saved by a particular feature during the reporting period. \"cumulativeUsage\" and \"usageSaved\" are optional.",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
             "i18n": {}
         }
     },

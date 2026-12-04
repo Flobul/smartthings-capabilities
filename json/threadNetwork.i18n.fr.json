@@ -1,30 +1,36 @@
 {
     "tag": "en",
     "label": "Thread Network",
+    "description": "Active Thread Network information for the device",
     "attributes": {
         "panId": {
-            "label": "panId",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "PAN ID",
+            "description": "The PAN ID of the Thread Network",
+            "displayTemplate": "{{device.label}} {{attribute}} is {{value}}",
             "i18n": {}
         },
         "extendedPanId": {
-            "label": "extendedPanId",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Extended PAN ID",
+            "description": "The Extended PAN ID of the Thread Network",
+            "displayTemplate": "{{device.label}} {{attribute}} is {{value}}",
             "i18n": {}
         },
         "networkName": {
-            "label": "networkName",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Network Name",
+            "description": "The human-readable name of the Thread Network",
+            "displayTemplate": "{{device.label}} {{attribute}} is {{value}}",
             "i18n": {}
         },
         "channel": {
-            "label": "channel",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Channel",
+            "description": "The channel of the Thread Network",
+            "displayTemplate": "{{device.label}} {{attribute}} is {{value}}",
             "i18n": {}
         },
         "networkKey": {
-            "label": "networkKey",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Network Key",
+            "description": "The private key of the Thread Network",
+            "displayTemplate": "{{device.label}} {{attribute}} is {{value}}",
             "i18n": {}
         }
     },

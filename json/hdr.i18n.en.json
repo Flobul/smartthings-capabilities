@@ -1,10 +1,12 @@
 {
     "tag": "en",
-    "label": "Hdr",
+    "label": "HDR",
+    "description": "Allows for toggling a device's HDR (High Dynamic Range).",
     "attributes": {
         "hdr": {
-            "label": "hdr",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "HDR",
+            "description": "Indicates if HDR is enabled for a device.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {
                 "value": {
                     "disabled": {
@@ -19,8 +21,14 @@
     },
     "commands": {
         "setHdr": {
-            "label": "setHdr",
-            "arguments": {}
+            "label": "Set HDR",
+            "description": "Enable/disable HDR.",
+            "arguments": {
+                "state": {
+                    "i18n": {},
+                    "description": "Enabled state of HDR."
+                }
+            }
         }
     }
 }

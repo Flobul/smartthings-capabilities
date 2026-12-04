@@ -1,0 +1,113 @@
+{
+    "automation": {
+        "conditions": [
+            {
+                "label": "Software Controlled Recording Privacy Mode",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "enabled",
+                            "value": "Enabled",
+                            "type": "active"
+                        },
+                        {
+                            "key": "disabled",
+                            "value": "Disabled",
+                            "type": "inactive"
+                        }
+                    ],
+                    "value": "softRecordingPrivacyMode.value",
+                    "valueType": "string",
+                    "multiSelectable": false
+                }
+            },
+            {
+                "label": "Software Controlled Livestream Privacy Mode",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "enabled",
+                            "value": "Enabled",
+                            "type": "active"
+                        },
+                        {
+                            "key": "disabled",
+                            "value": "Disabled",
+                            "type": "inactive"
+                        }
+                    ],
+                    "value": "softLivestreamPrivacyMode.value",
+                    "valueType": "string",
+                    "multiSelectable": false
+                }
+            },
+            {
+                "label": "Hardware Controlled Privacy Mode",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "enabled",
+                            "value": "Enabled",
+                            "type": "active"
+                        },
+                        {
+                            "key": "disabled",
+                            "value": "Disabled",
+                            "type": "inactive"
+                        }
+                    ],
+                    "value": "hardPrivacyMode.value",
+                    "valueType": "string",
+                    "multiSelectable": false
+                }
+            }
+        ],
+        "actions": [
+            {
+                "label": "Set Software Controlled Recording Privacy Mode",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "enabled",
+                            "value": "Enabled",
+                            "type": "active"
+                        },
+                        {
+                            "key": "disabled",
+                            "value": "Disabled",
+                            "type": "inactive"
+                        }
+                    ],
+                    "command": "setSoftRecordingPrivacyMode",
+                    "argumentType": "string"
+                }
+            },
+            {
+                "label": "Set Software Controlled Livestream Privacy Mode",
+                "displayType": "list",
+                "list": {
+                    "alternatives": [
+                        {
+                            "key": "enabled",
+                            "value": "Enabled",
+                            "type": "active"
+                        },
+                        {
+                            "key": "disabled",
+                            "value": "Disabled",
+                            "type": "inactive"
+                        }
+                    ],
+                    "command": "setSoftLivestreamPrivacyMode",
+                    "argumentType": "string"
+                }
+            }
+        ]
+    },
+    "id": "cameraPrivacyMode",
+    "version": 1
+}

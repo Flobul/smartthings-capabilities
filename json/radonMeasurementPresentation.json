@@ -18,6 +18,7 @@
                     99.9
                 ],
                 "unit": "radonLevel.unit",
+                "supportedValues": "radonLevelRange.value",
                 "value": "radonLevel.value",
                 "valueType": "number"
             }
@@ -35,7 +36,8 @@
                     "range": [
                         0.2,
                         99.9
-                    ]
+                    ],
+                    "supportedValues": "radonLevelRange.value"
                 }
             }
         ],

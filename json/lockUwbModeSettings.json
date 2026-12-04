@@ -1,0 +1,76 @@
+{
+    "id": "lockUwbModeSettings",
+    "version": 1,
+    "status": "proposed",
+    "name": "Lock Uwb Mode Settings",
+    "ephemeral": false,
+    "attributes": {
+        "supportedUnlockModes": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "type": "array",
+                        "items": {
+                            "title": "LockUwbUnlockMode",
+                            "type": "string",
+                            "enum": [
+                                "approach",
+                                "arrival",
+                                "interaction"
+                            ]
+                        }
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "enumCommands": []
+        },
+        "unlockMode": {
+            "schema": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "title": "LockUwbUnlockMode",
+                        "type": "string",
+                        "enum": [
+                            "approach",
+                            "arrival",
+                            "interaction"
+                        ]
+                    }
+                },
+                "additionalProperties": false,
+                "required": [
+                    "value"
+                ]
+            },
+            "setter": "setUnlockMode",
+            "enumCommands": []
+        }
+    },
+    "commands": {
+        "setUnlockMode": {
+            "name": "setUnlockMode",
+            "arguments": [
+                {
+                    "name": "unlockMode",
+                    "optional": false,
+                    "schema": {
+                        "title": "LockUwbUnlockMode",
+                        "type": "string",
+                        "enum": [
+                            "approach",
+                            "arrival",
+                            "interaction"
+                        ]
+                    }
+                }
+            ],
+            "sensitive": false
+        }
+    }
+}
