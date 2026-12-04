@@ -84,6 +84,8 @@ $customAdded = array(
 	"samsungce.washerWashingTime",
 	"samsungce.washerWaterLevel",
 	"samsungce.washerWaterValve",
+	"samsungce.quickControl",
+	"samsungce.welcomeCooling",
 	"samsungce.welcomeMessage",
 	"samsungce.washerDelayEnd",
 	"samsungce.washerFreezePrevent",

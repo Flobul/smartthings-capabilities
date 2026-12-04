@@ -6112,6 +6112,11 @@ class smartthings_translate
                 "ssid"                     => __("SSID", __FILE__),
                 "supportedWiFiFrequencies" => __("Fréquences Wi-Fi prises en charge", __FILE__)
             ],
+            "wifiInformation" => [
+                "supportedWiFiAuthTypes"   => __("Types d'authentification Wi-Fi pris en charge", __FILE__),
+                "ssid"                     => __("SSID", __FILE__),
+                "supportedWiFiFrequencies" => __("Fréquences Wi-Fi prises en charge", __FILE__)
+            ],
             "wifiMeshRouter" => [
                 "disconnectedRouterCount" => __("Nombre de routeurs déconnectés", __FILE__),
                 "wifiGuestNetworkStatus"  => __("Statut du réseau d'invité Wi-Fi", __FILE__),
