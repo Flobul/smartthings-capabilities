@@ -1,0 +1,14 @@
+{
+    "tag": "en",
+    "label": "Power factor",
+    "description": "The ratio of the real power absorbed by the load to the apparent power flowing in an AC circuit",
+    "attributes": {
+        "powerFactor": {
+            "label": "Power factor",
+            "description": "The power factor of a circuit. Normally positive, but can be negative if power is flowing back to the source from the load.",
+            "displayTemplate": "{{attribute}} of {{device.label}} is: {{value}}",
+            "i18n": {}
+        }
+    },
+    "commands": {}
+}

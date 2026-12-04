@@ -1,0 +1,89 @@
+{
+    "tag": "en",
+    "label": "Lock operating mode",
+    "description": "Allows for the control of the operating mode of a lock.",
+    "attributes": {
+        "supportedLockOperatingModes": {
+            "label": "Supported lock operating modes",
+            "description": "Operating modes supported by the lock.",
+            "displayTemplate": "{{device.label}} {{attribute}} are {{value}}",
+            "i18n": {}
+        },
+        "lockOperatingMode": {
+            "label": "Lock operating mode",
+            "description": "The current operating mode of the lock.",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
+            "i18n": {
+                "value": {
+                    "normal": {
+                        "label": "Normal"
+                    },
+                    "passage": {
+                        "label": "Passage"
+                    },
+                    "securityLockedOut": {
+                        "label": "Security Locked Out"
+                    },
+                    "noRemoteLockUnlock": {
+                        "label": "No remote lock/unlock"
+                    },
+                    "vacation": {
+                        "label": "Vacation"
+                    },
+                    "privacy": {
+                        "label": "Privacy"
+                    }
+                }
+            }
+        }
+    },
+    "commands": {
+        "setLockOperatingMode": {
+            "label": "setLockOperatingMode",
+            "description": "Set the lock operating mode. The securityLockedOut mode cannot be set and is reported by the device instead.",
+            "arguments": {
+                "lockOperatingMode": {
+                    "i18n": {
+                        "normal": {
+                            "label": "Normal"
+                        },
+                        "normal description": {
+                            "label": "All lock interfaces operate normally."
+                        },
+                        "passage": {
+                            "label": "Passage"
+                        },
+                        "securityLockedOut": {
+                            "label": "Security Locked Out"
+                        },
+                        "securitylockedout description": {
+                            "label": "This mode cannot be set via setLockOperatingMode; the device sets it itself. The lock enters a security locked-out state as a protection mechanism against brute-force attacks after repeated failed unlock attempts, and remains in that state until the condition is administratively cleared (e.g., after a cooldown period). During this state the device prevents both remote and local unlock."
+                        },
+                        "noRemoteLockUnlock": {
+                            "label": "No remote lock/unlock"
+                        },
+                        "privacy": {
+                            "label": "Privacy"
+                        },
+                        "vacation": {
+                            "label": "Vacation"
+                        },
+                        "passage description": {
+                            "label": "The lock is open or can be opened or closed freely without keypad use or other user validation."
+                        },
+                        "noremotelockunlock description": {
+                            "label": "Only local interfaces, such as keypad or fingerprint, are allowed."
+                        },
+                        "vacation description": {
+                            "label": "Only remote interaction is allowed."
+                        },
+                        "privacy description": {
+                            "label": "All lock interactions are disabled."
+                        }
+                    },
+                    "description": "The operating mode to set for the lock. Note that securityLockedOut cannot be set; it is reported by the device."
+                }
+            }
+        }
+    }
+}

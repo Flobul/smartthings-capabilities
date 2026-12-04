@@ -1,87 +1,187 @@
 {
     "tag": "en",
     "label": "Lock Aliro",
+    "description": "Allow for the setting up the aliro credentials",
     "attributes": {
         "commandResult": {
-            "label": "commandResult",
-            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "label": "command result",
+            "description": "The result of the most recent command",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
             "i18n": {}
         },
         "groupResolvingKey": {
-            "label": "groupResolvingKey",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Group Resolving Key",
+            "description": "The Group Resolving Key as defined in Aliro",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {}
         },
         "expeditedTransactionProtocolVersions": {
-            "label": "expeditedTransactionProtocolVersions",
-            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "label": "Expedited Protocol Versions",
+            "description": "The list of protocol versions supported for expedited transactions as defined in Aliro",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {}
         },
         "credentials": {
-            "label": "credentials",
-            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "label": "Credentials",
+            "description": "List of aliro credentials assigned to this lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was updated",
             "i18n": {}
         },
         "readerGroupIdentifier": {
-            "label": "readerGroupIdentifier",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Reader Group Identifier",
+            "description": "The reader_group_identifier as defined in Aliro",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {}
         },
         "bleAdvertisingVersion": {
-            "label": "bleAdvertisingVersion",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "BLE Advertising Version",
+            "description": "The version of the Bluetooth LE advertisement as defined in Aliro",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {}
         },
         "cardId": {
-            "label": "cardId",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "card id",
+            "description": "The id for the Wallet card",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {}
         },
         "bleUWBProtocolVersions": {
-            "label": "bleUWBProtocolVersions",
-            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "label": "BLE UWB Protocol Versions",
+            "description": "The list of protocol versions supported for the Bluetooth LE + UWB Access Control Flow as defined in Aliro",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {}
         },
         "maxCredentialIssuerKeys": {
-            "label": "maxCredentialIssuerKeys",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Max Credential Issuer Keys",
+            "description": "The maximum number of AliroCredentialIssuerKey credentials that can be stored on the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {}
         },
         "maxEndpointKeys": {
-            "label": "maxEndpointKeys",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Max Endpoint Keys",
+            "description": "The maximum number of endpoint key credentials that can be stored on the lock",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {}
         },
         "readerVerificationKey": {
-            "label": "readerVerificationKey",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Reader Verification Key",
+            "description": "The verification key component of the Reader’s key pair as defined in Aliro",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {}
         }
     },
     "commands": {
         "setEndpointKey": {
             "label": "setEndpointKey",
-            "arguments": {}
+            "description": "Set an endpoint key based on client information and user account",
+            "arguments": {
+                "userIndex": {
+                    "i18n": {},
+                    "description": "The index of the user who will own the added credential"
+                },
+                "requestId": {
+                    "i18n": {},
+                    "description": "The id to distinguish each command"
+                },
+                "endpointKey": {
+                    "i18n": {},
+                    "description": "The endpoint public key as defined in Aliro"
+                },
+                "keyId": {
+                    "i18n": {},
+                    "description": "The id for the added credential"
+                },
+                "keyType": {
+                    "i18n": {},
+                    "description": "The key type divided into an evictable endpoint key and non-evictable endpoint key"
+                }
+            }
         },
         "setCardId": {
             "label": "setCardId",
-            "arguments": {}
+            "description": "Set a card id",
+            "arguments": {
+                "cardId": {
+                    "i18n": {},
+                    "description": "The id for the Wallet card to be added"
+                }
+            }
         },
         "setReaderConfig": {
             "label": "setReaderConfig",
-            "arguments": {}
+            "description": "Set an Aliro Reader Configuration as defined in Aliro",
+            "arguments": {
+                "groupResolvingKey": {
+                    "i18n": {},
+                    "description": "The group resolving key for the lock"
+                },
+                "groupId": {
+                    "i18n": {},
+                    "description": "The reader group identifier for the lock"
+                },
+                "signingKey": {
+                    "i18n": {},
+                    "description": "The signing key component of the Reader’s key pair"
+                },
+                "verificationKey": {
+                    "i18n": {},
+                    "description": "The verification key component of the Reader’s key pair"
+                }
+            }
         },
         "setIssuerKey": {
             "label": "setIssuerKey",
-            "arguments": {}
+            "description": "Set an issuer key based on client information and user account",
+            "arguments": {
+                "userIndex": {
+                    "i18n": {},
+                    "description": "The index of the user who will own the added credential"
+                },
+                "requestId": {
+                    "i18n": {},
+                    "description": "The id to distinguish each command"
+                },
+                "issuerKey": {
+                    "i18n": {},
+                    "description": "The credential issuer public key as defined in Aliro"
+                }
+            }
         },
         "clearIssuerKey": {
             "label": "clearIssuerKey",
-            "arguments": {}
+            "description": "Clear an issuer key",
+            "arguments": {
+                "userIndex": {
+                    "i18n": {},
+                    "description": "The index of the user of the credential to be deleted"
+                },
+                "requestId": {
+                    "i18n": {},
+                    "description": "The id to distinguish each command"
+                }
+            }
         },
         "clearEndpointKey": {
             "label": "clearEndpointKey",
-            "arguments": {}
+            "description": "Clear an endpoint key",
+            "arguments": {
+                "userIndex": {
+                    "i18n": {},
+                    "description": "The index of the user of the credential to be deleted"
+                },
+                "requestId": {
+                    "i18n": {},
+                    "description": "The id to distinguish each command"
+                },
+                "keyId": {
+                    "i18n": {},
+                    "description": "The id of credential to be deleted"
+                },
+                "keyType": {
+                    "i18n": {},
+                    "description": "The key type divided into an evictable endpoint key and non-evictable endpoint key"
+                }
+            }
         }
     }
 }

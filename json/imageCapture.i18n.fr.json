@@ -25,16 +25,65 @@
     "commands": {
         "uploadComplete": {
             "label": "uploadComplete",
-            "arguments": {}
+            "description": "Sent by the Cloud to the device when the upload of an image has completed",
+            "arguments": {
+                "imageId": {
+                    "i18n": {},
+                    "description": "The id of the uploaded image"
+                },
+                "mediaUrl": {
+                    "i18n": {},
+                    "description": "The url where the image can be downloaded"
+                },
+                "expirationTime": {
+                    "i18n": {},
+                    "description": "Time, in ISO 8601 format, when image will expire and stop being accessible"
+                },
+                "clipId": {
+                    "i18n": {},
+                    "description": "A clip id associated with this image, if any"
+                }
+            }
         },
         "take": {
             "label": "take",
             "description": "Capture an image",
-            "arguments": {}
+            "arguments": {
+                "reason": {
+                    "i18n": {},
+                    "description": "The reason behind the capture request"
+                },
+                "imageId": {
+                    "i18n": {},
+                    "description": "The id of the image to capture, if known"
+                },
+                "mediaUrl": {
+                    "i18n": {},
+                    "description": "URL where the device should upload the image to, if known"
+                },
+                "clipId": {
+                    "i18n": {},
+                    "description": "The id of the clip linked to the image, if any"
+                },
+                "correlationId": {
+                    "i18n": {},
+                    "description": "An id used to associate a command to its source"
+                }
+            }
         },
         "uploadFailed": {
             "label": "uploadFailed",
-            "arguments": {}
+            "description": "Sent by the Cloud to the device when the upload of an image has failed",
+            "arguments": {
+                "imageId": {
+                    "i18n": {},
+                    "description": "The id of the image upload that has failed"
+                },
+                "error": {
+                    "i18n": {},
+                    "description": "The error associated with the image upload"
+                }
+            }
         }
     }
 }

@@ -13,7 +13,7 @@
                         "label": "Normal"
                     },
                     "localSetting": {
-                        "label": "localSetting"
+                        "label": "Local Setting"
                     },
                     "maximum": {
                         "label": "Maximum"
@@ -62,17 +62,29 @@
                         "normal": {
                             "label": "Normal"
                         },
+                        "normal description": {
+                            "label": "The pump is controlled by a setpoint."
+                        },
                         "localSetting": {
                             "label": "Local"
                         },
+                        "localsetting description": {
+                            "label": "This value sets the pump to run with the local settings of the pump."
+                        },
                         "maximum": {
                             "label": "Maximum"
+                        },
+                        "minimum description": {
+                            "label": "This value sets the pump to run at the minimum possible speed it can without being stopped."
                         },
                         "minimum": {
                             "label": "Minimum"
                         },
                         "local": {
                             "label": "Local"
+                        },
+                        "maximum description": {
+                            "label": "This value sets the pump to run at its maximum possible speed."
                         }
                     },
                     "description": "The operation mode to set the device to"

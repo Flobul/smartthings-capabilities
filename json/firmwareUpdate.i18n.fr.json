@@ -10,8 +10,9 @@
             "i18n": {}
         },
         "imageTransferProgress": {
-            "label": "imageTransferProgress",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "File transfer progress",
+            "description": "Indicates the percent of the firmware update that has been transferred to the device",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {}
         },
         "availableVersion": {
@@ -36,8 +37,9 @@
             }
         },
         "supportedCommands": {
-            "label": "supportedCommands",
-            "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "label": "The list of commands supported by the firmwareUpdate",
+            "description": "Set the supported commands for the firmware update capability",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {}
         },
         "state": {
@@ -62,8 +64,9 @@
             }
         },
         "estimatedTimeRemaining": {
-            "label": "estimatedTimeRemaining",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Estimated time remaining",
+            "description": "Indicates the estimated number of seconds remaining to finish the update",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {}
         },
         "updateAvailable": {
@@ -85,8 +88,9 @@
             "i18n": {}
         },
         "supportsProgressReports": {
-            "label": "supportsProgressReports",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "label": "Supports progress reports",
+            "description": "Indicates whether or not the device is capable of reporting the progress of the update with the estimatedTimeRemaining and imageTransferProgress attributes",
+            "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {}
         }
     },

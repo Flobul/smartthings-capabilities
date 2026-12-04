@@ -29,7 +29,7 @@
         },
         "lock": {
             "label": "lock",
-            "description": "The state of the lock",
+            "description": "DEPRECATED: Use the lock capability instead",
             "displayTemplate": "{{device.label}} {{attribute}} was {{value}}",
             "i18n": {
                 "value": {
@@ -62,7 +62,8 @@
         },
         "migrated": {
             "label": "migrated",
-            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
+            "description": "Indicator if the lock codes have been migrated",
+            "displayTemplate": "{{device.label}} migration was {{value}}",
             "i18n": {}
         },
         "codeReport": {
@@ -102,25 +103,25 @@
         },
         "unlock": {
             "label": "unlock",
-            "description": "Unlock the lock",
+            "description": "DEPRECATED: Use the lock capability instead",
             "arguments": {}
         },
         "unlockWithTimeout": {
             "label": "unlockWithTimeout",
-            "description": "Unlock the lock with a timeout",
+            "description": "DEPRECATED: Use the lock capability instead",
             "arguments": {}
         },
         "setCode": {
             "label": "setCode",
             "description": "Set a code",
             "arguments": {
-                "codeName": {
-                    "i18n": {},
-                    "description": "Set the code name"
-                },
                 "codeSlot": {
                     "i18n": {},
                     "description": "Set the code in this code slot"
+                },
+                "codeName": {
+                    "i18n": {},
+                    "description": "Set the code name"
                 },
                 "codePIN": {
                     "i18n": {},
@@ -140,7 +141,7 @@
         },
         "lock": {
             "label": "lock",
-            "description": "Lock the lock",
+            "description": "DEPRECATED: Use the lock capability instead",
             "arguments": {}
         },
         "requestCode": {
@@ -167,18 +168,19 @@
             "label": "nameSlot",
             "description": "Set the name slot for the code",
             "arguments": {
-                "codeName": {
-                    "i18n": {},
-                    "description": "Code name for the code"
-                },
                 "codeSlot": {
                     "i18n": {},
                     "description": "Code slot number for the code"
+                },
+                "codeName": {
+                    "i18n": {},
+                    "description": "Code name for the code"
                 }
             }
         },
         "migrate": {
             "label": "migrate",
+            "description": "Migrate the codes",
             "arguments": {}
         }
     }

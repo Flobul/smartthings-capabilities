@@ -32,6 +32,12 @@
                         "saturation": {
                             "label": "saturation"
                         },
+                        "saturation description": {
+                            "label": "The desired saturation value"
+                        },
+                        "hue description": {
+                            "label": "The desired hue value"
+                        },
                         "hue": {
                             "label": "hue"
                         }

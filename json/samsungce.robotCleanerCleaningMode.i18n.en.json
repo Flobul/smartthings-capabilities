@@ -1,10 +1,15 @@
 {
     "tag": "en",
-    "label": "Pause",
+    "label": "Cleaning Mode",
     "attributes": {
         "supportedCleaningMode": {
             "label": "supportedCleaningMode",
             "displayTemplate": "{{attribute}} of {{device.label}} was updated",
+            "i18n": {}
+        },
+        "supportSpotSuctionPowerControl": {
+            "label": "supportSpotSuctionPowerControl",
+            "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
             "i18n": {}
         },
         "repeatModeEnabled": {
@@ -22,14 +27,23 @@
             "displayTemplate": "{{attribute}} of {{device.label}} is {{value}}",
             "i18n": {
                 "value": {
+                    "cancel": {
+                        "label": "cancel"
+                    },
                     "area": {
                         "label": "area"
                     },
-                    "patternMap": {
-                        "label": "patternMap"
-                    },
                     "auto": {
                         "label": "auto"
+                    },
+                    "updateMap": {
+                        "label": "updateMap"
+                    },
+                    "manual": {
+                        "label": "manual"
+                    },
+                    "patternMap": {
+                        "label": "patternMap"
                     },
                     "stop": {
                         "label": "stop"
@@ -39,9 +53,6 @@
                     },
                     "spot": {
                         "label": "spot"
-                    },
-                    "manual": {
-                        "label": "manual"
                     },
                     "uncleanedObject": {
                         "label": "uncleanedObject"
